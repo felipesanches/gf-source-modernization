@@ -9,3 +9,5 @@ The fontc_crater targets PR after google/fonts #11566 to #11573, which pointed 7
 - `compare-with-nightly.txt`: each of the 40 against fontc_crater results/2026-11-24-180009.json under the old owner/repo: 38 the same result (identical, the same diff scores, or the same failure), 2 Commissioner (new rev: GDEF 0.9835 vs 0.9831).
 
 Not changed: index.html and results/sources.json (written by crater's automated runs), results/20*.json (past runs).
+
+Publishability: `tools/check_publishable.py <fontc_crater worktree>:origin/main..crater-targets-2026-12-02` (`check_publishable.txt`) flags 151 commit ids, all in renamed target ids of results/*.json: it looks them up under the new googlefonts names, which have no repo-archive mirror, and GitHub's API was rate-limited. `ids-on-upstream-branches.txt`: 150 of them are on a published branch or tag of the upstream repository's mirror; the 151st, 58e7cb1b36 (Golos Text's new rev, commit 0's message), is served by https://github.com/googlefonts/golos-text/commit/58e7cb1b36 (HTTP 200, 2026-12-02).
