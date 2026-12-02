@@ -7,6 +7,8 @@ google/fonts #11566 to #11573 pointed 754 families at forks of their upstream re
 * The target ids of the same repositories in results/skipped.json, accepted.json and annotations.json are renamed in the same commit (59, 244 and 653 ids), so the skips, accepted failures and annotations keep applying.
 * The first commit has what else changed in google/fonts since 06bfe0d: Golos Text re-pinned (google/fonts #11233), Commissioner moved to kosbarts/Commissioner at a new rev (#11232), and Cal Sans moved to calcom/sans without a config_yaml, so google-fonts-sources no longer finds it.
 
+The moved entries build exactly what they built before (same rev and config; each fork holds the rev). Target ids start with the repository's owner/name, though, so the first run after this merge will not reuse the previous results for these entries: it clones the forks once and rebuilds their targets once, and that run's comparison with the previous one lists them as removed and added.
+
 After the last commit, targets.json equals google-fonts-sources 0.11.2 run against google/fonts 38f49ace7 as a set (1647 entries); main's order is kept so the diff stays small. index.html and results/sources.json are left to the next run.
 
 Local crater (fontc 821ef67d, the rev of the 2026-11-24 run) on Commissioner and 10 moved entries chosen at random, 40 targets: 38 give the same result as the 2026-11-24 run gave under the old URL (identical, the same diff scores, or the same failure); Commissioner's 2 targets build its new rev. Inputs and results: https://github.com/felipesanches/gf-source-modernization/tree/main/logs/crater-targets-2026-12-02
