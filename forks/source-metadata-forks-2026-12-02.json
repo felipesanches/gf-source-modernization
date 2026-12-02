@@ -1,0 +1,90 @@
+{
+ "base": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
+ "families": 755,
+ "planned": 754,
+ "skipped": [
+  [
+   "ofl/lineseedjp",
+   "https://github.com/line/seed",
+   "pin ea7a320 predates the v1.016 fonts google/fonts ships (likely 0564884c6); needs a build check"
+  ]
+ ],
+ "branch_changes": [
+  [
+   "ofl/brawler",
+   "master",
+   "main"
+  ],
+  [
+   "ofl/sixtyfour",
+   "master",
+   "main"
+  ],
+  [
+   "ofl/sixtyfourconvergence",
+   "master",
+   "main"
+  ],
+  [
+   "ofl/urbanist",
+   "master",
+   "main"
+  ],
+  [
+   "ofl/workbench",
+   "master",
+   "main"
+  ]
+ ],
+ "pushes": [],
+ "batches": [
+  {
+   "branch": "source-metadata-forks-2026-12-02-1",
+   "first": "ofl/abhayalibre",
+   "last": "ofl/bellotatext",
+   "families": 100
+  },
+  {
+   "branch": "source-metadata-forks-2026-12-02-2",
+   "first": "ofl/besley",
+   "last": "ofl/cormorantunicase",
+   "families": 100
+  },
+  {
+   "branch": "source-metadata-forks-2026-12-02-3",
+   "first": "ofl/cormorantupright",
+   "last": "ofl/harmattan",
+   "families": 100
+  },
+  {
+   "branch": "source-metadata-forks-2026-12-02-4",
+   "first": "ofl/heebo",
+   "last": "ofl/madimione",
+   "families": 100
+  },
+  {
+   "branch": "source-metadata-forks-2026-12-02-5",
+   "first": "ofl/maitree",
+   "last": "ofl/playwriteclguides",
+   "families": 100
+  },
+  {
+   "branch": "source-metadata-forks-2026-12-02-6",
+   "first": "ofl/playwriteco",
+   "last": "ofl/rasa",
+   "families": 100
+  },
+  {
+   "branch": "source-metadata-forks-2026-12-02-7",
+   "first": "ofl/readexpro",
+   "last": "ofl/tiktoksans",
+   "families": 100
+  },
+  {
+   "branch": "source-metadata-forks-2026-12-02-8",
+   "first": "ofl/tirobangla",
+   "last": "ofl/yuseimagic",
+   "families": 54
+  }
+ ]
+}
