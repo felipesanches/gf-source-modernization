@@ -1,0 +1,14 @@
+commit 0:
+  calcom/font sources/config.yaml: no longer generated
+  googlefonts/golos-text: rev cf2e272229 -> 58e7cb1b36
+  m4rc1e/Commissioner sources/config.yml: no longer generated
+  kosbarts/Commissioner sources/config.yml: new
+PR #11566: 77 repositories, 98 entries, {'results/skipped.json': 11, 'results/accepted.json': 90, 'results/annotations.json': 230}
+PR #11567: 51 repositories, 88 entries, {'results/skipped.json': 23, 'results/accepted.json': 34, 'results/annotations.json': 114}
+PR #11568: 83 repositories, 95 entries, {'results/skipped.json': 3, 'results/accepted.json': 14, 'results/annotations.json': 46}
+PR #11569: 81 repositories, 99 entries, {'results/skipped.json': 11, 'results/accepted.json': 51, 'results/annotations.json': 108}
+PR #11570: 71 repositories, 77 entries, {'results/skipped.json': 3, 'results/accepted.json': 36, 'results/annotations.json': 80}
+PR #11571: 17 repositories, 20 entries, {'results/skipped.json': 1, 'results/accepted.json': 0, 'results/annotations.json': 9}
+PR #11572: 55 repositories, 96 entries, {'results/skipped.json': 4, 'results/accepted.json': 14, 'results/annotations.json': 42}
+PR #11573: 36 repositories, 47 entries, {'results/skipped.json': 3, 'results/accepted.json': 5, 'results/annotations.json': 24}
+final targets.json equals the generator's output as a set: 1647 entries

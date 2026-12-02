@@ -1,0 +1,100 @@
+{
+  "success": {
+    "googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (default)": {
+      "diffs": {
+        "HVAR": 0.9958848,
+        "OS_2": 0.9807692,
+        "STAT": 0.7878788,
+        "fvar": 0.78571427,
+        "name": 0.9752066,
+        "total": 0.9998064
+      }
+    },
+    "googlefonts/Commissioner/sources/config.yml Commissioner.glyphs?7fbf3f7d18 (default)": {
+      "diffs": {
+        "GDEF": 0.98350644,
+        "total": 0.9999694
+      }
+    },
+    "googlefonts/Commissioner/sources/config.yml Commissioner.glyphs?7fbf3f7d18 (gftools)": {
+      "diffs": {
+        "GDEF": 0.98350644,
+        "total": 0.9999694
+      }
+    },
+    "googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond-Italic.glyphs?6d210fd355 (default)": "identical",
+    "googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond-Italic.glyphs?6d210fd355 (gftools)": "identical",
+    "googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond.glyphs?6d210fd355 (default)": "identical",
+    "googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond.glyphs?6d210fd355 (gftools)": "identical",
+    "googlefonts/Galada/$VIRTUAL/google/fonts/ofl/galada/config.yaml master/Galada.ufo?ee2fe5b461 (default)": "identical",
+    "googlefonts/Galada/$VIRTUAL/google/fonts/ofl/galada/config.yaml master/Galada.ufo?ee2fe5b461 (gftools)": "identical",
+    "googlefonts/MomoTrustDisplay/sources/config.yaml MomoTrustDisplay.glyphs?33a85fe93d (default)": {
+      "diffs": {
+        "GDEF": 0.9841689,
+        "total": 0.9997565
+      }
+    },
+    "googlefonts/MomoTrustDisplay/sources/config.yaml MomoTrustDisplay.glyphs?33a85fe93d (gftools)": {
+      "diffs": {
+        "GDEF": 0.9841689,
+        "total": 0.9997613
+      }
+    },
+    "googlefonts/QuicksandFamily/$VIRTUAL/google/fonts/ofl/quicksand/config.yaml sources/Quicksand.glyphs?02ead1c009 (default)": "identical",
+    "googlefonts/QuicksandFamily/$VIRTUAL/google/fonts/ofl/quicksand/config.yaml sources/Quicksand.glyphs?02ead1c009 (gftools)": "identical",
+    "googlefonts/Rosario/sources/config.yaml Rosario-Italic.glyphs?d8bf836009 (default)": "identical",
+    "googlefonts/Rosario/sources/config.yaml Rosario-Italic.glyphs?d8bf836009 (gftools)": "identical",
+    "googlefonts/Rosario/sources/config.yaml Rosario.glyphs?d8bf836009 (default)": "identical",
+    "googlefonts/Rosario/sources/config.yaml Rosario.glyphs?d8bf836009 (gftools)": "identical",
+    "googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Bold)": "identical",
+    "googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Bold Italic)": "identical",
+    "googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Italic)": "identical",
+    "googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Regular)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-200.glyphs?541c0b5034 (default)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-200.glyphs?541c0b5034 (gftools)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-300.glyphs?541c0b5034 (default)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-300.glyphs?541c0b5034 (gftools)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-400.glyphs?541c0b5034 (default)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-400.glyphs?541c0b5034 (gftools)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-500.glyphs?541c0b5034 (default)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-500.glyphs?541c0b5034 (gftools)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-600.glyphs?541c0b5034 (default)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-600.glyphs?541c0b5034 (gftools)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-700.glyphs?541c0b5034 (default)": "identical",
+    "googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-700.glyphs?541c0b5034 (gftools)": "identical",
+    "googlefonts/diplomata/sources/diplomata.yaml Diplomata.glyphs?32dc35e6b4 (default)": "identical",
+    "googlefonts/diplomata/sources/diplomata.yaml Diplomata.glyphs?32dc35e6b4 (gftools)": "identical",
+    "googlefonts/tagesschrift/sources/config.yaml Tagesschrift.glyphs?3c08faf163 (default)": "identical",
+    "googlefonts/tagesschrift/sources/config.yaml Tagesschrift.glyphs?3c08faf163 (gftools)": "identical"
+  },
+  "failure": {
+    "googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (gftools: Amita Bold)": {
+      "compile_failed": {
+        "fontc": {
+          "command": "gftools builder <scratch>/cache/googlefonts/Amita_bc05021c47/config_o_61c158.yaml --experimental-simple-output <tmp>/gftools/gftools_temp_dir --experimental-single-source sources/Amita.glyphs --experimental-fontc <tmp>/fontc --experimental-single-instance Amita Bold --experimental-fontc-strict",
+          "stderr": <tmp>/fontc' -o tmp/tmpuedbedqm sources/Amita.glyphs --flatten-components --decompose-transformed-components   --instance 'Amita Bold' \n\nCommand <tmp>/fontc -o tmp/tmpuedbedqm sources/Amita.glyphs --flatten-components --decompose-transformed-components --instance Amita Bold\n[2026-12-02T02:51:25.382852Z ThreadId(1) glyphs_reader::font WARN] Axis Weight: the instances don't span all the masters, extending their mapping out to the masters; add Axis Location parameters to the masters to map the axis explicitly\n[2026-12-02T02:51:25.402334Z ThreadId(1) fontc ERROR] Cannot build instance \"Amita Bold\": its location (85, 100, 0) is not at the location of a master (\"Light\" at (50, 5, 0), \"Regular\" at (110, 5, 0)), and fontc can't interpolate static instances\n\n\nninja: build stopped: subcommand failed.\nCleaning up temporary files...\nDone cleaning up temporary files\n"
+        }
+      }
+    },
+    "googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (gftools: Amita Regular)": {
+      "compile_failed": {
+        "fontc": {
+          "command": "gftools builder <scratch>/cache/googlefonts/Amita_bc05021c47/config_b0nbtkw5.yaml --experimental-simple-output <tmp>/gftools/gftools_temp_dir --experimental-single-source sources/Amita.glyphs --experimental-fontc <tmp>/fontc --experimental-single-instance Amita Regular --experimental-fontc-strict",
+          "stderr": <tmp>/fontc' -o tmp/tmpraa8pz3d sources/Amita.glyphs --flatten-components --decompose-transformed-components   --instance 'Amita Regular' \n\nCommand <tmp>/fontc -o tmp/tmpraa8pz3d sources/Amita.glyphs --flatten-components --decompose-transformed-components --instance Amita Regular\n[2026-12-02T02:51:57.350883Z ThreadId(1) glyphs_reader::font WARN] Axis Weight: the instances don't span all the masters, extending their mapping out to the masters; add Axis Location parameters to the masters to map the axis explicitly\n[2026-12-02T02:51:57.380813Z ThreadId(1) fontc ERROR] Cannot build instance \"Amita Regular\": its location (60, 100, 0) is not at the location of a master (\"Light\" at (50, 5, 0), \"Regular\" at (110, 5, 0)), and fontc can't interpolate static instances\n\n\nninja: build stopped: subcommand failed.\nCleaning up temporary files...\nDone cleaning up temporary files\n"
+        }
+      }
+    },
+    "googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (default)": {
+      "compile_failed": {
+        "fontc": {
+          "command": <tmp>/fontc --build-dir . -o fontc.ttf <scratch>/cache/googlefonts/Thasadith_033efaea8d/source/Thasadith_Master.glyphs --emit-debug",
+          "stderr": "MCCCCZ\", \"MCLCCLCLCCLCCCCCCCCCCCCCCCLCCCCCCZMCCCCZMCCCCZ\"}\n[2026-12-02T02:51:06.402522Z ThreadId(7) fontbe::glyphs \u001b[33mWARN\u001b[0m] E has inconsistent path elements: {\"MLCCLLCLLCCLLCLLCCLLCLCLZ\", \"MLCCLLCLLCCLLCCLLCCLLCCLCLZ\"}\n[2026-12-02T02:51:06.410658Z ThreadId(6) fontbe::glyphs \u001b[33mWARN\u001b[0m] at has inconsistent path elements: {\"MCCCCCCCCLCCCCCCCCCZMCCCLCZ\", \"MCCCCCCCCCLCCCCCCCCCCCZMCCCCLCZ\"}\n[2026-12-02T02:51:06.410662Z ThreadId(4) fontbe::glyphs \u001b[33mWARN\u001b[0m] saraUe-thai has inconsistent path elements: {\"MCCLZMLCCZMCCCCZMCCCCZ\", \"MCCCLZMLCCZMCCCCZMCCCCZ\"}\n[2026-12-02T02:51:06.410678Z ThreadId(7) fontbe::glyphs \u001b[33mWARN\u001b[0m] woWaen-thai has inconsistent path elements: {\"MCLCLCLCCCCCLCLCLCCLCCCZMCCCCZ\", \"MCLCLCLCCCCCLCLCLCLCCCZMCCCCZ\"}\n[2026-12-02T02:51:06.404487Z ThreadId(8) fontbe::glyphs \u001b[33mWARN\u001b[0m] x has inconsistent path elements: {\"MCLCCLCZMCLCLZ\", \"MCLCCLCZMCLCCLCZ\"}\n[2026-12-02T02:51:06.425707Z ThreadId(1) fontc \u001b[1;31mERROR\u001b[0m] 'M' has interpolation-incompatible paths\n"
+        },
+        "fontmake": {
+          "command": "fontmake -o variable --output-path fontmake.ttf --drop-implied-oncurves --debug-feature-file debug.fea <scratch>/cache/googlefonts/Thasadith_033efaea8d/source/Thasadith_Master.glyphs",
+          "stderr": "tibility:\nFonts had differing number of points in glyph saraUe-thai, contour 0:\n * Thasadith Regular, Thasadith Bold had: 7\n * Thasadith Regular Italic, Thasadith Bold Italic had: 10\n\nERROR:fontmake.compatibility:\nFonts had differing number of points in glyph saraUe-thai.narrow, contour 0:\n * Thasadith Regular, Thasadith Bold had: 7\n * Thasadith Regular Italic, Thasadith Bold Italic had: 10\n\nERROR:fontmake.compatibility:\nFonts had differing number of points in glyph saraUee-thai, contour 0:\n * Thasadith Regular, Thasadith Bold had: 7\n * Thasadith Regular Italic, Thasadith Bold Italic had: 10\n\nERROR:fontmake.compatibility:\nFonts had differing number of points in glyph saraUee-thai.narrow, contour 0:\n * Thasadith Regular, Thasadith Bold had: 7\n * Thasadith Regular Italic, Thasadith Bold Italic had: 10\n\nfontmake: Error: In '../../crater-local-2026-12-02/cache/googlefonts/Thasadith_033efaea8d/source/Thasadith_Master.glyphs' -> 'master_ufo/Thasadith.designspace': Compatibility check failed\n"
+        }
+      }
+    }
+  }
+}

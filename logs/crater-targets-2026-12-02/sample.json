@@ -1,0 +1,66 @@
+{
+  "version": "1.1",
+  "fonts_repo_sha": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
+  "sources": [
+    {
+      "repo_url": "https://github.com/googlefonts/QuicksandFamily",
+      "rev": "02ead1c009102a433b9cd155f611df1e5f49bd9c",
+      "config": "google/fonts/ofl/quicksand/config.yaml",
+      "config_is_external": true
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/diplomata",
+      "rev": "32dc35e6b420631acc10808e1f92f74e3048e81d",
+      "config": "sources/diplomata.yaml"
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/Cormorant",
+      "rev": "6d210fd3550b7358ca62d6ba3e354ec1ec940813",
+      "config": "sources/config-garamond.yaml"
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/Rosario",
+      "rev": "d8bf83600979c82357d8023243d3d01a386fc7fe",
+      "config": "sources/config.yaml"
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/MomoTrustDisplay",
+      "rev": "33a85fe93dfe2ee4ee1cc0fe853f08b6a12d1815",
+      "config": "sources/config.yaml"
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/athiti",
+      "rev": "541c0b5034964f8db50ef52921fede1422194abe",
+      "config": "google/fonts/ofl/athiti/config.yaml",
+      "config_is_external": true
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/tagesschrift",
+      "rev": "3c08faf1630c3e56d5c893f013f421ed33a62d0e",
+      "config": "sources/config.yaml"
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/Thasadith",
+      "rev": "033efaea8de73e59dc6bace69d2ffb69d4598b03",
+      "config": "google/fonts/ofl/thasadith/config.yaml",
+      "config_is_external": true
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/Galada",
+      "rev": "ee2fe5b461b2af0ade8952a7d4150958689433b4",
+      "config": "google/fonts/ofl/galada/config.yaml",
+      "config_is_external": true
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/Amita",
+      "rev": "bc05021c474e3b5fbe7c97f037df6331f9fb2b53",
+      "config": "google/fonts/ofl/amita/config.yaml",
+      "config_is_external": true
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/Commissioner",
+      "rev": "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1",
+      "config": "sources/config.yml"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+subset: 11 of 1659 entries are new
+same  googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond-Italic.glyphs?6d210fd355 (default)
+same  googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond-Italic.glyphs?6d210fd355 (gftools)
+same  googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond.glyphs?6d210fd355 (default)
+same  googlefonts/Cormorant/sources/config-garamond.yaml generated/CormorantGaramond.glyphs?6d210fd355 (gftools)
+same  googlefonts/Galada/$VIRTUAL/google/fonts/ofl/galada/config.yaml master/Galada.ufo?ee2fe5b461 (default)
+same  googlefonts/Galada/$VIRTUAL/google/fonts/ofl/galada/config.yaml master/Galada.ufo?ee2fe5b461 (gftools)
+same  googlefonts/QuicksandFamily/$VIRTUAL/google/fonts/ofl/quicksand/config.yaml sources/Quicksand.glyphs?02ead1c009 (default)
+same  googlefonts/QuicksandFamily/$VIRTUAL/google/fonts/ofl/quicksand/config.yaml sources/Quicksand.glyphs?02ead1c009 (gftools)
+same  googlefonts/Rosario/sources/config.yaml Rosario-Italic.glyphs?d8bf836009 (default)
+same  googlefonts/Rosario/sources/config.yaml Rosario-Italic.glyphs?d8bf836009 (gftools)
+same  googlefonts/Rosario/sources/config.yaml Rosario.glyphs?d8bf836009 (default)
+same  googlefonts/Rosario/sources/config.yaml Rosario.glyphs?d8bf836009 (gftools)
+same  googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Bold Italic)
+same  googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Bold)
+same  googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Italic)
+same  googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (gftools: Thasadith Regular)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-200.glyphs?541c0b5034 (default)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-200.glyphs?541c0b5034 (gftools)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-300.glyphs?541c0b5034 (default)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-300.glyphs?541c0b5034 (gftools)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-400.glyphs?541c0b5034 (default)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-400.glyphs?541c0b5034 (gftools)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-500.glyphs?541c0b5034 (default)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-500.glyphs?541c0b5034 (gftools)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-600.glyphs?541c0b5034 (default)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-600.glyphs?541c0b5034 (gftools)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-700.glyphs?541c0b5034 (default)
+same  googlefonts/athiti/$VIRTUAL/google/fonts/ofl/athiti/config.yaml source/Athiti-700.glyphs?541c0b5034 (gftools)
+same  googlefonts/diplomata/sources/diplomata.yaml Diplomata.glyphs?32dc35e6b4 (default)
+same  googlefonts/diplomata/sources/diplomata.yaml Diplomata.glyphs?32dc35e6b4 (gftools)
+same  googlefonts/tagesschrift/sources/config.yaml Tagesschrift.glyphs?3c08faf163 (default)
+same  googlefonts/tagesschrift/sources/config.yaml Tagesschrift.glyphs?3c08faf163 (gftools)
+diff  googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (default)
+      {"HVAR": 0.9958848, "OS_2": 0.9807692, "STAT": 0.7878788, "fvar": 0.78571427, "name": 0.9752066, "total": 0.9998064}
+diff  googlefonts/Commissioner/sources/config.yml Commissioner.glyphs?7fbf3f7d18 (default)
+      {"GDEF": 0.98350644, "total": 0.9999694}
+diff  googlefonts/Commissioner/sources/config.yml Commissioner.glyphs?7fbf3f7d18 (gftools)
+      {"GDEF": 0.98350644, "total": 0.9999694}
+diff  googlefonts/MomoTrustDisplay/sources/config.yaml MomoTrustDisplay.glyphs?33a85fe93d (default)
+      {"GDEF": 0.9841689, "total": 0.9997565}
+diff  googlefonts/MomoTrustDisplay/sources/config.yaml MomoTrustDisplay.glyphs?33a85fe93d (gftools)
+      {"GDEF": 0.9841689, "total": 0.9997613}
+FAIL  googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (gftools: Amita Bold)
+      {"compile_failed": {"fontc": {"command": "gftools builder <scratch>/cache/googlefonts/Amita_bc05021c47/config_o_61c158.yaml --experimental-simple-output <tmp>/gftools/gftools_temp_dir --experimental-single-source so
+FAIL  googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (gftools: Amita Regular)
+      {"compile_failed": {"fontc": {"command": "gftools builder <scratch>/cache/googlefonts/Amita_bc05021c47/config_b0nbtkw5.yaml --experimental-simple-output <tmp>/gftools/gftools_temp_dir --experimental-single-source so
+FAIL  googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (default)
+      {"compile_failed": {"fontc": {"command": <tmp>/fontc --build-dir . -o fontc.ttf <scratch>/cache/googlefonts/Thasadith_033efaea8d/source/Thasadith_Master.glyphs --emit-debug", "stderr": "MCCCCZ\", \"MCLCCLCLCCLCCCCC
+40 targets: 37 built (32 same, 5 differ), 3 failed (2026-12-02-024430.json)
