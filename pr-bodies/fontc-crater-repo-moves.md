@@ -3,7 +3,7 @@ Title: [crater] Reuse a moved repo's checkout and results
 Body:
 When a source repo moves (its URL changes but the revision does not, as when it is forked into another organization), crater currently treats its targets as new: the checkout dir `{org}/{name}_{sha}` and the results cache under `crater_cached_results/{org}/{name}_{sha}` are named after the old repo, so it fetches the tarball again, rebuilds every target with fontc and fontmake, and the report lists the targets as lost and added.
 
-This came up with googlefonts/fontc_crater#NNN, which moves 620 entries to googlefonts forks of their upstream repos at the same revisions.
+This came up with a googlefonts/fontc_crater targets update that moves 620 entries to googlefonts forks of their upstream repos, at the same revisions (google/fonts #11566 to #11573).
 
 With this change, before fetching anything:
 
