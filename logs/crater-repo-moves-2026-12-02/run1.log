@@ -1,0 +1,9 @@
+2026-12-02T03:40:48.462312Z  WARN fontc_crater::ci: no auth token set, private repos will be skipped
+2026-12-02T03:40:50.350719Z  INFO fontc_crater::ci: using cache dir <scratch>/cache
+2026-12-02T03:40:53.154533Z  INFO fontc_crater::ci: compiled fontc to <tmp>/fontc (1a06eeb1aac7ba2dade89da91da86442941227e62cbdbc9d42fb110e5bf24d6e)
+2026-12-02T03:40:53.154824Z  INFO fontc_crater::ci: compiled otl-normalizer to <tmp>/otl-normalizer (36b259621ed0199a253e7ef8f78758efb3a79e8fcd4df109308daf250bbd3ca1)
+2026-12-02T03:40:53.159833Z  INFO google_fonts_sources::font_source: fetching tarball for etunni/diplomata
+2026-12-02T03:40:53.159917Z  INFO google_fonts_sources::font_source: fetching tarball for Omnibus-Type/Rosario
+2026-12-02T03:40:55.335854Z  WARN create_source: glyphs_reader::font: unknown custom parameter 'TTFStems'
+2026-12-02T03:40:55.336081Z  WARN create_source: glyphs_reader::font: unknown custom parameter 'TTFZones'
+2026-12-02T03:41:24.382782Z  INFO fontc_crater::ci: completed 8 targets in 0m29.04s (0/8 reused without running ttx_diff, 0/8 reused after building fontc, 0 fontmake failures reused)

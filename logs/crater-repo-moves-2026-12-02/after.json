@@ -1,0 +1,21 @@
+{
+  "version": "1.1",
+  "fonts_repo_sha": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
+  "sources": [
+    {
+      "repo_url": "https://github.com/googlefonts/Rosario",
+      "rev": "d8bf83600979c82357d8023243d3d01a386fc7fe",
+      "config": "sources/config.yaml"
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/diplomata",
+      "rev": "32dc35e6b420631acc10808e1f92f74e3048e81d",
+      "config": "sources/diplomata.yaml"
+    },
+    {
+      "repo_url": "https://github.com/googlefonts/diplomata",
+      "rev": "32dc35e6b420631acc10808e1f92f74e3048e81d",
+      "config": "sources/diplomatasc.yaml"
+    }
+  ]
+}

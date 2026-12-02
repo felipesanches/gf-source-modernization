@@ -1,0 +1,44 @@
+[
+  {
+    "began": "2026-12-02T03:40:55.346302270Z",
+    "finished": "2026-12-02T03:41:24.382769497Z",
+    "fontc_rev": "6a4c1abd",
+    "results_file": "2026-12-02-034050.json",
+    "stats": {
+      "total_targets": 8,
+      "identical": 8,
+      "produced_diff": 0,
+      "fontc_failed": 0,
+      "fontmake_failed": 0,
+      "both_failed": 0,
+      "other_failure": 0,
+      "accepted_failure": 0,
+      "diff_perc_including_failures": 100.0,
+      "diff_perc_excluding_failures": 100.0
+    },
+    "reused_unchanged_results": 0,
+    "reused_cached_results": 0,
+    "reused_fontmake_failures": 0
+  },
+  {
+    "began": "2026-12-02T03:41:27.886469084Z",
+    "finished": "2026-12-02T03:41:27.889332427Z",
+    "fontc_rev": "6a4c1abd",
+    "results_file": "2026-12-02-034126.json",
+    "stats": {
+      "total_targets": 8,
+      "identical": 8,
+      "produced_diff": 0,
+      "fontc_failed": 0,
+      "fontmake_failed": 0,
+      "both_failed": 0,
+      "other_failure": 0,
+      "accepted_failure": 0,
+      "diff_perc_including_failures": 100.0,
+      "diff_perc_excluding_failures": 100.0
+    },
+    "reused_unchanged_results": 8,
+    "reused_cached_results": 0,
+    "reused_fontmake_failures": 0
+  }
+]
