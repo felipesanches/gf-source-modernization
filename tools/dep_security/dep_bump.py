@@ -141,9 +141,11 @@ CAPS = [  # (constraint, trigger package, trigger version specifier or None = an
 # file, so uv enforces those minimums. fontTools >= 4.5x calls uharfbuzz.serialize_with_tag
 # (repacker extra); with the frozen uharfbuzz every GSUB/GPOS build failed (Agu-Display trial,
 # "module 'uharfbuzz' has no attribute 'serialize_with_tag'", 2026-12-03).
+# Only the measured one: requesting fontTools' other extras also imports their MAXIMA (fontTools
+# 4.43's `lxml` extra caps lxml below 5, which kept lxml 4.9.4 and its high-rated XXE advisory in
+# the fontTools 4.43.0 variants, 2026-12-03).
 EXTRAS = {
-    "fonttools": {"repacker": "uharfbuzz", "ufo": "fs", "lxml": "lxml", "woff": "brotli", "unicode": "unicodedata2"},
-    "ufo2ft": {"cffsubr": "cffsubr", "compreffor": "compreffor"},
+    "fonttools": {"repacker": "uharfbuzz"},
 }
 
 
