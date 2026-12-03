@@ -72,16 +72,22 @@ def message(res, name, evidence_rel):
         lines.append(f"Built with the new file, every font METADATA.pb in google/fonts takes from this repository "
                      f"({len(gn)}) passes the functional comparison with the binary Google Fonts ships "
                      "(cmap, shaping, rendering, names, line spacing, advances, GDEF, hinting).")
-    else:
+    elif res.get("verdict") == "SAME-AS-BEFORE":
         lines.append("Built with the new file, the fonts are byte-identical, table by table, to the build with the "
                      "previous file (head timestamps aside).")
+    else:
+        failed = sorted({k for g in gn for k in g.get("failed", [])})
+        lines.append(f"Built with the new file, the fonts compare with the binaries Google Fonts ships exactly as the "
+                     f"build with the previous file does: both pass every functional check but {', '.join(failed)}, "
+                     f"where both differ from the release in the same glyphs (a difference that predates this "
+                     f"update).")
     lines += ["", f"Evidence: {EVIDENCE}{evidence_rel}", "", TRAILER]
     return "\n".join(lines) + "\n"
 
 
 def stage(resdir, db):
     res = json.load(open(os.path.join(resdir, "result.json")))
-    if res.get("verdict") not in ("CLEAN", "SAME-AS-BEFORE"):
+    if res.get("verdict") not in ("CLEAN", "SAME-AS-BEFORE", "UNCHANGED"):
         print(f"{resdir}: verdict {res.get('verdict')}, not staged")
         return
     fork = res["fork"]

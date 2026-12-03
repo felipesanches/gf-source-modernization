@@ -28,8 +28,9 @@ Question answered, per fork and requirements file (googlefonts-project-template 
          names, line spacing, advances, GDEF, hinting), plus a table-by-table byte comparison
          of the old and the new build (head timestamps and checksum ignored).
 
-Verdict per fork: CLEAN (new build passes the gate on every font), SAME-AS-BEFORE (new build
-byte-identical to the old one table by table, whatever the gate says), or REGRESSION.
+Verdict per fork (verdict()): CLEAN (new build passes the gate on every font), SAME-AS-BEFORE (new
+build byte-identical to the old one table by table), UNCHANGED (new build passes every check the
+old build passes, and fails the rest with identical findings), NEW-BUILD-FAILED or REGRESSION.
 
   python3 -I tools/dep_security/dep_bump.py run <fork name, e.g. Agu-Display> \
       --db ~/compartilhado/gfonts-ai-usage-report/tools/fork-build-scripts/fork-build-scripts-2026-12-02.sqlite \
@@ -510,6 +511,47 @@ def compare_builds(old_dir, new_dir, files):
     return out
 
 
+# ---------------------------------------------------------------- verdict
+
+def verdict(rep, outdir):
+    """CLEAN: every font of the new build passes the gate. SAME-AS-BEFORE: new build byte-identical
+    to the old one, table by table. UNCHANGED: the new build passes every check the old build
+    passes and fails the others with identical findings (the repository's own build already
+    differed from the release in those, the update changes nothing about it). Otherwise
+    NEW-BUILD-FAILED or REGRESSION."""
+    gn, go = rep.get("gate_new") or [], rep.get("gate_old") or []
+    if not (rep.get("build") or {}).get("new", {}).get("python"):
+        return "NEW-BUILD-FAILED"
+    if gn and all(g["verdict"] == "PASS" for g in gn):
+        return "CLEAN"
+    on = rep.get("old_vs_new")
+    if on and all(v == "IDENTICAL" for v in on.values()):
+        return "SAME-AS-BEFORE"
+    if gn and go and len(gn) == len(go):
+        for g in gn:
+            fn = os.path.join(outdir, f"gate-new-{os.path.basename(g['file'])}.json")
+            fo = os.path.join(outdir, f"gate-old-{os.path.basename(g['file'])}.json")
+            if not (os.path.exists(fn) and os.path.exists(fo)):
+                return "REGRESSION"
+            a, b = json.load(open(fo)).get("checks", {}), json.load(open(fn)).get("checks", {})
+            for k, cb in b.items():
+                ca = a.get(k, {})
+                if cb.get("status") != "PASS" and (ca.get("status") != cb.get("status") or ca.get("failures") != cb.get("failures")):
+                    return "REGRESSION"
+        return "UNCHANGED"
+    return "REGRESSION"
+
+
+def reverdict(a):
+    for d in a.results:
+        p = os.path.join(d, "result.json")
+        rep = json.load(open(p))
+        old, rep["verdict"] = rep.get("verdict"), verdict(rep, d)
+        with open(p, "w") as fh:
+            json.dump(rep, fh, indent=1)
+        print(os.path.basename(d.rstrip("/")), old, "->", rep["verdict"])
+
+
 # ---------------------------------------------------------------- run
 
 def sanitize(outdir):
@@ -635,16 +677,7 @@ def run(a):
             rep["gate_old"] = [g for fam in inf["families"] for g in gate(a.gf, a.gf_ref, fam, old_dir, "old", outdir, log)]
         if py_old and py_new:
             rep["old_vs_new"] = compare_builds(old_dir, new_dir, files)
-        gn = rep.get("gate_new", [])
-        same = rep.get("old_vs_new") and all(v == "IDENTICAL" for v in rep["old_vs_new"].values())
-        if gn and all(g["verdict"] == "PASS" for g in gn):
-            rep["verdict"] = "CLEAN"
-        elif same:
-            rep["verdict"] = "SAME-AS-BEFORE"
-        elif not py_new:
-            rep["verdict"] = "NEW-BUILD-FAILED"
-        else:
-            rep["verdict"] = "REGRESSION"
+        rep["verdict"] = verdict(rep, outdir)
     rep["finished"] = time.strftime("%Y-%m-%d %H:%M:%S")
     with open(os.path.join(outdir, "result.json"), "w") as fh:
         json.dump(rep, fh, indent=1)
@@ -671,8 +704,10 @@ def main():
     p.add_argument("--freeze-core", action="store_true",
                    help="keep the font toolchain (CORE) at its pins unless an advisory, a missing wheel or a rule moves it; "
                         "evidence goes to <fork>-frozen-core")
+    p = sub.add_parser("reverdict", help="recompute verdicts of existing results from their gate JSON")
+    p.add_argument("results", nargs="+")
     a = ap.parse_args()
-    run(a)
+    {"run": run, "reverdict": reverdict}[a.cmd](a)
 
 
 if __name__ == "__main__":

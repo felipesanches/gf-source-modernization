@@ -1,0 +1,312 @@
+{
+ "fork": "https://github.com/googlefonts/agdasima-fonts",
+ "commit": "c971400d774dfd6d28e7a8e34aedc3b3dfdce6f9",
+ "families": [
+  "ofl/agdasima"
+ ],
+ "python_new": "3.11.15",
+ "freeze_core": false,
+ "started": "2026-12-03 02:57:21",
+ "files": {
+  "requirements.txt": {
+   "vulnerable_pins": 22,
+   "relaxed": [
+    "protobuf"
+   ],
+   "rounds": 2,
+   "extra_floors": {
+    "cryptography": "50.0.0",
+    "setuptools": "84.1.0"
+   },
+   "status": "PLANNED",
+   "changes": [
+    [
+     "Brotli",
+     "1.0.9",
+     "1.2.1",
+     true
+    ],
+    [
+     "certifi",
+     "2022.12.7",
+     "2026.10.18",
+     true
+    ],
+    [
+     "cffi",
+     "1.15.1",
+     "2.0.0",
+     false
+    ],
+    [
+     "cryptography",
+     "40.0.1",
+     "50.0.0",
+     true
+    ],
+    [
+     "diffenator2",
+     "0.1.1",
+     "0.5.0",
+     false
+    ],
+    [
+     "fonttools",
+     "4.39.3",
+     "4.60.2",
+     true
+    ],
+    [
+     "GitPython",
+     "3.1.31",
+     "3.2.1",
+     true
+    ],
+    [
+     "glyphsets",
+     "0.6.0",
+     "0.6.5",
+     false
+    ],
+    [
+     "h11",
+     "0.14.0",
+     "0.16.0",
+     true
+    ],
+    [
+     "idna",
+     "3.4",
+     "3.15",
+     true
+    ],
+    [
+     "Jinja2",
+     "3.1.2",
+     "3.1.6",
+     true
+    ],
+    [
+     "lxml",
+     "4.9.2",
+     "6.1.0",
+     true
+    ],
+    [
+     "orjson",
+     "3.8.9",
+     "3.11.6",
+     true
+    ],
+    [
+     "Pillow",
+     "9.4.0",
+     "13.0.0",
+     true
+    ],
+    [
+     "Pygments",
+     "2.14.0",
+     "2.20.0",
+     true
+    ],
+    [
+     "PyJWT",
+     "2.6.0",
+     "2.15.0",
+     true
+    ],
+    [
+     "PyNaCl",
+     "1.5.0",
+     "1.6.2",
+     true
+    ],
+    [
+     "requests",
+     "2.28.2",
+     "2.33.0",
+     true
+    ],
+    [
+     "selenium",
+     "4.8.3",
+     "4.14.0",
+     true
+    ],
+    [
+     "sh",
+     "2.0.3",
+     "2.2.4",
+     true
+    ],
+    [
+     "skia-python",
+     "87.5",
+     "144.0.post1",
+     true
+    ],
+    [
+     "soupsieve",
+     "2.4",
+     "4.0",
+     true
+    ],
+    [
+     "tqdm",
+     "4.65.0",
+     "4.66.3",
+     true
+    ],
+    [
+     "ufoLib2",
+     "0.14.0",
+     "0.17.1",
+     false
+    ],
+    [
+     "uharfbuzz",
+     "0.35.0",
+     "0.45.0",
+     false
+    ],
+    [
+     "unicodedata2",
+     "15.0.0",
+     "17.0.0",
+     false
+    ],
+    [
+     "urllib3",
+     "1.26.15",
+     "2.8.0",
+     true
+    ],
+    [
+     "youseedee",
+     "0.3.0",
+     "0.5.0",
+     false
+    ],
+    [
+     "black",
+     "",
+     "26.10.1",
+     false
+    ],
+    [
+     "filelock",
+     "",
+     "4.3.2",
+     false
+    ],
+    [
+     "mypy-extensions",
+     "",
+     "1.2.0",
+     false
+    ],
+    [
+     "pathspec",
+     "",
+     "1.1.1",
+     false
+    ],
+    [
+     "pip",
+     "",
+     "26.3",
+     false
+    ],
+    [
+     "platformdirs",
+     "",
+     "4.14.9",
+     false
+    ],
+    [
+     "pytokens",
+     "",
+     "0.4.1",
+     false
+    ],
+    [
+     "setuptools",
+     "",
+     "81.0.0",
+     false
+    ]
+   ],
+   "advisories_left": {
+    "protobuf==3.20.3": [
+     "GHSA-7gcm-g887-7qv7",
+     "GHSA-8qvm-5x2c-j2w7",
+     "PYSEC-2026-1805",
+     "PYSEC-2026-1806"
+    ],
+    "setuptools==81.0.0": [
+     "GHSA-h35f-9h28-mq5c",
+     "GHSA-xmj3-9gf7-h52w",
+     "PYSEC-2026-3447"
+    ]
+   }
+  }
+ },
+ "ci_python": [
+  "3.8"
+ ],
+ "build": {
+  "old": {
+   "python": "3.8",
+   "error": null,
+   "not_installed": []
+  },
+  "new": {
+   "python": "3.11.15",
+   "error": null,
+   "not_installed": []
+  }
+ },
+ "gate_new": [
+  {
+   "file": "Agdasima-Regular.ttf",
+   "source": "fonts/ttf/Agdasima-Regular.ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "hinting"
+   ]
+  },
+  {
+   "file": "Agdasima-Bold.ttf",
+   "source": "fonts/ttf/Agdasima-Bold.ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "hinting"
+   ]
+  }
+ ],
+ "gate_old": [
+  {
+   "file": "Agdasima-Regular.ttf",
+   "source": "fonts/ttf/Agdasima-Regular.ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "hinting"
+   ]
+  },
+  {
+   "file": "Agdasima-Bold.ttf",
+   "source": "fonts/ttf/Agdasima-Bold.ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "hinting"
+   ]
+  }
+ ],
+ "old_vs_new": {
+  "Agdasima-Regular.ttf": "glyf",
+  "Agdasima-Bold.ttf": "IDENTICAL"
+ },
+ "verdict": "UNCHANGED",
+ "finished": "2026-12-03 03:00:52"
+}

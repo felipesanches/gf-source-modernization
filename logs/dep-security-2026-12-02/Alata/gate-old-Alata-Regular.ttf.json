@@ -1,0 +1,333 @@
+{
+ "tool": "tools/functional_gate.py",
+ "style": null,
+ "shipped": "<scratch>/Alata/shipped/Alata-Regular.ttf",
+ "built": "<scratch>/Alata/build-old/fonts/ttf/Alata-Regular.ttf",
+ "verdict": "FAIL",
+ "checks": {
+  "cmap": {
+   "status": "PASS",
+   "summary": "893 codepoints, exact",
+   "failures": [],
+   "notes": []
+  },
+  "shaping": {
+   "status": "PASS",
+   "summary": "7669560 runs shaped, 0 differ",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "corpora": {
+     "singles": [
+      893,
+      0
+     ],
+     "pairs": [
+      642736,
+      0
+     ],
+     "base+mark": [
+      21120,
+      0
+     ],
+     "base+mark+mark": [
+      7200,
+      0
+     ],
+     "rules": [
+      4355,
+      0
+     ],
+     "words": [
+      592330,
+      0
+     ],
+     "kern+mark": [
+      2026848,
+      0
+     ]
+    },
+    "features": {
+     "GSUB aalt on": [
+      10257,
+      0
+     ],
+     "GSUB case on": [
+      2873,
+      0
+     ],
+     "GSUB ccmp off": [
+      130676,
+      0
+     ],
+     "GSUB dnom on": [
+      121,
+      0
+     ],
+     "GSUB frac on": [
+      3631,
+      0
+     ],
+     "GSUB liga off": [
+      1405,
+      0
+     ],
+     "GSUB lnum on": [
+      121,
+      0
+     ],
+     "GSUB locl off": [
+      2485,
+      0
+     ],
+     "GSUB numr on": [
+      121,
+      0
+     ],
+     "GSUB onum on": [
+      121,
+      0
+     ],
+     "GSUB ordn on": [
+      1179,
+      0
+     ],
+     "GSUB pnum on": [
+      121,
+      0
+     ],
+     "GSUB sinf on": [
+      431,
+      0
+     ],
+     "GSUB subs on": [
+      431,
+      0
+     ],
+     "GSUB sups on": [
+      431,
+      0
+     ],
+     "GSUB tnum on": [
+      121,
+      0
+     ],
+     "GSUB zero on": [
+      11,
+      0
+     ],
+     "GPOS cpsp on": [
+      100865,
+      0
+     ],
+     "GPOS kern off": [
+      253616,
+      0
+     ],
+     "GPOS mark off": [
+      253577,
+      0
+     ],
+     "GPOS mkmk off": [
+      812,
+      0
+     ]
+    },
+    "language_systems": {
+     "latn/AZE": [
+      257905,
+      0
+     ],
+     "latn/CAT": [
+      257907,
+      0
+     ],
+     "latn/CRT": [
+      257905,
+      0
+     ],
+     "latn/ISM": [
+      257905,
+      0
+     ],
+     "latn/KAZ": [
+      257905,
+      0
+     ],
+     "latn/LSM": [
+      257905,
+      0
+     ],
+     "latn/MAH": [
+      257905,
+      0
+     ],
+     "latn/MOL": [
+      257905,
+      0
+     ],
+     "latn/NLD": [
+      257905,
+      0
+     ],
+     "latn/NSM": [
+      257905,
+      0
+     ],
+     "latn/ROM": [
+      257905,
+      0
+     ],
+     "latn/SKS": [
+      257905,
+      0
+     ],
+     "latn/TAT": [
+      257905,
+      0
+     ],
+     "latn/TRK": [
+      257905,
+      0
+     ]
+    },
+    "wordlists": {
+     "Common": 11,
+     "Greek": 2,
+     "Latin": 592317
+    },
+    "examples": {}
+   }
+  },
+  "rendering": {
+   "status": "PASS",
+   "summary": "diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 2 changed outlines draw different ink",
+   "failures": [],
+   "notes": [
+    "2 glyph(s) store their outline differently (point structure, 1-unit rounding) and draw the same ink"
+   ],
+   "data": {
+    "d3_glyph_diffs": 0,
+    "d3_word_diffs": 0,
+    "d3_glyph_confirmed": 0,
+    "d3_word_confirmed": 0,
+    "outline_changed": 2,
+    "geometry_diffs": 0
+   }
+  },
+  "names": {
+   "status": "PASS",
+   "summary": "IDs 1 2 4 6 16 17 21 22 equal",
+   "failures": [],
+   "notes": []
+  },
+  "line_spacing": {
+   "status": "PASS",
+   "summary": "per-platform ascender/descender/gap equal",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "platforms": {
+     "release": {
+      "CoreText (hhea)": [
+       1100,
+       -280,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1100,
+       -280,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1100,
+       -280,
+       0
+      ]
+     },
+     "build": {
+      "CoreText (hhea)": [
+       1100,
+       -280,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1100,
+       -280,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1100,
+       -280,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "advances": {
+   "status": "PASS",
+   "summary": "1036 glyph advances compared, 0 differ",
+   "failures": [],
+   "notes": []
+  },
+  "gdef": {
+   "status": "PASS",
+   "summary": "GDEF present/present; 0 class difference(s) shaping reads, 0 it does not",
+   "failures": [],
+   "notes": []
+  },
+  "hinting": {
+   "status": "FAIL",
+   "summary": "release 654 glyph programs; build 654 glyph programs; gasp {65535: 15} / {65535: 15}",
+   "failures": [
+    "5 of 654 instructed glyph(s) do not carry the release's program on the release's points (0 programs missing, 0 on other points): exclamdown, questiondown, exclamdown.case, questiondown.case, uni02BB",
+    "hinted rendering, FreeType v35 mono, 8-24 ppem: 16 of 17612 glyph sizes differ: uni02BB@8, uni02BB@9, uni02BB@10, uni02BB@11, uni02BB@12",
+    "hinted rendering, FreeType v35 gray, 8-24 ppem: 41 of 17612 glyph sizes differ: uni02BB@8, questiondown@9, questiondown.case@9, uni02BB@9, uni02BB@10",
+    "hinted rendering, FreeType v40 gray, 8-24 ppem: 39 of 17612 glyph sizes differ: uni02BB@8, questiondown@9, questiondown.case@9, uni02BB@9, uni02BB@10"
+   ],
+   "notes": [],
+   "data": {
+    "release": {
+     "fpgm": true,
+     "prep": true,
+     "cvt": true,
+     "glyph_programs": 654,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "build": {
+     "fpgm": true,
+     "prep": true,
+     "cvt": true,
+     "glyph_programs": 654,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "release_instructed": true,
+    "glyph_programs_differ": 5,
+    "programs_lost": 0,
+    "programs_on_other_points": 0,
+    "hinted_raster_diffs": {
+     "v35 mono": 16,
+     "v35 gray": 41,
+     "v40 gray": 39
+    }
+   }
+  }
+ },
+ "environment": {
+  "harfbuzz": "12.3.2",
+  "uharfbuzz": "0.53.3",
+  "freetype": "2.13.2",
+  "diffenator3": "diffenator3 1.1.4",
+  "wordlists": {
+   "repo": "https://github.com/googlefonts/fontheight",
+   "commit": "b23cef0f8712c218173893cd8934ba44ba3cd760",
+   "dir": "<share>/sfd-reland-scratch/functional-gate/fontheight/static-lang-word-lists/data/diffenator"
+  },
+  "fonttools": "4.61.1"
+ }
+}

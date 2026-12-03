@@ -1,0 +1,195 @@
+{
+ "tool": "tools/functional_gate.py",
+ "style": null,
+ "shipped": "<scratch>/agdasima-fonts/shipped/Agdasima-Bold.ttf",
+ "built": "<scratch>/agdasima-fonts/build-old/fonts/ttf/Agdasima-Bold.ttf",
+ "verdict": "FAIL",
+ "checks": {
+  "cmap": {
+   "status": "PASS",
+   "summary": "267 codepoints, exact",
+   "failures": [],
+   "notes": []
+  },
+  "shaping": {
+   "status": "PASS",
+   "summary": "551627 runs shaped, 0 differ",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "corpora": {
+     "singles": [
+      267,
+      0
+     ],
+     "pairs": [
+      22426,
+      0
+     ],
+     "base+mark": [
+      2002,
+      0
+     ],
+     "base+mark+mark": [
+      1352,
+      0
+     ],
+     "rules": [
+      0,
+      0
+     ],
+     "words": [
+      525580,
+      0
+     ],
+     "kern+mark": [
+      0,
+      0
+     ]
+    },
+    "features": {},
+    "language_systems": {},
+    "wordlists": {
+     "Common": 11,
+     "Greek": 0,
+     "Latin": 525569
+    },
+    "examples": {}
+   }
+  },
+  "rendering": {
+   "status": "PASS",
+   "summary": "diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "d3_glyph_diffs": 0,
+    "d3_word_diffs": 0,
+    "d3_glyph_confirmed": 0,
+    "d3_word_confirmed": 0,
+    "outline_changed": 0,
+    "geometry_diffs": 0
+   }
+  },
+  "names": {
+   "status": "PASS",
+   "summary": "IDs 1 2 4 6 16 17 21 22 equal",
+   "failures": [],
+   "notes": [
+    "name ID 5 (3,1,0x409): release 'Version 2.002', build 'Version 2.002; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.27]'"
+   ]
+  },
+  "line_spacing": {
+   "status": "PASS",
+   "summary": "per-platform ascender/descender/gap equal",
+   "failures": [],
+   "notes": [
+    "head.flags: release 26, build 14"
+   ],
+   "data": {
+    "platforms": {
+     "release": {
+      "CoreText (hhea)": [
+       2042,
+       -410,
+       0
+      ],
+      "DirectWrite/GDI (win)": [
+       1977,
+       -410,
+       65
+      ],
+      "FreeType engines (hhea)": [
+       2042,
+       -410,
+       0
+      ]
+     },
+     "build": {
+      "CoreText (hhea)": [
+       2042,
+       -410,
+       0
+      ],
+      "DirectWrite/GDI (win)": [
+       1977,
+       -410,
+       65
+      ],
+      "FreeType engines (hhea)": [
+       2042,
+       -410,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "advances": {
+   "status": "PASS",
+   "summary": "259 glyph advances compared, 0 differ",
+   "failures": [],
+   "notes": []
+  },
+  "gdef": {
+   "status": "PASS",
+   "summary": "GDEF absent/absent; 0 class difference(s) shaping reads, 0 it does not",
+   "failures": [],
+   "notes": []
+  },
+  "hinting": {
+   "status": "FAIL",
+   "summary": "release no glyph programs, prep the smart_dropout setup (7 bytes); build 256 glyph programs; gasp {65535: 15} / {65535: 15}",
+   "failures": [
+    "prep: release the smart_dropout setup (7 bytes), build 189 bytes",
+    "the build is instructed (256 glyph programs, fpgm 3596 bytes), the release is not",
+    "256 of 0 instructed glyph(s) do not carry the release's program on the release's points (0 programs missing, 0 on other points): .notdef, A, Aacute, Acircumflex, Adieresis",
+    "hinted rendering, FreeType v35 mono, 8-24 ppem: 3379 of 4403 glyph sizes differ: Aacute@8, Acircumflex@8, Adieresis@8, Agrave@8, B@8",
+    "hinted rendering, FreeType v35 gray, 8-24 ppem: 4319 of 4403 glyph sizes differ: .notdef@8, A@8, Aacute@8, Acircumflex@8, Adieresis@8",
+    "hinted rendering, FreeType v40 gray, 8-24 ppem: 4262 of 4403 glyph sizes differ: .notdef@8, A@8, Aacute@8, Acircumflex@8, Adieresis@8"
+   ],
+   "notes": [],
+   "data": {
+    "release": {
+     "fpgm": false,
+     "prep": true,
+     "cvt": false,
+     "glyph_programs": 0,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "build": {
+     "fpgm": true,
+     "prep": true,
+     "cvt": true,
+     "glyph_programs": 256,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "release_instructed": false,
+    "glyph_programs_differ": 256,
+    "programs_lost": 0,
+    "programs_on_other_points": 0,
+    "hinted_raster_diffs": {
+     "v35 mono": 3379,
+     "v35 gray": 4319,
+     "v40 gray": 4262
+    }
+   }
+  }
+ },
+ "environment": {
+  "harfbuzz": "12.3.2",
+  "uharfbuzz": "0.53.3",
+  "freetype": "2.13.2",
+  "diffenator3": "diffenator3 1.1.4",
+  "wordlists": {
+   "repo": "https://github.com/googlefonts/fontheight",
+   "commit": "b23cef0f8712c218173893cd8934ba44ba3cd760",
+   "dir": "<share>/sfd-reland-scratch/functional-gate/fontheight/static-lang-word-lists/data/diffenator"
+  },
+  "fonttools": "4.61.1"
+ }
+}

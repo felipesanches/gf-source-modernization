@@ -1,0 +1,996 @@
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=5.29.6, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=5.26.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.23.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.9, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.4, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.2, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=5.29.6, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=5.26.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.23.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.9, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.4, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.2, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.3.8 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.3.8
+          diffenator2==0.3.9
+          diffenator2==0.4.0
+          diffenator2==0.4.1
+          diffenator2==0.4.2
+          diffenator2==0.4.3
+          diffenator2==0.4.4
+          diffenator2==0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.3.8 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.3.8 and protobuf>=4.21.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Alata/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/Alata/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Alata/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv python find 3.10  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.10-linux-x86_64-gnu/bin/python3.10
+
+$ <uv-python>/cpython-3.10-linux-x86_64-gnu/bin/python3.10 -m venv <venvs>/Alata-old  (cwd=None, 6s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/Alata/build-old, 9s, exit 1)
+  × Failed to build `pycairo==1.26.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-310/cairo
+      copying cairo/__init__.py -> build/lib.linux-x86_64-cpython-310/cairo
+      copying cairo/__init__.pyi -> build/lib.linux-x86_64-cpython-310/cairo
+      copying cairo/py.typed -> build/lib.linux-x86_64-cpython-310/cairo
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpKeSdHr/lib/python3.10/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/Alata-old/requirements-verify.txt  (cwd=<scratch>/Alata/build-old, 22s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 0)
+Using Python 3.10.20 environment at: <venvs>/Alata-old
+Checked 137 packages in 4ms
+All installed packages are compatible
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/Alata/build-old, 31s, exit 0)
+[1/7] instantiateUfo
+fontmake -i Alata Regular -o ufo -g Alata.glyphs --ufo-structure=json --instance-dir instance_ufos
+[2/7] buildTTF
+fontmake --output-path <tmp>/tmprgx61apy -o ttf -u instance_ufos/Alata-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[3/7] autohint
+gftools-autohint --fail-ok -o <tmp>/tmpkoyujrq1 <tmp>/tmprgx61apy
+[4/7] fix
+gftools-fix-font -o ../fonts/ttf/Alata-Regular.ttf <tmp>/tmpkoyujrq1
+[5/7] buildOTF
+fontmake --output-path <tmp>/tmpw4arnb8a -o otf -u instance_ufos/Alata-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[6/7] compress
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/Alata-Regular.woff2 ../fonts/ttf/Alata-Regular.ttf
+[7/7] fix
+gftools-fix-font -o ../fonts/otf/Alata-Regular.otf <tmp>/tmpw4arnb8a
+ning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern1.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+
+$ uv python find 3.11.15  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
+
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/Alata-new  (cwd=None, 6s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/Alata/build-new, 2s, exit 1)
+  × Failed to build `pycairo==1.26.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-311/cairo
+      copying cairo/__init__.py -> build/lib.linux-x86_64-cpython-311/cairo
+      copying cairo/__init__.pyi -> build/lib.linux-x86_64-cpython-311/cairo
+      copying cairo/py.typed -> build/lib.linux-x86_64-cpython-311/cairo
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpEHs2Ic/lib/python3.11/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/Alata-new/requirements-verify.txt  (cwd=<scratch>/Alata/build-new, 11s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 0)
+Using Python 3.11.15 environment at: <venvs>/Alata-new
+Checked 137 packages in 6ms
+All installed packages are compatible
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/Alata/build-new, 38s, exit 0)
+[1/7] instantiateUfo
+<venvs>/Alata-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake -i Alata Regular -o ufo -g Alata.glyphs --ufo-structure=json --instance-dir instance_ufos
+[2/7] buildTTF
+<venvs>/Alata-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpxkg_8xlh -o ttf -u instance_ufos/Alata-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[3/7] buildOTF
+<venvs>/Alata-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpuncrgjxk -o otf -u instance_ufos/Alata-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[4/7] autohint
+<venvs>/Alata-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-autohint --fail-ok -o <tmp>/tmpoembfuhd <tmp>/tmpxkg_8xlh
+[5/7] fix
+<venvs>/Alata-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/otf/Alata-Regular.otf <tmp>/tmpuncrgjxk
+[6/7] fix
+<venvs>/Alata-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/ttf/Alata-Regular.ttf <tmp>/tmpoembfuhd
+[7/7] compress
+<venvs>/Alata-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/Alata-Regular.woff2 ../fonts/ttf/Alata-Regular.ttf
+ning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern1.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+Non-existent glyph class public.kern2.KO_softhyphen found in kerning rules.
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Alata/shipped/Alata-Regular.ttf <scratch>/Alata/build-new/fonts/ttf/Alata-Regular.ttf --json logs/dep-security-2026-12-02/Alata/gate-new-Alata-Regular.ttf.json --workdir <scratch>/Alata/gatework-new  (cwd=None, 185s, exit 1)
+Alata-Regular.ttf Alata-Regular.ttf: functional FAIL
+  cmap         PASS 893 codepoints, exact
+  shaping      PASS 7669560 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 2 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 1036 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      FAIL release 654 glyph programs; build 654 glyph programs; gasp {65535: 15} / {65535: 15}
+      - 5 of 654 instructed glyph(s) do not carry the release's program on the release's points (0 programs missing, 0 on other points): exclamdown, questiondown, exclamdown.case, questiondown.case, uni02BB
+      - hinted rendering, FreeType v35 mono, 8-24 ppem: 16 of 17612 glyph sizes differ: uni02BB@8, uni02BB@9, uni02BB@10, uni02BB@11, uni02BB@12
+      - hinted rendering, FreeType v35 gray, 8-24 ppem: 41 of 17612 glyph sizes differ: uni02BB@8, questiondown@9, questiondown.case@9, uni02BB@9, uni02BB@10
+      - ... 1 more
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Alata/shipped/Alata-Regular.ttf <scratch>/Alata/build-old/fonts/ttf/Alata-Regular.ttf --json logs/dep-security-2026-12-02/Alata/gate-old-Alata-Regular.ttf.json --workdir <scratch>/Alata/gatework-old  (cwd=None, 153s, exit 1)
+Alata-Regular.ttf Alata-Regular.ttf: functional FAIL
+  cmap         PASS 893 codepoints, exact
+  shaping      PASS 7669560 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 2 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 1036 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      FAIL release 654 glyph programs; build 654 glyph programs; gasp {65535: 15} / {65535: 15}
+      - 5 of 654 instructed glyph(s) do not carry the release's program on the release's points (0 programs missing, 0 on other points): exclamdown, questiondown, exclamdown.case, questiondown.case, uni02BB
+      - hinted rendering, FreeType v35 mono, 8-24 ppem: 16 of 17612 glyph sizes differ: uni02BB@8, uni02BB@9, uni02BB@10, uni02BB@11, uni02BB@12
+      - hinted rendering, FreeType v35 gray, 8-24 ppem: 41 of 17612 glyph sizes differ: uni02BB@8, questiondown@9, questiondown.case@9, uni02BB@9, uni02BB@10
+      - ... 1 more
+
