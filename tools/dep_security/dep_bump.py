@@ -254,11 +254,11 @@ def plan_file(text, fx, rel, python, workdir, log, extra=None):
     return "\n".join(out) + ("\n" if text.endswith("\n") else ""), changes, relaxed
 
 
-PYPI = {}
+PYPI = {}    # name -> sorted stable releases
+FILES = {}   # (name, version) -> wheel file names
 
 
-def lowest_clean(name, above):
-    """The lowest stable PyPI release of name above `above` that OSV reports nothing for."""
+def pypi(name):
     if name not in PYPI:
         url = f"https://pypi.org/pypi/{name}/json"
         d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "font-repo-census"}), timeout=60))
@@ -270,7 +270,39 @@ def lowest_clean(name, above):
                 continue
             if files and not ver.is_prerelease and not all(f.get("yanked") for f in files):
                 vs.append(ver)
+                FILES[(name, str(ver))] = [f["filename"] for f in files if f["filename"].endswith(".whl")]
         PYPI[name] = sorted(vs)
+    return PYPI[name]
+
+
+def wheel_ok(name, version, python):
+    """Has `name==version` a wheel this Linux x86_64 CPython `python` (e.g. 3.11.15) installs?"""
+    pypi(name)
+    minor = int(python.split(".")[1])
+    for fn in FILES.get((name, str(Version(version))), []):
+        parts = fn[:-4].split("-")
+        if len(parts) < 5:
+            continue
+        pytags, abi, plat = parts[-3].split("."), parts[-2], parts[-1]
+        if not (plat == "any" or ("linux" in plat and "x86_64" in plat)):
+            continue
+        for t in pytags:
+            if t in ("py3", "py2.py3") or t == f"cp3{minor}" or (abi == "abi3" and t.startswith("cp3") and int(t[3:] or 0) <= minor):
+                return True
+    return False
+
+
+def lowest_with_wheel(name, above, python):
+    """The lowest stable release above `above` with a wheel for `python`, if any release has one."""
+    for v in pypi(name):
+        if v > Version(above) and wheel_ok(name, str(v), python):
+            return v
+    return None
+
+
+def lowest_clean(name, above):
+    """The lowest stable PyPI release of name above `above` that OSV reports nothing for."""
+    pypi(name)
     cands = [v for v in PYPI[name] if v > Version(above)]
     if not cands:
         return None
@@ -527,7 +559,16 @@ def run(a):
                 fix = lowest_clean(n, v)
                 if fix and (n not in extra or fix > extra[n]):
                     more[n] = fix
-            if not more or rounds >= 4:
+            # every pin must install on the new Python: a pin without a wheel for it (old Cython
+            # sources do not compile on 3.11: pyclipper 1.3.0.post2, "longintrepr.h", Kite-One
+            # 2026-12-03) moves to the lowest release that has one; a package that never had
+            # wheels (pycairo) stays, and the build leaves it out if it cannot compile here
+            for n, v in pins_of(new):
+                if not wheel_ok(n, v, a.python):
+                    w = lowest_with_wheel(n, v, a.python)
+                    if w and (n not in extra or w > extra[n]) and n not in more:
+                        more[n] = w
+            if not more or rounds >= 6:
                 break
             extra.update(more)
         entry = dict(vulnerable_pins=len(vuln), relaxed=relaxed, rounds=rounds,
