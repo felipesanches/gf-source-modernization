@@ -46,9 +46,15 @@ def message(res, name, evidence_rel):
         if e.get("status") != "PLANNED":
             continue
         ch = e["changes"]
-        lines.append(f"{f}: {e['vulnerable_pins']} pins had published advisories (OSV). Each moves to the lowest "
+        moved = sum(1 for c in ch if c[3])
+        lines.append(f"{f}: {e['vulnerable_pins']} pins had published advisories (OSV). {moved} move to the lowest "
                      f"release without them that resolves with the rest of the file (uv, Python 3.11):")
-        lines += [f"  {n} {old or '(new)'} -> {new}" for n, old, new, _ in ch]
+        lines += [f"  {n} {old} -> {new}" for n, old, new, vuln in ch if vuln]
+        dep = [c for c in ch if not c[3]]
+        if dep:
+            lines.append("Moved with them (required by the updated packages, or by the fontTools update: "
+                         "uharfbuzz for its serializer, ufoLib2 to read JSON UFOs; setuptools below 82 for fs):")
+            lines += [f"  {n} {old or '(new)'} -> {new}" for n, old, new, _ in dep]
         left = e.get("advisories_left") or {}
         if left:
             why = {"protobuf": "diffenator2 requires protobuf<=3.20.3",
