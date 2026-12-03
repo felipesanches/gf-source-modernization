@@ -1,0 +1,69 @@
+{
+ "fork": "https://github.com/googlefonts/Fruktur",
+ "commit": "0f8b79b91438420d4c158890cb28bcb1eef407a0",
+ "families": [
+  "ofl/fruktur"
+ ],
+ "python_new": "3.11.15",
+ "freeze_core": true,
+ "hold": {
+  "fonttools": "4.43.0"
+ },
+ "started": "2026-12-03 04:28:42",
+ "files": {
+  "requirements-test.txt": {
+   "vulnerable_pins": 21,
+   "relaxed": [
+    "protobuf",
+    "fonttools",
+    "lxml"
+   ],
+   "rounds": 1,
+   "extra_floors": {},
+   "status": "UNRESOLVABLE",
+   "error": [
+    "          fontmake[json]==3.11.0",
+    "          fontmake[json]==3.11.1",
+    "          fontmake[json]==3.12.0",
+    "          fontmake[json]==3.12.1",
+    "          fontmake[json]==3.12.2",
+    "      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude",
+    "      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are",
+    "      incompatible.",
+    "      And because you require fontmake[json]>=3.9.0, we can conclude that your",
+    "      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.",
+    "      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can",
+    "      conclude that your requirements are unsatisfiable."
+   ]
+  },
+  "requirements.txt": {
+   "vulnerable_pins": 22,
+   "relaxed": [
+    "protobuf",
+    "fonttools",
+    "lxml"
+   ],
+   "rounds": 1,
+   "extra_floors": {},
+   "status": "UNRESOLVABLE",
+   "error": [
+    "          fontmake[json]==3.11.0",
+    "          fontmake[json]==3.11.1",
+    "          fontmake[json]==3.12.0",
+    "          fontmake[json]==3.12.1",
+    "          fontmake[json]==3.12.2",
+    "      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude",
+    "      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are",
+    "      incompatible.",
+    "      And because you require fontmake[json]>=3.9.0, we can conclude that your",
+    "      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.",
+    "      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can",
+    "      conclude that your requirements are unsatisfiable."
+   ]
+  }
+ },
+ "ci_python": [
+  "3.10"
+ ],
+ "finished": "2026-12-03 04:28:44"
+}

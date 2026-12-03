@@ -1,0 +1,130 @@
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/floors-try1.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.29.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/floors-try2.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fontmake[json] are available:
+          fontmake[json]<=3.9.0
+          fontmake[json]==3.10.0
+          fontmake[json]==3.10.1
+          fontmake[json]==3.11.0
+          fontmake[json]==3.11.1
+          fontmake[json]==3.12.0
+          fontmake[json]==3.12.1
+          fontmake[json]==3.12.2
+      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude
+      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are
+      incompatible.
+      And because you require fontmake[json]>=3.9.0, we can conclude that your
+      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.
+      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/floors-try3.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/resolved-try3.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fontmake[json] are available:
+          fontmake[json]<=3.9.0
+          fontmake[json]==3.10.0
+          fontmake[json]==3.10.1
+          fontmake[json]==3.11.0
+          fontmake[json]==3.11.1
+          fontmake[json]==3.12.0
+          fontmake[json]==3.12.1
+          fontmake[json]==3.12.2
+      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude
+      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are
+      incompatible.
+      And because you require fontmake[json]>=3.9.0, we can conclude that your
+      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.
+      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/floors-try4.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/resolved-try4.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fontmake[json] are available:
+          fontmake[json]<=3.9.0
+          fontmake[json]==3.10.0
+          fontmake[json]==3.10.1
+          fontmake[json]==3.11.0
+          fontmake[json]==3.11.1
+          fontmake[json]==3.12.0
+          fontmake[json]==3.12.1
+          fontmake[json]==3.12.2
+      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude
+      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are
+      incompatible.
+      And because you require fontmake[json]>=3.9.0, we can conclude that your
+      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.
+      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.29.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fontmake[json] are available:
+          fontmake[json]<=3.9.0
+          fontmake[json]==3.10.0
+          fontmake[json]==3.10.1
+          fontmake[json]==3.11.0
+          fontmake[json]==3.11.1
+          fontmake[json]==3.12.0
+          fontmake[json]==3.12.1
+          fontmake[json]==3.12.2
+      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude
+      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are
+      incompatible.
+      And because you require fontmake[json]>=3.9.0, we can conclude that your
+      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.
+      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try3.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try3.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fontmake[json] are available:
+          fontmake[json]<=3.9.0
+          fontmake[json]==3.10.0
+          fontmake[json]==3.10.1
+          fontmake[json]==3.11.0
+          fontmake[json]==3.11.1
+          fontmake[json]==3.12.0
+          fontmake[json]==3.12.1
+          fontmake[json]==3.12.2
+      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude
+      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are
+      incompatible.
+      And because you require fontmake[json]>=3.9.0, we can conclude that your
+      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.
+      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try4.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try4.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fontmake[json] are available:
+          fontmake[json]<=3.9.0
+          fontmake[json]==3.10.0
+          fontmake[json]==3.10.1
+          fontmake[json]==3.11.0
+          fontmake[json]==3.11.1
+          fontmake[json]==3.12.0
+          fontmake[json]==3.12.1
+          fontmake[json]==3.12.2
+      and fontmake==3.9.0 depends on fonttools[lxml]>=4.50.0, we can conclude
+      that fontmake<3.10.0, fonttools<4.50.0, fontmake[json]>=3.9.0 are
+      incompatible.
+      And because you require fontmake[json]>=3.9.0, we can conclude that your
+      requirements, fontmake<3.10.0, fonttools<4.50.0 are incompatible.
+      And because you require fontmake==3.9.0 and fonttools==4.43.0, we can
+      conclude that your requirements are unsatisfiable.
+
