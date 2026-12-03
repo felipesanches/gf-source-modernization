@@ -6,7 +6,8 @@
  ],
  "python_new": "3.11.15",
  "freeze_core": false,
- "started": "2026-12-03 03:33:05",
+ "hold": {},
+ "started": "2026-12-03 04:05:39",
  "files": {
   "requirements.txt": {
    "vulnerable_pins": 17,
@@ -188,6 +189,12 @@
      true
     ],
     [
+     "ufo2ft",
+     "2.27.0",
+     "2.31.0",
+     false
+    ],
+    [
      "ufoLib2",
      "0.13.1",
      "0.17.1",
@@ -257,13 +264,25 @@
    ]
   },
   "new": {
-   "python": null,
-   "error": "python 3.11.15: gftools builder sources/config.yaml failed:            ^^^^^^^^^^^^^^^^^^^ |   File \"<venvs>/Calistoga-new/lib/python3.11/site-packages/fontmake/font_project.py\", line 535, in save_otfs |     for font, ufo in zip(fonts, ufos): |   File \"<venvs>/Calistoga-new/lib/python3.11/site-packages/fontmake/font_project.py\", line 396, in _iter_compile |     raise FontmakeError(\"Compiling UFO failed\", ufo.path) from e | fontmake.errors.FontmakeError: In 'Calistoga.glyphs' -> 'master_ufo/Calistoga-Regular.designspace' -> 'instance_ufo/Calistoga-Regular.ufo': Compiling UFO failed: '<' not supported between instances of 'GlyphName' and 'GlyphName'",
+   "python": "3.11.15",
+   "error": null,
    "not_installed": [
     "pycairo"
    ]
   }
  },
+ "gate_new": [
+  {
+   "file": "Calistoga-Regular.ttf",
+   "source": "fonts/ttf/Calistoga-Regular.ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "cmap",
+    "shaping",
+    "hinting"
+   ]
+  }
+ ],
  "gate_old": [
   {
    "file": "Calistoga-Regular.ttf",
@@ -275,6 +294,9 @@
    ]
   }
  ],
- "verdict": "NEW-BUILD-FAILED",
- "finished": "2026-12-03 03:38:18"
+ "old_vs_new": {
+  "Calistoga-Regular.ttf": "GPOS GSUB glyf"
+ },
+ "verdict": "REGRESSION",
+ "finished": "2026-12-03 04:12:20"
 }
