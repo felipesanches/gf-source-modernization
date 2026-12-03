@@ -119,3 +119,294 @@ $ uv pip install -q -r requirements.txt  (cwd=<scratch>/DTPhudu/build-old, 9s, e
       hint: This usually indicates a problem with the package or the build
       environment.
 
+$ uv pip install -q --no-deps -r <venvs>/DTPhudu-old/requirements-verify.txt  (cwd=<scratch>/DTPhudu/build-old, 13s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.8.20 environment at: <venvs>/DTPhudu-old
+Checked 107 packages in 8ms
+Found 1 incompatibility
+The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/DTPhudu/build-old, 29s, exit 0)
+INFO:fontmake.font_project:Building master UFOs and designspace from Glyphs source
+INFO:fontmake.font_project:Building variable fonts ../fonts/variable/Phudu-VF.ttf
+INFO:<venvs>/DTPhudu-old/lib/python3.8/site-packages/axisregistry/__init__.py:Building STAT table
+INFO:GFBuilder:Postprocessing font ../fonts/variable/Phudu[wght].ttf
+WARNING:gftools.fix:Cannot remove tables '['MVAR']' since they are not in the font.
+INFO:gftools.fix:Added a Variations PostScript Name Prefix (NameID 25) 'Phudu'
+INFO:GFBuilder:Creating static fonts from Phudu.glyphs
+INFO:fontmake.font_project:Building master UFOs and designspace from Glyphs source
+INFO:fontmake.font_project:Interpolating master UFOs from designspace
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Light"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Regular"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Medium"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu SemiBold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Bold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu ExtraBold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Black"
+INFO:fontmake.font_project:Building TTF for Phudu-Light
+INFO:fontmake.font_project:Saving <tmp>/tmp4d1eo_9y/Phudu-Light.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Regular
+INFO:fontmake.font_project:Saving <tmp>/tmp4d1eo_9y/Phudu-Regular.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Medium
+INFO:fontmake.font_project:Saving <tmp>/tmp4d1eo_9y/Phudu-Medium.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-SemiBold
+INFO:fontmake.font_project:Saving <tmp>/tmp4d1eo_9y/Phudu-SemiBold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Bold
+INFO:fontmake.font_project:Saving <tmp>/tmp4d1eo_9y/Phudu-Bold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-ExtraBold
+INFO:fontmake.font_project:Saving <tmp>/tmp4d1eo_9y/Phudu-ExtraBold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Black
+INFO:fontmake.font_project:Saving <tmp>/tmp4d1eo_9y/Phudu-Black.ttf
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Bold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Bold.ttf
+Processing ../fonts/ttf/Phudu-Bold.ttf => ../fonts/ttf/Phudu-Bold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Black.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Black.ttf
+Processing ../fonts/ttf/Phudu-Black.ttf => ../fonts/ttf/Phudu-Black.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-ExtraBold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-ExtraBold.ttf
+Processing ../fonts/ttf/Phudu-ExtraBold.ttf => ../fonts/ttf/Phudu-ExtraBold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Light.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Light.ttf
+Processing ../fonts/ttf/Phudu-Light.ttf => ../fonts/ttf/Phudu-Light.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Regular.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Regular.ttf
+Processing ../fonts/ttf/Phudu-Regular.ttf => ../fonts/ttf/Phudu-Regular.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-SemiBold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-SemiBold.ttf
+Processing ../fonts/ttf/Phudu-SemiBold.ttf => ../fonts/ttf/Phudu-SemiBold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Medium.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Medium.ttf
+Processing ../fonts/ttf/Phudu-Medium.ttf => ../fonts/ttf/Phudu-Medium.woff2
+INFO:GFBuilder:Building variable, static, webfont completed. All done!
+INFO:GFBuilder:Removing auxiliary dirs/files {'instance_ufo', 'master_ufo'}
+
+$ uv python find 3.11.15  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
+
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/DTPhudu-new  (cwd=None, 5s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/DTPhudu/build-new, 5s, exit 1)
+  × Failed to build `pycairo==1.21.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta:__legacy__.build_wheel` failed (exit
+      status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpmgDpUq/lib/python3.11/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/DTPhudu-new/requirements-verify.txt  (cwd=<scratch>/DTPhudu/build-new, 15s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.11.15 environment at: <venvs>/DTPhudu-new
+Checked 108 packages in 6ms
+Found 1 incompatibility
+The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/DTPhudu/build-new, 51s, exit 0)
+ setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'idotaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'idotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'igrave' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ihookabove' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'iogonek' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'itilde' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'jacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'jcircumflex' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'kcommaaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'lacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'lcaron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'lcommaaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ldotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'macute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'nacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ncaron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ncommaaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ndotaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ndotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ntilde' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'oacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ocaron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ocircumflex' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ocircumflexdotbelow' (1 vs. 3, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ocircumflexhookabove' (1 vs. 3, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ocircumflextilde' (1 vs. 3, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'odieresis' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'odieresismacron' (1 vs. 3, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'odotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ograve' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ohookabove' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ohornacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ohorndotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ohorngrave' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ohornhookabove' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ohorntilde' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ohungarumlaut' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'omacron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'omacronacute' (1 vs. 3, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'omacrongrave' (1 vs. 3, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'oslash' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'otilde' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'racute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'rcaron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'rcommaaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'sacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'scaron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'scedilla' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'scircumflex' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'scommaaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'sdotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'tcaron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'tcedilla' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'tcommaaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'tdotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ubreve' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ucircumflex' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'udieresis' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'udotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ugrave' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uhookabove' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uhornacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uhorndotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uhorngrave' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uhornhookabove' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uhorntilde' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uhungarumlaut' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'umacron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'uring' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'utilde' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'wacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'wcircumflex' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'wdieresis' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'wgrave' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'yacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ycircumflex' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ydieresis' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ydotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ygrave' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'yhookabove' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'ytilde' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'zacute' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'zcaron' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'zdotaccent' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'zdotbelow' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+ERROR:ufo2ft.instructionCompiler:Number of components differ between UFO and TTF in glyph 'quotedblright' (1 vs. 2, not setting component flags fromUFO. They may still be set heuristically.
+INFO:<venvs>/DTPhudu-new/lib/python3.11/site-packages/axisregistry/__init__.py:Building STAT table
+INFO:GFBuilder:Postprocessing font ../fonts/variable/Phudu[wght].ttf
+WARNING:gftools.fix:Cannot remove tables '['MVAR']' since they are not in the font.
+INFO:gftools.fix:Added a Variations PostScript Name Prefix (NameID 25) 'Phudu'
+INFO:GFBuilder:Creating static fonts from Phudu.glyphs
+INFO:fontmake.font_project:Building master UFOs and designspace from Glyphs source
+INFO:fontmake.font_project:Interpolating master UFOs from designspace
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Light"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Regular"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Medium"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu SemiBold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Bold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu ExtraBold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Black"
+INFO:fontmake.font_project:Building TTF for Phudu-Light
+INFO:fontmake.font_project:Saving <tmp>/tmp6hpd0b9f/Phudu-Light.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Regular
+INFO:fontmake.font_project:Saving <tmp>/tmp6hpd0b9f/Phudu-Regular.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Medium
+INFO:fontmake.font_project:Saving <tmp>/tmp6hpd0b9f/Phudu-Medium.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-SemiBold
+INFO:fontmake.font_project:Saving <tmp>/tmp6hpd0b9f/Phudu-SemiBold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Bold
+INFO:fontmake.font_project:Saving <tmp>/tmp6hpd0b9f/Phudu-Bold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-ExtraBold
+INFO:fontmake.font_project:Saving <tmp>/tmp6hpd0b9f/Phudu-ExtraBold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Black
+INFO:fontmake.font_project:Saving <tmp>/tmp6hpd0b9f/Phudu-Black.ttf
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Bold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Bold.ttf
+Processing ../fonts/ttf/Phudu-Bold.ttf => ../fonts/ttf/Phudu-Bold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Black.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Black.ttf
+Processing ../fonts/ttf/Phudu-Black.ttf => ../fonts/ttf/Phudu-Black.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-ExtraBold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-ExtraBold.ttf
+Processing ../fonts/ttf/Phudu-ExtraBold.ttf => ../fonts/ttf/Phudu-ExtraBold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Light.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Light.ttf
+Processing ../fonts/ttf/Phudu-Light.ttf => ../fonts/ttf/Phudu-Light.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Regular.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Regular.ttf
+Processing ../fonts/ttf/Phudu-Regular.ttf => ../fonts/ttf/Phudu-Regular.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-SemiBold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-SemiBold.ttf
+Processing ../fonts/ttf/Phudu-SemiBold.ttf => ../fonts/ttf/Phudu-SemiBold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Medium.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Medium.ttf
+Processing ../fonts/ttf/Phudu-Medium.ttf => ../fonts/ttf/Phudu-Medium.woff2
+INFO:GFBuilder:Building variable, static, webfont completed. All done!
+INFO:GFBuilder:Removing auxiliary dirs/files {'master_ufo', 'instance_ufo'}
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/DTPhudu/shipped/Phudu[wght].ttf <scratch>/DTPhudu/build-new/fonts/variable/Phudu[wght].ttf --json logs/dep-security-2026-12-02/DTPhudu-frozen-core/gate-new-Phudu[wght].ttf.json --workdir <scratch>/DTPhudu/gatework-new  (cwd=None, 137s, exit 1)
+Phudu[wght].ttf Phudu[wght].ttf: functional FAIL
+  cmap         PASS 567 codepoints, exact
+  shaping      FAIL 4330378 runs shaped, 616051 differ
+      - GSUB aalt on: 1001 of 3913 runs differ
+      - language system DFLT/MAH: 62369 of 253356 runs differ
+      - language system latn/AZE: 61409 of 253407 runs differ
+      - ... 8 more
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 604 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/DTPhudu/shipped/Phudu[wght].ttf <scratch>/DTPhudu/build-old/fonts/variable/Phudu[wght].ttf --json logs/dep-security-2026-12-02/DTPhudu-frozen-core/gate-old-Phudu[wght].ttf.json --workdir <scratch>/DTPhudu/gatework-old  (cwd=None, 95s, exit 1)
+Phudu[wght].ttf Phudu[wght].ttf: functional FAIL
+  cmap         PASS 567 codepoints, exact
+  shaping      FAIL 4330429 runs shaped, 614090 differ
+      - language system DFLT/MAH: 61409 of 253407 runs differ
+      - language system latn/AZE: 61409 of 253407 runs differ
+      - language system latn/CRT: 61409 of 253407 runs differ
+      - ... 7 more
+  rendering    PASS diffenator3 0 glyph / 27 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 604 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+

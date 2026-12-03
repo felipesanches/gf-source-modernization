@@ -6,7 +6,7 @@
  ],
  "python_new": "3.11.15",
  "freeze_core": true,
- "started": "2026-12-03 03:19:34",
+ "started": "2026-12-03 03:59:12",
  "files": {
   "requirements.txt": {
    "vulnerable_pins": 17,
@@ -16,13 +16,7 @@
    "rounds": 2,
    "extra_floors": {
     "setuptools": "84.1.0",
-    "cmarkgfm": "2022.10.27",
     "compreffor": "0.5.3",
-    "markupsafe": "2.1.2",
-    "openstep-plist": "0.3.0.post1",
-    "psutil": "5.9.4",
-    "pyclipper": "1.3.0.post4",
-    "simplejson": "3.18.1",
     "skia-pathops": "0.7.3"
    },
    "status": "PLANNED",
@@ -172,6 +166,12 @@
      true
     ],
     [
+     "ufo2ft",
+     "2.28.0",
+     "2.31.0",
+     false
+    ],
+    [
      "ufoLib2",
      "0.13.1",
      "0.17.1",
@@ -243,13 +243,23 @@
    ]
   },
   "new": {
-   "python": null,
-   "error": "python 3.11.15: gftools builder sources/config.yaml failed:     FontProject().run_from_glyphs(source, **args) |   File \"<venvs>/DTPhudu-new/lib/python3.11/site-packages/fontmake/font_project.py\", line 787, in run_from_glyphs |     self.run_from_designspace(designspace_path, **kwargs) |   File \"<venvs>/DTPhudu-new/lib/python3.11/site-packages/fontmake/font_project.py\", line 1080, in run_from_designspace |     raise FontmakeError( | fontmake.errors.FontmakeError: In 'Phudu.glyphs' -> 'master_ufo/Phudu.designspace': Generating fonts from Designspace failed: '<' not supported between instances of 'GlyphName' and 'GlyphName'",
+   "python": "3.11.15",
+   "error": null,
    "not_installed": [
     "pycairo"
    ]
   }
  },
+ "gate_new": [
+  {
+   "file": "Phudu[wght].ttf",
+   "source": "fonts/variable/Phudu[wght].ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "shaping"
+   ]
+  }
+ ],
  "gate_old": [
   {
    "file": "Phudu[wght].ttf",
@@ -260,6 +270,9 @@
    ]
   }
  ],
- "verdict": "NEW-BUILD-FAILED",
- "finished": "2026-12-03 03:23:13"
+ "old_vs_new": {
+  "Phudu[wght].ttf": "GDEF GPOS GSUB HVAR STAT fvar glyf gvar loca name"
+ },
+ "verdict": "REGRESSION",
+ "finished": "2026-12-03 04:05:37"
 }
