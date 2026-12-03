@@ -123,15 +123,38 @@ CAPS = {
 }
 
 
+# Optional dependencies a frozen file installs without naming the extra that declares their
+# minimum version (pip freeze drops extras): requested here when the companion package is in the
+# file, so uv enforces those minimums. fontTools >= 4.5x calls uharfbuzz.serialize_with_tag
+# (repacker extra); with the frozen uharfbuzz every GSUB/GPOS build failed (Agu-Display trial,
+# "module 'uharfbuzz' has no attribute 'serialize_with_tag'", 2026-12-03).
+EXTRAS = {
+    "fonttools": {"repacker": "uharfbuzz", "ufo": "fs", "lxml": "lxml", "woff": "brotli", "unicode": "unicodedata2"},
+    "ufo2ft": {"cffsubr": "cffsubr", "compreffor": "compreffor"},
+}
+
+
+# Version couplings no package declares, measured: (package, above this version, needs package,
+# at least this version). See tools/dep_security/probes/.
+IMPLIES = [
+    # fontTools > 4.55.3 annotates Transform with string types; ufoLib2 < 0.17.1 (cattrs) cannot
+    # read fontmake's JSON instance UFOs back ("Not enough values ... ForwardRef('float')"):
+    # every instance build fails (Agu-Display, probes/ufolib2_json_load.py, 2026-12-03)
+    ("fonttools", "4.55.3", "ufolib2", "0.17.1"),
+]
+
+
 def compile_floors(reqs, floors, python, workdir, log, tag):
     """uv's lowest resolution of reqs (parsed lines) with name -> minimum version floors."""
     lines = []
+    present = {canonicalize_name(r.name) for r, _, _ in reqs if r is not None}
     for r, pin, raw in reqs:
         if r is None:
             lines.append(raw)
             continue
         name = canonicalize_name(r.name)
-        extras = f"[{','.join(sorted(r.extras))}]" if r.extras else ""
+        ex = set(r.extras) | {e for e, trig in EXTRAS.get(name, {}).items() if trig in present}
+        extras = f"[{','.join(sorted(ex))}]" if ex else ""
         marker = f"; {r.marker}" if r.marker else ""
         spec = f">={floors[name]}" if name in floors else (f">={pin}" if pin else str(r.specifier))
         lines.append(f"{r.name}{extras}{spec}{marker}")
@@ -178,6 +201,9 @@ def plan_file(text, fx, rel, python, workdir, log, extra=None):
     for n, v in (extra or {}).items():  # floors learnt from a previous round's OSV re-check
         if n in floors:
             floors[n] = max(floors[n], v)
+    for a_, above, b_, least in IMPLIES:
+        if a_ in floors and b_ in floors and floors[a_] > Version(above):
+            floors[b_] = max(floors[b_], Version(least))
     relaxed, n = [], 0
     while True:
         n += 1
@@ -324,6 +350,17 @@ def build(src, reqfile_text, reqname, pythons, label, outdir, log):
                     if not (p and canonicalize_name(p[0].name) in excluded):
                         fh.write(ln + "\n")
             r = sh(["uv", "pip", "install", "-q", "--no-deps", "-r", filt], cwd=work, env=env, log=log, timeout=3600)
+        for _ in range(3 if excluded and not r.returncode else 0):
+            # --no-deps skips requirements the freeze lacks on this Python (a freeze made on 3.11
+            # has no exceptiongroup, which cattrs needs below 3.11): add what `uv pip check` says is
+            # missing, as pip's own -r install would, except the packages left out above
+            chk = sh(["uv", "pip", "check"], env=env, log=log)
+            miss = {m.group(1): m.group(2) for m in re.finditer(
+                r"requires `([A-Za-z0-9_.-]+)([^`;]*)(?:;[^`]*)?`, but it's not installed", chk.stdout + chk.stderr)}
+            miss = {k: v for k, v in miss.items() if canonicalize_name(k) not in excluded}
+            if not miss:
+                break
+            sh(["uv", "pip", "install", "-q", "--no-deps"] + [k + v.strip() for k, v in miss.items()], env=env, log=log)
         if r.returncode:
             last = f"python {py}: install failed: " + " | ".join(r.stderr.strip().splitlines()[-6:])
             continue
@@ -376,6 +413,8 @@ print(" ".join(diff) if diff else "IDENTICAL")
 def gate(gf, ref, family, built_dir, label, outdir, log):
     res = []
     for src, dest in shipped_files(gf, ref, family):
+        if not dest.lower().endswith((".ttf", ".otf")):
+            continue
         built = os.path.join(built_dir, src)
         shipped = os.path.join(os.path.dirname(built_dir), "shipped", os.path.basename(dest))  # scratch, not evidence
         os.makedirs(os.path.dirname(shipped), exist_ok=True)
@@ -385,6 +424,7 @@ def gate(gf, ref, family, built_dir, label, outdir, log):
             res.append(dict(file=dest, source=src, verdict="NOT BUILT"))
             continue
         j = os.path.join(outdir, f"gate-{label}-{os.path.basename(dest)}.json")
+        os.makedirs(os.path.join(os.path.dirname(built_dir), f"gatework-{label}"), exist_ok=True)
         r = sh([GATE_PY, os.path.join(REPO, "tools", "functional_gate.py"), shipped, built, "--json", j,
                 "--workdir", os.path.join(os.path.dirname(built_dir), f"gatework-{label}")], log=log, timeout=7200)
         verdict = {0: "PASS", 1: "FAIL"}.get(r.returncode, "ERROR")
@@ -399,6 +439,8 @@ def gate(gf, ref, family, built_dir, label, outdir, log):
 def compare_builds(old_dir, new_dir, files):
     out = {}
     for src, dest in files:
+        if not dest.lower().endswith((".ttf", ".otf")):
+            continue
         a, b = os.path.join(old_dir, src), os.path.join(new_dir, src)
         if os.path.exists(a) and os.path.exists(b):
             r = subprocess.run([GATE_PY, "-c", COMPARE, a, b], capture_output=True, text=True)
