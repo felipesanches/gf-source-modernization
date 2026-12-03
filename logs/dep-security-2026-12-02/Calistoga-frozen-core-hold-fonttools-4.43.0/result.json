@@ -1,0 +1,306 @@
+{
+ "fork": "https://github.com/googlefonts/Calistoga",
+ "commit": "61662683b93028d797e7ddb327fd33ff7e2838d4",
+ "families": [
+  "ofl/calistoga"
+ ],
+ "python_new": "3.11.15",
+ "freeze_core": true,
+ "hold": {
+  "fonttools": "4.43.0"
+ },
+ "started": "2026-12-03 04:38:10",
+ "files": {
+  "requirements.txt": {
+   "vulnerable_pins": 17,
+   "relaxed": [
+    "protobuf",
+    "fonttools",
+    "lxml"
+   ],
+   "rounds": 2,
+   "extra_floors": {
+    "setuptools": "84.1.0",
+    "cmarkgfm": "2022.10.27",
+    "compreffor": "0.5.3",
+    "markupsafe": "2.1.2",
+    "numpy": "1.23.2",
+    "openstep-plist": "0.3.0.post1",
+    "psutil": "5.9.4",
+    "pyclipper": "1.3.0.post4",
+    "pygit2": "1.10.1",
+    "simplejson": "3.18.1",
+    "skia-pathops": "0.7.3",
+    "uharfbuzz": "0.31.0"
+   },
+   "status": "PLANNED",
+   "changes": [
+    [
+     "Brotli",
+     "1.0.9",
+     "1.2.1",
+     true
+    ],
+    [
+     "certifi",
+     "2021.10.8",
+     "2026.10.18",
+     true
+    ],
+    [
+     "cffi",
+     "1.15.0",
+     "2.0.0",
+     false
+    ],
+    [
+     "cmarkgfm",
+     "0.8.0",
+     "2022.10.27",
+     false
+    ],
+    [
+     "compreffor",
+     "0.5.1.post1",
+     "0.5.3",
+     false
+    ],
+    [
+     "GitPython",
+     "3.1.37",
+     "3.2.1",
+     true
+    ],
+    [
+     "idna",
+     "3.3",
+     "3.15",
+     true
+    ],
+    [
+     "Jinja2",
+     "3.1.2",
+     "3.1.6",
+     true
+    ],
+    [
+     "lxml",
+     "4.8.0",
+     "4.9.4",
+     true
+    ],
+    [
+     "MarkupSafe",
+     "2.1.1",
+     "2.1.2",
+     false
+    ],
+    [
+     "numpy",
+     "1.22.3",
+     "1.23.2",
+     false
+    ],
+    [
+     "openstep-plist",
+     "0.3.0",
+     "0.3.0.post1",
+     false
+    ],
+    [
+     "Pillow",
+     "9.1.1",
+     "13.0.0",
+     true
+    ],
+    [
+     "protobuf",
+     "3.20.1",
+     "3.20.3",
+     true
+    ],
+    [
+     "psutil",
+     "5.9.0",
+     "5.9.4",
+     false
+    ],
+    [
+     "pyclipper",
+     "1.3.0.post2",
+     "1.3.0.post4",
+     false
+    ],
+    [
+     "pygit2",
+     "1.9.1",
+     "1.10.1",
+     false
+    ],
+    [
+     "Pygments",
+     "2.12.0",
+     "2.20.0",
+     true
+    ],
+    [
+     "PyJWT",
+     "2.4.0",
+     "2.15.0",
+     true
+    ],
+    [
+     "PyNaCl",
+     "1.5.0",
+     "1.6.2",
+     true
+    ],
+    [
+     "requests",
+     "2.27.1",
+     "2.33.0",
+     true
+    ],
+    [
+     "sh",
+     "1.14.2",
+     "2.2.4",
+     true
+    ],
+    [
+     "simplejson",
+     "3.17.6",
+     "3.18.1",
+     false
+    ],
+    [
+     "skia-pathops",
+     "0.7.2",
+     "0.7.3",
+     false
+    ],
+    [
+     "skia-python",
+     "87.4",
+     "144.0.post1",
+     true
+    ],
+    [
+     "soupsieve",
+     "2.3.2.post1",
+     "4.0",
+     true
+    ],
+    [
+     "ufo2ft",
+     "2.27.0",
+     "2.31.0",
+     false
+    ],
+    [
+     "uharfbuzz",
+     "0.25.0",
+     "0.31.0",
+     false
+    ],
+    [
+     "unicodedata2",
+     "14.0.0",
+     "15.0.0",
+     false
+    ],
+    [
+     "urllib3",
+     "1.26.9",
+     "2.8.0",
+     true
+    ],
+    [
+     "pip",
+     "",
+     "26.3",
+     false
+    ],
+    [
+     "setuptools",
+     "",
+     "81.0.0",
+     false
+    ],
+    [
+     "zopfli",
+     "",
+     "0.4.3",
+     false
+    ]
+   ],
+   "advisories_left": {
+    "fonttools==4.43.0": [
+     "GHSA-768j-98cg-p3fv",
+     "PYSEC-2026-1389"
+    ],
+    "lxml==4.9.4": [
+     "GHSA-vfmq-68hx-4jfw",
+     "PYSEC-2026-87"
+    ],
+    "protobuf==3.20.3": [
+     "GHSA-7gcm-g887-7qv7",
+     "GHSA-8qvm-5x2c-j2w7",
+     "PYSEC-2026-1805",
+     "PYSEC-2026-1806"
+    ],
+    "setuptools==81.0.0": [
+     "GHSA-h35f-9h28-mq5c",
+     "GHSA-xmj3-9gf7-h52w",
+     "PYSEC-2026-3447"
+    ]
+   }
+  }
+ },
+ "ci_python": [
+  "3.8"
+ ],
+ "build": {
+  "old": {
+   "python": "3.8",
+   "error": null,
+   "not_installed": [
+    "pycairo"
+   ]
+  },
+  "new": {
+   "python": "3.11.15",
+   "error": null,
+   "not_installed": [
+    "pycairo"
+   ]
+  }
+ },
+ "gate_new": [
+  {
+   "file": "Calistoga-Regular.ttf",
+   "source": "fonts/ttf/Calistoga-Regular.ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "cmap",
+    "shaping"
+   ]
+  }
+ ],
+ "gate_old": [
+  {
+   "file": "Calistoga-Regular.ttf",
+   "source": "fonts/ttf/Calistoga-Regular.ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "cmap",
+    "shaping"
+   ]
+  }
+ ],
+ "old_vs_new": {
+  "Calistoga-Regular.ttf": "GPOS GSUB"
+ },
+ "verdict": "REGRESSION",
+ "finished": "2026-12-03 04:47:00"
+}
