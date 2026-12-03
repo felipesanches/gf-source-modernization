@@ -1,0 +1,253 @@
+{
+ "fork": "https://github.com/googlefonts/instrument-sans",
+ "commit": "7fa22308a3d0c94ee2b3cd537a1196b65db34a3e",
+ "families": [
+  "ofl/instrumentsans"
+ ],
+ "python_new": "3.11.15",
+ "freeze_core": true,
+ "hold": {
+  "fonttools": "4.57.0"
+ },
+ "started": "2026-12-03 06:48:31",
+ "files": {
+  "requirements.txt": {
+   "vulnerable_pins": 19,
+   "relaxed": [
+    "protobuf"
+   ],
+   "rounds": 2,
+   "extra_floors": {
+    "fonttools": "4.60.2",
+    "setuptools": "84.1.0",
+    "markupsafe": "2.1.2",
+    "simplejson": "3.18.1"
+   },
+   "status": "PLANNED",
+   "changes": [
+    [
+     "Brotli",
+     "1.0.9",
+     "1.2.1",
+     true
+    ],
+    [
+     "certifi",
+     "2022.9.24",
+     "2026.10.18",
+     true
+    ],
+    [
+     "cffi",
+     "1.15.1",
+     "2.0.0",
+     false
+    ],
+    [
+     "fonttools",
+     "4.38.0",
+     "4.57.0",
+     true
+    ],
+    [
+     "GitPython",
+     "3.1.29",
+     "3.2.1",
+     true
+    ],
+    [
+     "idna",
+     "3.4",
+     "3.15",
+     true
+    ],
+    [
+     "Jinja2",
+     "3.1.2",
+     "3.1.6",
+     true
+    ],
+    [
+     "lxml",
+     "4.9.1",
+     "6.1.0",
+     true
+    ],
+    [
+     "MarkupSafe",
+     "2.1.1",
+     "2.1.2",
+     false
+    ],
+    [
+     "orjson",
+     "3.8.3",
+     "3.11.6",
+     true
+    ],
+    [
+     "Pillow",
+     "9.3.0",
+     "13.0.0",
+     true
+    ],
+    [
+     "Pygments",
+     "2.13.0",
+     "2.20.0",
+     true
+    ],
+    [
+     "PyJWT",
+     "2.6.0",
+     "2.15.0",
+     true
+    ],
+    [
+     "PyNaCl",
+     "1.5.0",
+     "1.6.2",
+     true
+    ],
+    [
+     "requests",
+     "2.28.1",
+     "2.33.0",
+     true
+    ],
+    [
+     "sh",
+     "1.14.3",
+     "2.2.4",
+     true
+    ],
+    [
+     "simplejson",
+     "3.18.0",
+     "3.18.1",
+     false
+    ],
+    [
+     "skia-python",
+     "87.5",
+     "144.0.post1",
+     true
+    ],
+    [
+     "soupsieve",
+     "2.3.2.post1",
+     "4.0",
+     true
+    ],
+    [
+     "ufoLib2",
+     "0.14.0",
+     "0.17.1",
+     false
+    ],
+    [
+     "unicodedata2",
+     "15.0.0",
+     "15.1.0",
+     false
+    ],
+    [
+     "urllib3",
+     "1.26.13",
+     "2.8.0",
+     true
+    ],
+    [
+     "zipp",
+     "3.11.0",
+     "3.19.1",
+     true
+    ],
+    [
+     "pip",
+     "",
+     "26.3",
+     false
+    ],
+    [
+     "setuptools",
+     "",
+     "81.0.0",
+     false
+    ]
+   ],
+   "advisories_left": {
+    "fonttools==4.57.0": [
+     "GHSA-768j-98cg-p3fv",
+     "PYSEC-2026-1389"
+    ],
+    "protobuf==3.20.3": [
+     "GHSA-7gcm-g887-7qv7",
+     "GHSA-8qvm-5x2c-j2w7",
+     "PYSEC-2026-1805",
+     "PYSEC-2026-1806"
+    ],
+    "setuptools==81.0.0": [
+     "GHSA-h35f-9h28-mq5c",
+     "GHSA-xmj3-9gf7-h52w",
+     "PYSEC-2026-3447"
+    ]
+   }
+  }
+ },
+ "ci_python": [],
+ "build": {
+  "old": {
+   "python": "3.11.15",
+   "error": null,
+   "not_installed": [
+    "pycairo"
+   ]
+  },
+  "new": {
+   "python": "3.11.15",
+   "error": null,
+   "not_installed": [
+    "pycairo"
+   ]
+  }
+ },
+ "gate_new": [
+  {
+   "file": "InstrumentSans[wdth,wght].ttf",
+   "source": "fonts/variable/InstrumentSans[wdth,wght].ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "shaping"
+   ]
+  },
+  {
+   "file": "InstrumentSans-Italic[wdth,wght].ttf",
+   "source": "fonts/variable/InstrumentSans-Italic[wdth,wght].ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "shaping"
+   ]
+  }
+ ],
+ "gate_old": [
+  {
+   "file": "InstrumentSans[wdth,wght].ttf",
+   "source": "fonts/variable/InstrumentSans[wdth,wght].ttf",
+   "verdict": "PASS",
+   "failed": []
+  },
+  {
+   "file": "InstrumentSans-Italic[wdth,wght].ttf",
+   "source": "fonts/variable/InstrumentSans-Italic[wdth,wght].ttf",
+   "verdict": "PASS",
+   "failed": []
+  }
+ ],
+ "old_vs_new": {
+  "InstrumentSans[wdth,wght].ttf": "GDEF GPOS GSUB HVAR STAT fvar gvar name",
+  "InstrumentSans-Italic[wdth,wght].ttf": "GDEF GPOS GSUB HVAR STAT fvar gvar name"
+ },
+ "verdict": "CLEAN-EXCEPT-AALT",
+ "finished": "2026-12-03 07:08:14"
+}

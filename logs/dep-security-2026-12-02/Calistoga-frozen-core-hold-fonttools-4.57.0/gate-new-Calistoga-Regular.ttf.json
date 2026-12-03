@@ -1,0 +1,1210 @@
+{
+ "tool": "tools/functional_gate.py",
+ "style": null,
+ "shipped": "<scratch>/Calistoga/shipped/Calistoga-Regular.ttf",
+ "built": "<scratch>/Calistoga/build-new/fonts/ttf/Calistoga-Regular.ttf",
+ "verdict": "FAIL",
+ "checks": {
+  "cmap": {
+   "status": "FAIL",
+   "summary": "857 codepoints, 1 problem(s)",
+   "failures": [
+    "22 codepoint(s) map to a glyph of another name (same outline and advance): U+0189 uni0189/Dtail; U+018E uni018E/Eturned; U+0196 uni0196/Iotalatin; U+01B1 uni01B1/Upsilonlatin; U+0256 uni0189/Dtail; U+1E06 uni1E06/Bmacronbelow; U+1E07 uni1E07/bmacronbelow; U+1E0E uni1E0E/Dmacronbelow; U+1E0F uni1E0F/dmacronbelow; U+1E34 uni1E34/Kmacronbelow"
+   ],
+   "notes": []
+  },
+  "shaping": {
+   "status": "FAIL",
+   "summary": "7293510 runs shaped, 10872 differ",
+   "failures": [
+    "default features, base+mark: 193 of 20220 runs differ",
+    "default features, base+mark+mark: 1777 of 7200 runs differ",
+    "default features, rules: 104 of 4344 runs differ",
+    "default features, kern+mark: 5059 of 1590328 runs differ",
+    "GSUB aalt on: 124 of 8453 runs differ",
+    "GSUB case on: 116 of 2873 runs differ",
+    "GSUB ccmp off: 230 of 127108 runs differ",
+    "GPOS abvm off: 136 of 240 runs differ",
+    "GPOS blwm off: 32 of 90 runs differ",
+    "GPOS mark off: 136 of 253583 runs differ",
+    "GPOS mkmk off: 40 of 650 runs differ",
+    "language system DFLT/MAH: 195 of 257776 runs differ",
+    "language system latn/AZE: 195 of 257776 runs differ",
+    "language system latn/CAT: 195 of 257778 runs differ",
+    "language system latn/CRT: 195 of 257776 runs differ",
+    "language system latn/ISM: 195 of 257776 runs differ",
+    "language system latn/KAZ: 195 of 257776 runs differ",
+    "language system latn/LSM: 195 of 257776 runs differ",
+    "language system latn/MAH: 195 of 257776 runs differ",
+    "language system latn/MOL: 195 of 257776 runs differ",
+    "language system latn/NLD: 195 of 257776 runs differ",
+    "language system latn/NSM: 195 of 257776 runs differ",
+    "language system latn/ROM: 195 of 257776 runs differ",
+    "language system latn/SKS: 195 of 257776 runs differ",
+    "language system latn/TAT: 195 of 257776 runs differ",
+    "language system latn/TRK: 195 of 257776 runs differ"
+   ],
+   "notes": [],
+   "data": {
+    "corpora": {
+     "singles": [
+      857,
+      0
+     ],
+     "pairs": [
+      552028,
+      0
+     ],
+     "base+mark": [
+      20220,
+      193
+     ],
+     "base+mark+mark": [
+      7200,
+      1777
+     ],
+     "rules": [
+      4344,
+      104
+     ],
+     "words": [
+      592321,
+      0
+     ],
+     "kern+mark": [
+      1590328,
+      5059
+     ]
+    },
+    "features": {
+     "GSUB aalt on": [
+      8453,
+      124
+     ],
+     "GSUB calt off": [
+      2564,
+      0
+     ],
+     "GSUB case on": [
+      2873,
+      116
+     ],
+     "GSUB ccmp off": [
+      127108,
+      230
+     ],
+     "GSUB dnom on": [
+      121,
+      0
+     ],
+     "GSUB frac on": [
+      3631,
+      0
+     ],
+     "GSUB liga off": [
+      1792,
+      0
+     ],
+     "GSUB lnum on": [
+      121,
+      0
+     ],
+     "GSUB locl off": [
+      2453,
+      0
+     ],
+     "GSUB numr on": [
+      121,
+      0
+     ],
+     "GSUB onum on": [
+      121,
+      0
+     ],
+     "GSUB ordn on": [
+      1179,
+      0
+     ],
+     "GSUB pnum on": [
+      121,
+      0
+     ],
+     "GSUB sinf on": [
+      121,
+      0
+     ],
+     "GSUB subs on": [
+      121,
+      0
+     ],
+     "GSUB sups on": [
+      431,
+      0
+     ],
+     "GSUB tnum on": [
+      121,
+      0
+     ],
+     "GSUB zero on": [
+      11,
+      0
+     ],
+     "GPOS abvm off": [
+      240,
+      136
+     ],
+     "GPOS blwm off": [
+      90,
+      32
+     ],
+     "GPOS kern off": [
+      253544,
+      0
+     ],
+     "GPOS mark off": [
+      253583,
+      136
+     ],
+     "GPOS mkmk off": [
+      650,
+      40
+     ]
+    },
+    "language_systems": {
+     "DFLT/MAH": [
+      257776,
+      195
+     ],
+     "latn/AZE": [
+      257776,
+      195
+     ],
+     "latn/CAT": [
+      257778,
+      195
+     ],
+     "latn/CRT": [
+      257776,
+      195
+     ],
+     "latn/ISM": [
+      257776,
+      195
+     ],
+     "latn/KAZ": [
+      257776,
+      195
+     ],
+     "latn/LSM": [
+      257776,
+      195
+     ],
+     "latn/MAH": [
+      257776,
+      195
+     ],
+     "latn/MOL": [
+      257776,
+      195
+     ],
+     "latn/NLD": [
+      257776,
+      195
+     ],
+     "latn/NSM": [
+      257776,
+      195
+     ],
+     "latn/ROM": [
+      257776,
+      195
+     ],
+     "latn/SKS": [
+      257776,
+      195
+     ],
+     "latn/TAT": [
+      257776,
+      195
+     ],
+     "latn/TRK": [
+      257776,
+      195
+     ]
+    },
+    "wordlists": {
+     "Common": 11,
+     "Greek": 2,
+     "Latin": 592308
+    },
+    "examples": {
+     "base+mark": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "base+mark+mark": [
+      {
+       "text": "Μ̀̀",
+       "codepoints": "U+039C U+0300 U+0300",
+       "release": "Mu@0,0 gravecomb.case@913,0 gravecomb.case@913,0 END@913,0",
+       "build": "Mu@0,0 gravecomb.case@257,0 gravecomb.case@257,0 END@913,0"
+      },
+      {
+       "text": "Μ̀́",
+       "codepoints": "U+039C U+0300 U+0301",
+       "release": "Mu@0,0 gravecomb.case@913,0 acutecomb.case@913,0 END@913,0",
+       "build": "Mu@0,0 gravecomb.case@257,0 acutecomb.case@312,0 END@913,0"
+      },
+      {
+       "text": "Μ̀̂",
+       "codepoints": "U+039C U+0300 U+0302",
+       "release": "Mu@0,0 gravecomb.case@913,0 uni0302.case@913,0 END@913,0",
+       "build": "Mu@0,0 gravecomb.case@257,0 uni0302.case@210,0 END@913,0"
+      },
+      {
+       "text": "Μ̀̃",
+       "codepoints": "U+039C U+0300 U+0303",
+       "release": "Mu@0,0 gravecomb.case@913,0 tildecomb.case@913,0 END@913,0",
+       "build": "Mu@0,0 gravecomb.case@257,0 tildecomb.case@205,0 END@913,0"
+      },
+      {
+       "text": "Μ̀̄",
+       "codepoints": "U+039C U+0300 U+0304",
+       "release": "Mu@0,0 uni03000304@913,0 END@913,0",
+       "build": "Mu@0,0 uni03000304@486,168 END@913,0"
+      }
+     ],
+     "rules": [
+      {
+       "text": "̀̂",
+       "codepoints": "U+0300 U+0302",
+       "release": "gravecomb.case@0,0 uni0302.case@-47,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0302.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̃",
+       "codepoints": "U+0300 U+0303",
+       "release": "gravecomb.case@0,0 tildecomb.case@-52,166 END@0,0",
+       "build": "gravecomb.case@0,0 tildecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̆",
+       "codepoints": "U+0300 U+0306",
+       "release": "gravecomb.case@0,0 uni0306.case@-40,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0306.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̉",
+       "codepoints": "U+0300 U+0309",
+       "release": "gravecomb.case@0,0 hookabovecomb.case@-11,166 END@0,0",
+       "build": "gravecomb.case@0,0 hookabovecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̋",
+       "codepoints": "U+0300 U+030B",
+       "release": "gravecomb.case@0,0 uni030B.case@4,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni030B.case@0,0 END@0,0"
+      }
+     ],
+     "kern+mark": [
+      {
+       "text": "ǈ̣\"",
+       "codepoints": "U+01C8 U+0323 U+0022",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 quotedbl@786,0 END@1341,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@786,0 quotedbl@786,0 END@1341,0"
+      },
+      {
+       "text": "ǈ̣#",
+       "codepoints": "U+01C8 U+0323 U+0023",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 numbersign@781,0 END@1503,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@781,0 numbersign@781,0 END@1503,0"
+      },
+      {
+       "text": "ǈ̣'",
+       "codepoints": "U+01C8 U+0323 U+0027",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 quotesingle@786,0 END@1087,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@786,0 quotesingle@786,0 END@1087,0"
+      },
+      {
+       "text": "ǈ̣)",
+       "codepoints": "U+01C8 U+0323 U+0029",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 parenright@795,0 END@1237,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@795,0 parenright@795,0 END@1237,0"
+      },
+      {
+       "text": "ǈ̣*",
+       "codepoints": "U+01C8 U+0323 U+002A",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 asterisk@793,0 END@1283,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@793,0 asterisk@793,0 END@1283,0"
+      }
+     ],
+     "GSUB aalt on": [
+      {
+       "text": "̀̂",
+       "codepoints": "U+0300 U+0302",
+       "release": "gravecomb.case@0,0 uni0302.case@-47,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0302.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̃",
+       "codepoints": "U+0300 U+0303",
+       "release": "gravecomb.case@0,0 tildecomb.case@-52,166 END@0,0",
+       "build": "gravecomb.case@0,0 tildecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̄",
+       "codepoints": "U+0300 U+0304",
+       "release": "gravecomb.case@0,0 uni0304.case@-23,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0304.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̆",
+       "codepoints": "U+0300 U+0306",
+       "release": "gravecomb.case@0,0 uni0306.case@-40,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0306.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̉",
+       "codepoints": "U+0300 U+0309",
+       "release": "gravecomb.case@0,0 hookabovecomb.case@-11,166 END@0,0",
+       "build": "gravecomb.case@0,0 hookabovecomb.case@0,0 END@0,0"
+      }
+     ],
+     "GSUB case on": [
+      {
+       "text": "̀̂",
+       "codepoints": "U+0300 U+0302",
+       "release": "gravecomb.case@0,0 uni0302.case@-47,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0302.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̃",
+       "codepoints": "U+0300 U+0303",
+       "release": "gravecomb.case@0,0 tildecomb.case@-52,166 END@0,0",
+       "build": "gravecomb.case@0,0 tildecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̆",
+       "codepoints": "U+0300 U+0306",
+       "release": "gravecomb.case@0,0 uni0306.case@-40,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0306.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̉",
+       "codepoints": "U+0300 U+0309",
+       "release": "gravecomb.case@0,0 hookabovecomb.case@-11,166 END@0,0",
+       "build": "gravecomb.case@0,0 hookabovecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̋",
+       "codepoints": "U+0300 U+030B",
+       "release": "gravecomb.case@0,0 uni030B.case@4,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni030B.case@0,0 END@0,0"
+      }
+     ],
+     "GSUB ccmp off": [
+      {
+       "text": "Ư̈̄",
+       "codepoints": "U+01D5 U+031B",
+       "release": "Uhorn@0,0 uni0308@346,168 uni0304@346,399 END@694,0",
+       "build": "Uhorn@0,0 uni0308@346,168 uni0304@346,168 END@694,0"
+      },
+      {
+       "text": "Ụ̈̄",
+       "codepoints": "U+01D5 U+0323",
+       "release": "uni1EE4@0,0 uni0308@346,168 uni0304@346,399 END@671,0",
+       "build": "uni1EE4@0,0 uni0308@346,168 uni0304@346,168 END@671,0"
+      },
+      {
+       "text": "Ṳ̈̄",
+       "codepoints": "U+01D5 U+0324",
+       "release": "uni1E72@0,0 uni0308@346,168 uni0304@346,399 END@671,0",
+       "build": "uni1E72@0,0 uni0308@346,168 uni0304@346,168 END@671,0"
+      },
+      {
+       "text": "Ų̈̄",
+       "codepoints": "U+01D5 U+0328",
+       "release": "Uogonek@0,0 uni0308@346,168 uni0304@346,399 END@695,0",
+       "build": "Uogonek@0,0 uni0308@346,168 uni0304@346,168 END@695,0"
+      },
+      {
+       "text": "Ṵ̈̄",
+       "codepoints": "U+01D5 U+0330",
+       "release": "uni1E74@0,0 uni0308@346,168 uni0304@346,399 END@671,0",
+       "build": "uni1E74@0,0 uni0308@346,168 uni0304@346,168 END@671,0"
+      }
+     ],
+     "GPOS abvm off": [
+      {
+       "text": "̀̀",
+       "codepoints": "U+0300 U+0300",
+       "release": "gravecomb.case@0,0 gravecomb.case@0,166 END@0,0",
+       "build": "gravecomb.case@0,0 gravecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀́",
+       "codepoints": "U+0300 U+0301",
+       "release": "gravecomb.case@0,0 acutecomb.case@55,166 END@0,0",
+       "build": "gravecomb.case@0,0 acutecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̂",
+       "codepoints": "U+0300 U+0302",
+       "release": "gravecomb.case@0,0 uni0302.case@-47,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0302.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̃",
+       "codepoints": "U+0300 U+0303",
+       "release": "gravecomb.case@0,0 tildecomb.case@-52,166 END@0,0",
+       "build": "gravecomb.case@0,0 tildecomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̀̆",
+       "codepoints": "U+0300 U+0306",
+       "release": "gravecomb.case@0,0 uni0306.case@-40,166 END@0,0",
+       "build": "gravecomb.case@0,0 uni0306.case@0,0 END@0,0"
+      }
+     ],
+     "GPOS blwm off": [
+      {
+       "text": "̣̣",
+       "codepoints": "U+0323 U+0323",
+       "release": "dotbelowcomb.case@0,0 dotbelowcomb.case@0,-261 END@0,0",
+       "build": "dotbelowcomb.case@0,0 dotbelowcomb.case@0,0 END@0,0"
+      },
+      {
+       "text": "̣̤",
+       "codepoints": "U+0323 U+0324",
+       "release": "dotbelowcomb.case@0,0 uni0324.case@-107,-261 END@0,0",
+       "build": "dotbelowcomb.case@0,0 uni0324.case@0,0 END@0,0"
+      },
+      {
+       "text": "̣̥",
+       "codepoints": "U+0323 U+0325",
+       "release": "dotbelowcomb@0,0 uni0325@-142,-261 END@0,0",
+       "build": "dotbelowcomb@0,0 uni0325@0,0 END@0,0"
+      },
+      {
+       "text": "̣̦",
+       "codepoints": "U+0323 U+0326",
+       "release": "dotbelowcomb.case@0,0 uni0326.case@8,-261 END@0,0",
+       "build": "dotbelowcomb.case@0,0 uni0326.case@0,0 END@0,0"
+      },
+      {
+       "text": "̧̣",
+       "codepoints": "U+0323 U+0327",
+       "release": "uni0327.case@0,0 dotbelowcomb.case@55,-300 END@0,0",
+       "build": "uni0327.case@0,0 dotbelowcomb.case@0,0 END@0,0"
+      }
+     ],
+     "GPOS mark off": [
+      {
+       "text": "Ư̈̄",
+       "codepoints": "U+01D5 U+031B",
+       "release": "Uhorn@0,0 uni0308.case@694,0 uni0304.case@734,201 END@694,0",
+       "build": "Uhorn@0,0 uni0308.case@694,0 uni0304.case@694,0 END@694,0"
+      },
+      {
+       "text": "Ụ̈̄",
+       "codepoints": "U+01D5 U+0323",
+       "release": "uni1EE4@0,0 uni0308.case@671,0 uni0304.case@711,201 END@671,0",
+       "build": "uni1EE4@0,0 uni0308.case@671,0 uni0304.case@671,0 END@671,0"
+      },
+      {
+       "text": "Ṳ̈̄",
+       "codepoints": "U+01D5 U+0324",
+       "release": "uni1E72@0,0 uni0308.case@671,0 uni0304.case@711,201 END@671,0",
+       "build": "uni1E72@0,0 uni0308.case@671,0 uni0304.case@671,0 END@671,0"
+      },
+      {
+       "text": "Ų̈̄",
+       "codepoints": "U+01D5 U+0328",
+       "release": "Uogonek@0,0 uni0308.case@695,0 uni0304.case@735,201 END@695,0",
+       "build": "Uogonek@0,0 uni0308.case@695,0 uni0304.case@695,0 END@695,0"
+      },
+      {
+       "text": "Ṷ̈̄",
+       "codepoints": "U+01D5 U+032D",
+       "release": "uni1E76@0,0 uni0308.case@671,0 uni0304.case@711,201 END@671,0",
+       "build": "uni1E76@0,0 uni0308.case@671,0 uni0304.case@671,0 END@671,0"
+      }
+     ],
+     "GPOS mkmk off": [
+      {
+       "text": "̀̀",
+       "codepoints": "U+0300 U+0300",
+       "release": "gravecomb.case@0,0 gravecomb.case@0,0 END@0,0",
+       "build": "gravecomb.case@0,0 gravecomb.case@0,166 END@0,0"
+      },
+      {
+       "text": "̀́",
+       "codepoints": "U+0300 U+0301",
+       "release": "gravecomb.case@0,0 acutecomb.case@0,0 END@0,0",
+       "build": "gravecomb.case@0,0 acutecomb.case@55,166 END@0,0"
+      },
+      {
+       "text": "̀̇",
+       "codepoints": "U+0300 U+0307",
+       "release": "gravecomb.case@0,0 uni0307.case@0,0 END@0,0",
+       "build": "gravecomb.case@0,0 uni0307.case@45,166 END@0,0"
+      },
+      {
+       "text": "̀̈",
+       "codepoints": "U+0300 U+0308",
+       "release": "gravecomb.case@0,0 uni0308.case@0,0 END@0,0",
+       "build": "gravecomb.case@0,0 uni0308.case@-63,166 END@0,0"
+      },
+      {
+       "text": "̀̊",
+       "codepoints": "U+0300 U+030A",
+       "release": "gravecomb.case@0,0 uni030A.case@0,0 END@0,0",
+       "build": "gravecomb.case@0,0 uni030A.case@-2,166 END@0,0"
+      }
+     ],
+     "langsys DFLT/MAH": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/AZE": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/CAT": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/CRT": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/ISM": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/KAZ": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/LSM": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/MAH": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/MOL": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/NLD": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/NSM": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/ROM": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/SKS": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/TAT": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ],
+     "langsys latn/TRK": [
+      {
+       "text": "ǆ̛",
+       "codepoints": "U+01C6 U+031B",
+       "release": "d@0,0 zcaron@576,0 uni031B@641,229 END@1083,0",
+       "build": "d@0,0 zcaron@576,0 uni031B@1083,0 END@1083,0"
+      },
+      {
+       "text": "Ǉ̛",
+       "codepoints": "U+01C7 U+031B",
+       "release": "L@0,0 J@560,0 uni031B.case@396,0 END@1133,0",
+       "build": "L@0,0 J@560,0 uni031B.case@1133,0 END@1133,0"
+      },
+      {
+       "text": "ǈ̛",
+       "codepoints": "U+01C8 U+031B",
+       "release": "L@0,0 j@527,0 uni031B.case@396,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni031B.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̣",
+       "codepoints": "U+01C8 U+0323",
+       "release": "L@0,0 j@527,0 dotbelowcomb.case@113,0 END@827,0",
+       "build": "L@0,0 j@527,0 dotbelowcomb.case@827,0 END@827,0"
+      },
+      {
+       "text": "ǈ̤",
+       "codepoints": "U+01C8 U+0324",
+       "release": "L@0,0 j@527,0 uni0324.case@6,0 END@827,0",
+       "build": "L@0,0 j@527,0 uni0324.case@827,0 END@827,0"
+      }
+     ]
+    }
+   }
+  },
+  "rendering": {
+   "status": "PASS",
+   "summary": "diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 2 changed outlines draw different ink",
+   "failures": [],
+   "notes": [
+    "2 glyph(s) store their outline differently (point structure, 1-unit rounding) and draw the same ink"
+   ],
+   "data": {
+    "d3_glyph_diffs": 0,
+    "d3_word_diffs": 0,
+    "d3_glyph_confirmed": 0,
+    "d3_word_confirmed": 0,
+    "outline_changed": 2,
+    "geometry_diffs": 0
+   }
+  },
+  "names": {
+   "status": "PASS",
+   "summary": "IDs 1 2 4 6 16 17 21 22 equal",
+   "failures": [],
+   "notes": [
+    "OS/2.achVendID: release 'STC ', build 'STC\\x00'"
+   ]
+  },
+  "line_spacing": {
+   "status": "PASS",
+   "summary": "per-platform ascender/descender/gap equal",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "platforms": {
+     "release": {
+      "CoreText (hhea)": [
+       1000,
+       -300,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1000,
+       -300,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1000,
+       -300,
+       0
+      ]
+     },
+     "build": {
+      "CoreText (hhea)": [
+       1000,
+       -300,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1000,
+       -300,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1000,
+       -300,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "advances": {
+   "status": "PASS",
+   "summary": "1013 glyph advances compared, 0 differ",
+   "failures": [],
+   "notes": []
+  },
+  "gdef": {
+   "status": "FAIL",
+   "summary": "GDEF present/present; 0 class difference(s) shaping reads, 0 it does not",
+   "failures": [
+    "mark glyph sets differ"
+   ],
+   "notes": []
+  },
+  "hinting": {
+   "status": "FAIL",
+   "summary": "release 536 glyph programs; build 536 glyph programs; gasp {65535: 15} / {65535: 15}",
+   "failures": [
+    "1 of 536 instructed glyph(s) do not carry the release's program on the release's points (0 programs missing, 1 on other points): Oslash",
+    "hinted rendering, FreeType v35 gray, 8-24 ppem: 26 of 17221 glyph sizes differ: Oslash@11, Oslashacute@11, Oslash@13, Oslashacute@13, Oslash@14",
+    "hinted rendering, FreeType v40 gray, 8-24 ppem: 26 of 17221 glyph sizes differ: Oslash@11, Oslashacute@11, Oslash@13, Oslashacute@13, Oslash@14"
+   ],
+   "notes": [],
+   "data": {
+    "release": {
+     "fpgm": true,
+     "prep": true,
+     "cvt": true,
+     "glyph_programs": 536,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "build": {
+     "fpgm": true,
+     "prep": true,
+     "cvt": true,
+     "glyph_programs": 536,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "release_instructed": true,
+    "glyph_programs_differ": 1,
+    "programs_lost": 0,
+    "programs_on_other_points": 1,
+    "hinted_raster_diffs": {
+     "v35 mono": 0,
+     "v35 gray": 26,
+     "v40 gray": 26
+    }
+   }
+  }
+ },
+ "environment": {
+  "harfbuzz": "12.3.2",
+  "uharfbuzz": "0.53.3",
+  "freetype": "2.13.2",
+  "diffenator3": "diffenator3 1.1.4",
+  "wordlists": {
+   "repo": "https://github.com/googlefonts/fontheight",
+   "commit": "b23cef0f8712c218173893cd8934ba44ba3cd760",
+   "dir": "<share>/sfd-reland-scratch/functional-gate/fontheight/static-lang-word-lists/data/diffenator"
+  },
+  "fonttools": "4.61.1"
+ }
+}

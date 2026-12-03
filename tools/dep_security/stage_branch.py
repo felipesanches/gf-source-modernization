@@ -57,8 +57,12 @@ def message(res, name, evidence_rel):
             lines += [f"  {n} {old or '(new)'} -> {new}" for n, old, new, _ in dep]
         left = e.get("advisories_left") or {}
         if left:
-            why = {"protobuf": "diffenator2 requires protobuf<=3.20.3",
-                   "setuptools": "fs needs pkg_resources, removed in setuptools 82"}
+            why = {"protobuf": "diffenator2 or gftools requires protobuf<4",
+                   "setuptools": "fs needs pkg_resources, removed in setuptools 82",
+                   "fonttools": "held: later fontTools releases change how these fonts shape (aalt from 4.48, mark "
+                                "positioning and mark glyph sets by 4.57; measured), 4.43.0 already fixes the high-rated XXE",
+                   "lxml": "fontmake requires fonttools[lxml], whose lxml extra caps lxml below 5 up to fontTools 4.47; "
+                           "fontTools reads only this repository's own XML sources"}
             lines.append("Left (no release resolves with the other requirements):")
             for pv, ids in sorted(left.items()):
                 n = pv.split("==")[0]
@@ -87,7 +91,7 @@ def message(res, name, evidence_rel):
 
 def stage(resdir, db):
     res = json.load(open(os.path.join(resdir, "result.json")))
-    if res.get("verdict") not in ("CLEAN", "SAME-AS-BEFORE", "UNCHANGED"):
+    if res.get("verdict") not in ("CLEAN", "SAME-AS-BEFORE", "UNCHANGED"):  # never CLEAN-EXCEPT-AALT or worse
         print(f"{resdir}: verdict {res.get('verdict')}, not staged")
         return
     fork = res["fork"]
