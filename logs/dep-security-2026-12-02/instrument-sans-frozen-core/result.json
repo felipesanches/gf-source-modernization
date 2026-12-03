@@ -252,6 +252,6 @@
   "InstrumentSans[wdth,wght].ttf": "GDEF GPOS GSUB HVAR STAT fvar glyf gvar loca name",
   "InstrumentSans-Italic[wdth,wght].ttf": "GDEF GPOS GSUB HVAR STAT fvar glyf gvar loca name"
  },
- "verdict": "REGRESSION",
+ "verdict": "CLEAN-EXCEPT-AALT",
  "finished": "2026-12-03 03:51:01"
 }

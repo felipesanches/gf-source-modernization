@@ -30,7 +30,9 @@ Question answered, per fork and requirements file (googlefonts-project-template 
 
 Verdict per fork (verdict()): CLEAN (new build passes the gate on every font), SAME-AS-BEFORE (new
 build byte-identical to the old one table by table), UNCHANGED (new build passes every check the
-old build passes, and fails the rest with identical findings), NEW-BUILD-FAILED or REGRESSION.
+old build passes, and fails the rest with identical findings), CLEAN-EXCEPT-AALT (the old build
+passes the gate; the new one differs only in runs with aalt on: fontTools 4.48.0 / 4.58.1's aalt
+changes), NEW-BUILD-FAILED or REGRESSION.
 
   python3 -I tools/dep_security/dep_bump.py run <fork name, e.g. Agu-Display> \
       --db ~/compartilhado/gfonts-ai-usage-report/tools/fork-build-scripts/fork-build-scripts-2026-12-02.sqlite \
@@ -555,6 +557,7 @@ def verdict(rep, outdir):
     if on and all(v == "IDENTICAL" for v in on.values()):
         return "SAME-AS-BEFORE"
     if gn and go and len(gn) == len(go):
+        only_aalt = True
         for g in gn:
             fn = os.path.join(outdir, f"gate-new-{os.path.basename(g['file'])}.json")
             fo = os.path.join(outdir, f"gate-old-{os.path.basename(g['file'])}.json")
@@ -564,7 +567,19 @@ def verdict(rep, outdir):
             for k, cb in b.items():
                 ca = a.get(k, {})
                 if cb.get("status") != "PASS" and (ca.get("status") != cb.get("status") or ca.get("failures") != cb.get("failures")):
-                    return "REGRESSION"
+                    new = [f for f in cb.get("failures", []) if f not in (ca.get("failures") or [])]
+                    # fontTools 4.48.0 (#3430) and 4.58.1 (#3847) changed how feaLib builds aalt;
+                    # a build whose only new differences are runs with aalt on gets its own verdict
+                    if not (k == "shaping" and new and all(f.startswith("GSUB aalt on:") for f in new)):
+                        only_aalt = False
+        if only_aalt and any(json.load(open(os.path.join(outdir, f"gate-new-{os.path.basename(g['file'])}.json")))
+                             .get("checks", {}).get("shaping", {}).get("status") != "PASS" for g in gn):
+            changed = [g for g in gn if g["verdict"] != "PASS"]
+            olds = {g["file"]: g["verdict"] for g in go}
+            if all(olds.get(g["file"]) == "PASS" for g in changed) and all(g.get("failed") == ["shaping"] for g in changed):
+                return "CLEAN-EXCEPT-AALT"
+        if not only_aalt:
+            return "REGRESSION"
         return "UNCHANGED"
     return "REGRESSION"
 
