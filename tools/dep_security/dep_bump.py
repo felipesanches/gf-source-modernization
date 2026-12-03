@@ -184,6 +184,7 @@ def compile_floors(reqs, floors, python, workdir, log, tag):
     for a_, above, b_, least in IMPLIES:
         if a_ in floors and b_ in floors and floors[a_] > Version(above):
             floors[b_] = max(floors[b_], Version(least))
+    floors.update({n: v for n, v in HOLD.items() if n in floors})  # a --hold overrides couplings: it is what is measured
     for r, pin, raw in reqs:
         if r is None:
             lines.append(raw)
