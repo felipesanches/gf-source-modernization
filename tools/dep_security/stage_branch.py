@@ -63,7 +63,7 @@ def message(res, name, evidence_rel):
                                 "positioning and mark glyph sets by 4.57; measured), 4.43.0 already fixes the high-rated XXE",
                    "lxml": "fontmake requires fonttools[lxml], whose lxml extra caps lxml below 5 up to fontTools 4.47; "
                            "fontTools reads only this repository's own XML sources"}
-            lines.append("Left (no release resolves with the other requirements):")
+            lines.append("Left, with the reason for each:")
             for pv, ids in sorted(left.items()):
                 n = pv.split("==")[0]
                 lines.append(f"  {pv}: {' '.join(sorted(ids))}" + (f" ({why[n]})" if n in why else ""))
