@@ -170,6 +170,7 @@ CORE = {"gftools", "fontmake", "glyphslib", "ufo2ft", "fontmath", "cu2qu", "bool
         "skia-pathops", "cffsubr", "compreffor", "statmake", "defcon", "fontparts", "mutatormath",
         "ufoprocessor", "fontfeatures", "babelfont", "glyphsets", "axisregistry", "gflanguages", "ufomerge"}
 FREEZE = False
+HOLD = {}  # name -> Version: --hold pins (a trade-off to measure, e.g. fonttools==4.43.0)
 
 
 def compile_floors(reqs, floors, python, workdir, log, tag):
@@ -177,6 +178,7 @@ def compile_floors(reqs, floors, python, workdir, log, tag):
     lines = []
     present = {canonicalize_name(r.name) for r, _, _ in reqs if r is not None}
     floors = dict(floors)  # couplings follow the floors of THIS attempt (after any relaxation)
+    floors.update({n: v for n, v in HOLD.items() if n in floors})
     for a_, above, b_, least in IMPLIES:
         if a_ in floors and b_ in floors and floors[a_] > Version(above):
             floors[b_] = max(floors[b_], Version(least))
@@ -198,6 +200,7 @@ def compile_floors(reqs, floors, python, workdir, log, tag):
     pins_now = {canonicalize_name(r.name): pin for r, pin, _ in reqs if r is not None and pin}
     caps = [c for c, trigger, spec in CAPS if trigger in names
             and (spec is None or (pins_now.get(trigger) and Version(pins_now[trigger]) in SpecifierSet(spec)))]
+    caps += [f"{n}=={v}" for n, v in HOLD.items()]
     if FREEZE:  # hold the toolchain at its floor (its pin, or what an advisory/wheel/rule needs)
         caps += [f"{r.name}=={floors[canonicalize_name(r.name)]}" for r, pin, _ in reqs
                  if r is not None and pin and canonicalize_name(r.name) in CORE and canonicalize_name(r.name) in floors]
@@ -620,7 +623,11 @@ def run(a):
     name = inf["fork"].rstrip("/").split("/")[-1]
     global FREEZE
     FREEZE = a.freeze_core
-    outdir = os.path.join(a.out, name + ("-frozen-core" if FREEZE else ""))
+    for h in a.hold or []:
+        n, v = h.split("==")
+        HOLD[canonicalize_name(n)] = Version(v)
+    outdir = os.path.join(a.out, name + ("-frozen-core" if FREEZE else "")
+                          + "".join(f"-hold-{n}-{v}" for n, v in sorted(HOLD.items())))
     os.makedirs(outdir, exist_ok=True)
     log = os.path.join(outdir, "commands.log")
     open(log, "w").close()
@@ -629,6 +636,7 @@ def run(a):
     os.makedirs(scratch, exist_ok=True)
     checkout(inf, src)
     rep = dict(fork=inf["fork"], commit=inf["commit"], families=inf["families"], python_new=a.python, freeze_core=FREEZE,
+               hold={n: str(v) for n, v in HOLD.items()},
                started=time.strftime("%Y-%m-%d %H:%M:%S"), files={})
     # plan every vulnerable requirements file; the build uses requirements.txt (the Makefile's)
     new_texts = {}
@@ -725,6 +733,9 @@ def main():
     p.add_argument("--old-pythons", default="3.11.15,3.10,3.9,3.8", help="tried after the CI's python-version")
     p.add_argument("--plan-only", action="store_true")
     p.add_argument("--clean", action="store_true")
+    p.add_argument("--hold", action="append", metavar="NAME==VERSION",
+                   help="pin a package to measure a trade-off (e.g. fonttools==4.43.0: the high-rated XXE fixed, "
+                        "the moderate varLib advisory left); evidence goes to <fork>[-frozen-core]-hold-<name>-<version>")
     p.add_argument("--freeze-core", action="store_true",
                    help="keep the font toolchain (CORE) at its pins unless an advisory, a missing wheel or a rule moves it; "
                         "evidence goes to <fork>-frozen-core")

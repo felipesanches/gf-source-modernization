@@ -1,0 +1,206 @@
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv python find 3.8  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.8-linux-x86_64-gnu/bin/python3.8
+
+$ <uv-python>/cpython-3.8-linux-x86_64-gnu/bin/python3.8 -m venv <venvs>/DTPhudu-old  (cwd=None, 5s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/DTPhudu/build-old, 9s, exit 1)
+  × Failed to build `pycairo==1.21.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta:__legacy__.build_wheel` failed (exit
+      status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-38/cairo
+      copying cairo/__init__.py -> build/lib.linux-x86_64-cpython-38/cairo
+      copying cairo/__init__.pyi -> build/lib.linux-x86_64-cpython-38/cairo
+      copying cairo/py.typed -> build/lib.linux-x86_64-cpython-38/cairo
+      running build_ext
+
+      [stderr]
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/DTPhudu-old/requirements-verify.txt  (cwd=<scratch>/DTPhudu/build-old, 15s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.8.20 environment at: <venvs>/DTPhudu-old
+Checked 107 packages in 4ms
+Found 1 incompatibility
+The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/DTPhudu/build-old, 34s, exit 0)
+INFO:fontmake.font_project:Building master UFOs and designspace from Glyphs source
+INFO:fontmake.font_project:Building variable fonts ../fonts/variable/Phudu-VF.ttf
+INFO:<venvs>/DTPhudu-old/lib/python3.8/site-packages/axisregistry/__init__.py:Building STAT table
+INFO:GFBuilder:Postprocessing font ../fonts/variable/Phudu[wght].ttf
+WARNING:gftools.fix:Cannot remove tables '['MVAR']' since they are not in the font.
+INFO:gftools.fix:Added a Variations PostScript Name Prefix (NameID 25) 'Phudu'
+INFO:GFBuilder:Creating static fonts from Phudu.glyphs
+INFO:fontmake.font_project:Building master UFOs and designspace from Glyphs source
+INFO:fontmake.font_project:Interpolating master UFOs from designspace
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Light"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Regular"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Medium"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu SemiBold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Bold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu ExtraBold"
+INFO:fontmake.font_project:Generating instance UFO for "Phudu Black"
+INFO:fontmake.font_project:Building TTF for Phudu-Light
+INFO:fontmake.font_project:Saving <tmp>/tmpklaq3xth/Phudu-Light.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Regular
+INFO:fontmake.font_project:Saving <tmp>/tmpklaq3xth/Phudu-Regular.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Medium
+INFO:fontmake.font_project:Saving <tmp>/tmpklaq3xth/Phudu-Medium.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-SemiBold
+INFO:fontmake.font_project:Saving <tmp>/tmpklaq3xth/Phudu-SemiBold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Bold
+INFO:fontmake.font_project:Saving <tmp>/tmpklaq3xth/Phudu-Bold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-ExtraBold
+INFO:fontmake.font_project:Saving <tmp>/tmpklaq3xth/Phudu-ExtraBold.ttf
+INFO:fontmake.font_project:Building TTF for Phudu-Black
+INFO:fontmake.font_project:Saving <tmp>/tmpklaq3xth/Phudu-Black.ttf
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Bold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Bold.ttf
+Processing ../fonts/ttf/Phudu-Bold.ttf => ../fonts/ttf/Phudu-Bold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Black.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Black.ttf
+Processing ../fonts/ttf/Phudu-Black.ttf => ../fonts/ttf/Phudu-Black.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-ExtraBold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-ExtraBold.ttf
+Processing ../fonts/ttf/Phudu-ExtraBold.ttf => ../fonts/ttf/Phudu-ExtraBold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Light.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Light.ttf
+Processing ../fonts/ttf/Phudu-Light.ttf => ../fonts/ttf/Phudu-Light.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Regular.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Regular.ttf
+Processing ../fonts/ttf/Phudu-Regular.ttf => ../fonts/ttf/Phudu-Regular.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-SemiBold.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-SemiBold.ttf
+Processing ../fonts/ttf/Phudu-SemiBold.ttf => ../fonts/ttf/Phudu-SemiBold.woff2
+INFO:GFBuilder:Created static font ../fonts/ttf/Phudu-Medium.ttf
+INFO:GFBuilder:Postprocessing font ../fonts/ttf/Phudu-Medium.ttf
+Processing ../fonts/ttf/Phudu-Medium.ttf => ../fonts/ttf/Phudu-Medium.woff2
+INFO:GFBuilder:Building variable, static, webfont completed. All done!
+INFO:GFBuilder:Removing auxiliary dirs/files {'master_ufo', 'instance_ufo'}
+
+$ uv python find 3.11.15  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
+
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/DTPhudu-new  (cwd=None, 5s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/DTPhudu/build-new, 9s, exit 1)
+  × Failed to build `pycairo==1.21.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta:__legacy__.build_wheel` failed (exit
+      status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpxNBgWK/lib/python3.11/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/DTPhudu-new/requirements-verify.txt  (cwd=<scratch>/DTPhudu/build-new, 19s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.11.15 environment at: <venvs>/DTPhudu-new
+Checked 123 packages in 3ms
+Found 1 incompatibility
+The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/DTPhudu/build-new, 5s, exit 1)
+<venvs>/DTPhudu-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+Traceback (most recent call last):
+  File "<venvs>/DTPhudu-new/bin/gftools", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<venvs>/DTPhudu-new/lib/python3.11/site-packages/gftools/scripts/__init__.py", line 97, in main
+    mod = import_module(f".{module}", package)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<uv-python>/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<venvs>/DTPhudu-new/lib/python3.11/site-packages/gftools/builder/__init__.py", line 25, in <module>
+    from gftools.builder.schema import BASE_SCHEMA
+  File "<venvs>/DTPhudu-new/lib/python3.11/site-packages/gftools/builder/schema.py", line 20, in <module>
+    from gftools.subsetmerger import subsets_schema
+  File "<venvs>/DTPhudu-new/lib/python3.11/site-packages/gftools/subsetmerger.py", line 23, in <module>
+    from glyphsLib.builder.constants import WIDTH_CLASS_TO_VALUE
+ImportError: cannot import name 'WIDTH_CLASS_TO_VALUE' from 'glyphsLib.builder.constants' (<venvs>/DTPhudu-new/lib/python3.11/site-packages/glyphsLib/builder/constants.py)
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/DTPhudu/shipped/Phudu[wght].ttf <scratch>/DTPhudu/build-old/fonts/variable/Phudu[wght].ttf --json logs/dep-security-2026-12-02/DTPhudu/gate-old-Phudu[wght].ttf.json --workdir <scratch>/DTPhudu/gatework-old  (cwd=None, 133s, exit 1)
+Phudu[wght].ttf Phudu[wght].ttf: functional FAIL
+  cmap         PASS 567 codepoints, exact
+  shaping      FAIL 4330429 runs shaped, 614090 differ
+      - language system DFLT/MAH: 61409 of 253407 runs differ
+      - language system latn/AZE: 61409 of 253407 runs differ
+      - language system latn/CRT: 61409 of 253407 runs differ
+      - ... 7 more
+  rendering    PASS diffenator3 0 glyph / 28 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 604 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+

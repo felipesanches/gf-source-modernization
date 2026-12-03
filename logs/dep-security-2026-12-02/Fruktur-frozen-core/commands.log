@@ -1,0 +1,476 @@
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-try1.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.29.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-try2.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.26.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.23.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.9, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.4, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.2, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-final.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-try1.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.29.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-try2.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.26.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.23.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.9, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.4, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.2, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/floors-final.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements-test.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.29.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.26.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.23.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.9, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.4, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.2, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.29.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=5.26.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.23.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.9, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.4, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.2, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.4.9 depends on protobuf>=3.19.4,<4 and
+      you require axisregistry==0.4.9, we can conclude that you require
+      protobuf>=3.19.4,<4.
+      And because you require protobuf>=4.21.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Fruktur-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv python find 3.10  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.10-linux-x86_64-gnu/bin/python3.10
+
+$ <uv-python>/cpython-3.10-linux-x86_64-gnu/bin/python3.10 -m venv <venvs>/Fruktur-old  (cwd=None, 5s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/Fruktur/build-old, 13s, exit 1)
+  × Failed to build `pycairo==1.26.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpqylmS3/lib/python3.10/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/Fruktur-old/requirements-verify.txt  (cwd=<scratch>/Fruktur/build-old, 22s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.10.20 environment at: <venvs>/Fruktur-old
+Checked 136 packages in 3ms
+Found 3 incompatibilities
+The package `trio` requires `exceptiongroup ; python_full_version < '3.11'`, but it's not installed
+The package `cattrs` requires `exceptiongroup>=1.1.1 ; python_full_version < '3.11'`, but it's not installed
+The package `trio-websocket` requires `exceptiongroup ; python_full_version < '3.11'`, but it's not installed
+
+$ uv pip install -q --no-deps exceptiongroup  (cwd=None, 0s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 0)
+Using Python 3.10.20 environment at: <venvs>/Fruktur-old
+Checked 137 packages in 2ms
+All installed packages are compatible
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/Fruktur/build-old, 29s, exit 0)
+[1/7] instantiateUfo
+fontmake -i Fruktur Regular -o ufo -g Fruktur.glyphs --ufo-structure=json --instance-dir instance_ufos
+[2/7] buildTTF
+fontmake --output-path <tmp>/tmpltu4dql2 -o ttf -u instance_ufos/Fruktur-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[3/7] autohint
+gftools-autohint --fail-ok -o <tmp>/tmp990_ivuc <tmp>/tmpltu4dql2
+[4/7] fix
+gftools-fix-font -o ../fonts/ttf/Fruktur-Regular.ttf <tmp>/tmp990_ivuc
+[5/7] compress
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/Fruktur-Regular.woff2 ../fonts/ttf/Fruktur-Regular.ttf
+[6/7] buildOTF
+fontmake --output-path <tmp>/tmpejc4ysdc -o otf -u instance_ufos/Fruktur-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[7/7] fix
+gftools-fix-font -o ../fonts/otf/Fruktur-Regular.otf <tmp>/tmpejc4ysdc
+
+$ uv python find 3.11.15  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
+
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/Fruktur-new  (cwd=None, 6s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/Fruktur/build-new, 1s, exit 1)
+  × Failed to build `pycairo==1.26.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpb5cZPw/lib/python3.11/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/Fruktur-new/requirements-verify.txt  (cwd=<scratch>/Fruktur/build-new, 24s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 0)
+Using Python 3.11.15 environment at: <venvs>/Fruktur-new
+Checked 136 packages in 3ms
+All installed packages are compatible
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/Fruktur/build-new, 25s, exit 0)
+[1/7] instantiateUfo
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake -i Fruktur Regular -o ufo -g Fruktur.glyphs --ufo-structure=json --instance-dir instance_ufos
+[2/7] buildTTF
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpoty9jv1c -o ttf -u instance_ufos/Fruktur-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[3/7] autohint
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-autohint --fail-ok -o <tmp>/tmpn1q2hdoj <tmp>/tmpoty9jv1c
+[4/7] fix
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/ttf/Fruktur-Regular.ttf <tmp>/tmpn1q2hdoj
+[5/7] buildOTF
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpb2vddtca -o otf -u instance_ufos/Fruktur-Regular.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[6/7] compress
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/Fruktur-Regular.woff2 ../fonts/ttf/Fruktur-Regular.ttf
+[7/7] fix
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/otf/Fruktur-Regular.otf <tmp>/tmpb2vddtca
+<venvs>/Fruktur-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Fruktur/shipped/Fruktur-Regular.ttf <scratch>/Fruktur/build-new/fonts/ttf/Fruktur-Regular.ttf --json logs/dep-security-2026-12-02/Fruktur-frozen-core/gate-new-Fruktur-Regular.ttf.json --workdir <scratch>/Fruktur/gatework-new  (cwd=None, 68s, exit 1)
+Fruktur-Regular.ttf Fruktur-Regular.ttf: functional FAIL
+  cmap         PASS 731 codepoints, exact
+  shaping      FAIL 4730260 runs shaped, 232885 differ
+      - default features, singles: 3 of 731 runs differ
+      - default features, pairs: 2638 of 434149 runs differ
+      - default features, base+mark: 1585 of 13680 runs differ
+      - ... 17 more
+  rendering    FAIL diffenator3 195 glyph / 124 word diffs (195 / 124 confirmed); 211 of 216 changed outlines draw different ink
+      - diffenator3: 195 encoded glyph(s) render differently (>16 px at 32 ppem), confirmed: U+1E5F 410px, U+20BC 233px, U+0205 189px, U+1E97 183px, U+1E2F 175px
+      - diffenator3: 124 word(s) render differently (>8 px at 16 ppem), confirmed: 'AJƐYA' 153px, 'ÂĈÊĜĤÎĴÔŜÛŴŶâĉêĝĥîĵôŝûŵŷ' 136px, 'ÁĆÉÍĹŃÓŔŚÚÝŹáćéíĺńóŕśúýź' 117px, 'ÁÃÄĂ' 78px, 'Gödöllői' 62px
+      - 211 glyph outline(s) draw ink more than rounding apart (FreeType unhinted, 256 ppem = 8 units/px, > 4 px at coverage fuzz 64): uni20BC 7641px, uni03040300.case 6300px, uni03040301.case 6258px, uni01DE 4284px, uni1EAA 3434px
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     FAIL 808 glyph advances compared, 3 differ
+      - 3 advance width(s) differ (release/build): uni0190 1090/1067, uni20BA 1139/1152, uni20BC 1531/1591
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      FAIL release 519 glyph programs; build 496 glyph programs; gasp {65535: 15} / {65535: 15}
+      - 107 of 519 instructed glyph(s) do not carry the release's program on the release's points (29 programs missing, 20 on other points): Aacute, Abreve, uni1EAE, uni1EB6, uni1EB0
+      - hinted rendering, FreeType v35 mono, 8-24 ppem: 2669 of 13736 glyph sizes differ: Aacute@8, uni1EA4@8, Agrave@8, uni1EA2@8, Aogonek@8
+      - hinted rendering, FreeType v35 gray, 8-24 ppem: 3189 of 13736 glyph sizes differ: Aacute@8, uni1EAE@8, uni1EB0@8, uni1EB2@8, uni1EB4@8
+      - ... 1 more
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Fruktur/shipped/Fruktur-Italic.ttf <scratch>/Fruktur/build-new/fonts/ttf/Fruktur-Italic.ttf --json logs/dep-security-2026-12-02/Fruktur-frozen-core/gate-new-Fruktur-Italic.ttf.json --workdir <scratch>/Fruktur/gatework-new  (cwd=None, 73s, exit 0)
+Fruktur-Italic.ttf Fruktur-Italic.ttf: functional PASS
+  cmap         PASS 731 codepoints, exact
+  shaping      PASS 5484741 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 808 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release 519 glyph programs; build 519 glyph programs; gasp {65535: 15} / {65535: 15}
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Fruktur/shipped/Fruktur-Regular.ttf <scratch>/Fruktur/build-old/fonts/ttf/Fruktur-Regular.ttf --json logs/dep-security-2026-12-02/Fruktur-frozen-core/gate-old-Fruktur-Regular.ttf.json --workdir <scratch>/Fruktur/gatework-old  (cwd=None, 61s, exit 1)
+Fruktur-Regular.ttf Fruktur-Regular.ttf: functional FAIL
+  cmap         PASS 731 codepoints, exact
+  shaping      FAIL 4730260 runs shaped, 232885 differ
+      - default features, singles: 3 of 731 runs differ
+      - default features, pairs: 2638 of 434149 runs differ
+      - default features, base+mark: 1585 of 13680 runs differ
+      - ... 17 more
+  rendering    FAIL diffenator3 195 glyph / 125 word diffs (195 / 125 confirmed); 211 of 211 changed outlines draw different ink
+      - diffenator3: 195 encoded glyph(s) render differently (>16 px at 32 ppem), confirmed: U+1E5F 410px, U+20BC 233px, U+0205 189px, U+1E97 183px, U+1E2F 175px
+      - diffenator3: 125 word(s) render differently (>8 px at 16 ppem), confirmed: 'AJƐYA' 153px, 'ÂĈÊĜĤÎĴÔŜÛŴŶâĉêĝĥîĵôŝûŵŷ' 136px, 'ÁĆÉÍĹŃÓŔŚÚÝŹáćéíĺńóŕśúýź' 117px, 'ÁÃÄĂ' 78px, 'Gödöllői' 62px
+      - 211 glyph outline(s) draw ink more than rounding apart (FreeType unhinted, 256 ppem = 8 units/px, > 4 px at coverage fuzz 64): uni20BC 7641px, uni03040300.case 6300px, uni03040301.case 6258px, uni01DE 4284px, uni1EAA 3434px
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     FAIL 808 glyph advances compared, 3 differ
+      - 3 advance width(s) differ (release/build): uni0190 1090/1067, uni20BA 1139/1152, uni20BC 1531/1591
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      FAIL release 519 glyph programs; build 496 glyph programs; gasp {65535: 15} / {65535: 15}
+      - 102 of 519 instructed glyph(s) do not carry the release's program on the release's points (29 programs missing, 15 on other points): Aacute, Abreve, uni1EAE, uni1EB6, uni1EB0
+      - hinted rendering, FreeType v35 mono, 8-24 ppem: 2669 of 13736 glyph sizes differ: Aacute@8, uni1EA4@8, Agrave@8, uni1EA2@8, Aogonek@8
+      - hinted rendering, FreeType v35 gray, 8-24 ppem: 3174 of 13736 glyph sizes differ: Aacute@8, uni1EAE@8, uni1EB0@8, uni1EB2@8, uni1EB4@8
+      - ... 1 more
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Fruktur/shipped/Fruktur-Italic.ttf <scratch>/Fruktur/build-old/fonts/ttf/Fruktur-Italic.ttf --json logs/dep-security-2026-12-02/Fruktur-frozen-core/gate-old-Fruktur-Italic.ttf.json --workdir <scratch>/Fruktur/gatework-old  (cwd=None, 65s, exit 0)
+Fruktur-Italic.ttf Fruktur-Italic.ttf: functional PASS
+  cmap         PASS 731 codepoints, exact
+  shaping      PASS 5484741 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 808 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release 519 glyph programs; build 519 glyph programs; gasp {65535: 15} / {65535: 15}
+

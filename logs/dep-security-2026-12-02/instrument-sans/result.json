@@ -1,0 +1,306 @@
+{
+ "fork": "https://github.com/googlefonts/instrument-sans",
+ "commit": "7fa22308a3d0c94ee2b3cd537a1196b65db34a3e",
+ "families": [
+  "ofl/instrumentsans"
+ ],
+ "python_new": "3.11.15",
+ "freeze_core": false,
+ "started": "2026-12-03 02:40:11",
+ "files": {
+  "requirements.txt": {
+   "vulnerable_pins": 19,
+   "relaxed": [],
+   "rounds": 2,
+   "extra_floors": {
+    "protobuf": "6.33.5",
+    "setuptools": "84.1.0",
+    "markupsafe": "2.1.2",
+    "simplejson": "3.18.1"
+   },
+   "status": "PLANNED",
+   "changes": [
+    [
+     "axisregistry",
+     "0.3.10",
+     "0.4.19",
+     false
+    ],
+    [
+     "Brotli",
+     "1.0.9",
+     "1.2.1",
+     true
+    ],
+    [
+     "certifi",
+     "2022.9.24",
+     "2026.10.18",
+     true
+    ],
+    [
+     "cffi",
+     "1.15.1",
+     "2.0.0",
+     false
+    ],
+    [
+     "fonttools",
+     "4.38.0",
+     "4.60.2",
+     true
+    ],
+    [
+     "gflanguages",
+     "0.4.3",
+     "0.7.8",
+     false
+    ],
+    [
+     "gftools",
+     "0.9.21",
+     "0.9.997",
+     false
+    ],
+    [
+     "GitPython",
+     "3.1.29",
+     "3.2.1",
+     true
+    ],
+    [
+     "glyphsets",
+     "0.5.4",
+     "0.6.13",
+     false
+    ],
+    [
+     "idna",
+     "3.4",
+     "3.15",
+     true
+    ],
+    [
+     "Jinja2",
+     "3.1.2",
+     "3.1.6",
+     true
+    ],
+    [
+     "lxml",
+     "4.9.1",
+     "6.1.0",
+     true
+    ],
+    [
+     "MarkupSafe",
+     "2.1.1",
+     "2.1.2",
+     false
+    ],
+    [
+     "orjson",
+     "3.8.3",
+     "3.11.6",
+     true
+    ],
+    [
+     "Pillow",
+     "9.3.0",
+     "13.0.0",
+     true
+    ],
+    [
+     "protobuf",
+     "3.20.3",
+     "6.33.5",
+     true
+    ],
+    [
+     "pygit2",
+     "1.11.1",
+     "1.16.0",
+     false
+    ],
+    [
+     "Pygments",
+     "2.13.0",
+     "2.20.0",
+     true
+    ],
+    [
+     "PyJWT",
+     "2.6.0",
+     "2.15.0",
+     true
+    ],
+    [
+     "PyNaCl",
+     "1.5.0",
+     "1.6.2",
+     true
+    ],
+    [
+     "requests",
+     "2.28.1",
+     "2.33.0",
+     true
+    ],
+    [
+     "sh",
+     "1.14.3",
+     "2.2.4",
+     true
+    ],
+    [
+     "simplejson",
+     "3.18.0",
+     "3.18.1",
+     false
+    ],
+    [
+     "skia-python",
+     "87.5",
+     "144.0.post1",
+     true
+    ],
+    [
+     "soupsieve",
+     "2.3.2.post1",
+     "4.0",
+     true
+    ],
+    [
+     "ufoLib2",
+     "0.14.0",
+     "0.17.1",
+     false
+    ],
+    [
+     "uharfbuzz",
+     "0.32.0",
+     "0.45.0",
+     false
+    ],
+    [
+     "unicodedata2",
+     "15.0.0",
+     "17.0.0",
+     false
+    ],
+    [
+     "urllib3",
+     "1.26.13",
+     "2.8.0",
+     true
+    ],
+    [
+     "zipp",
+     "3.11.0",
+     "3.19.1",
+     true
+    ],
+    [
+     "ffmpeg-python",
+     "",
+     "0.2.0",
+     false
+    ],
+    [
+     "filelock",
+     "",
+     "4.3.2",
+     false
+    ],
+    [
+     "future",
+     "",
+     "1.0.0",
+     false
+    ],
+    [
+     "gfmetadata",
+     "",
+     "0.2.5",
+     false
+    ],
+    [
+     "gfsubsets",
+     "",
+     "2025.11.4",
+     false
+    ],
+    [
+     "networkx",
+     "",
+     "3.6.1",
+     false
+    ],
+    [
+     "pip",
+     "",
+     "26.3",
+     false
+    ],
+    [
+     "ruamel-yaml",
+     "",
+     "0.19.1",
+     false
+    ],
+    [
+     "setuptools",
+     "",
+     "81.0.0",
+     false
+    ],
+    [
+     "ufomerge",
+     "",
+     "1.9.8",
+     false
+    ]
+   ],
+   "advisories_left": {
+    "setuptools==81.0.0": [
+     "GHSA-h35f-9h28-mq5c",
+     "GHSA-xmj3-9gf7-h52w",
+     "PYSEC-2026-3447"
+    ]
+   }
+  }
+ },
+ "ci_python": [],
+ "build": {
+  "old": {
+   "python": "3.11.15",
+   "error": null,
+   "not_installed": [
+    "pycairo"
+   ]
+  },
+  "new": {
+   "python": null,
+   "error": "python 3.11.15: gftools builder sources/config.yaml failed: <venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81. |   __import__(\"pkg_resources\").declare_namespace(__name__)  # type: ignore | INFO:glyphsLib.parser:Parsing .glyphs file | INFO:glyphsLib.parser:Parsing .glyphs file | INFO:glyphsLib.parser:Parsing .glyphs file | INFO:glyphsLib.parser:Parsing .glyphs file",
+   "not_installed": [
+    "pycairo"
+   ]
+  }
+ },
+ "gate_old": [
+  {
+   "file": "InstrumentSans[wdth,wght].ttf",
+   "source": "fonts/variable/InstrumentSans[wdth,wght].ttf",
+   "verdict": "PASS",
+   "failed": []
+  },
+  {
+   "file": "InstrumentSans-Italic[wdth,wght].ttf",
+   "source": "fonts/variable/InstrumentSans-Italic[wdth,wght].ttf",
+   "verdict": "PASS",
+   "failed": []
+  }
+ ],
+ "verdict": "NEW-BUILD-FAILED",
+ "finished": "2026-12-03 02:49:06"
+}

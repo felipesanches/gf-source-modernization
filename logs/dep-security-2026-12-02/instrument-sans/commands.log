@@ -1,0 +1,443 @@
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv python find 3.11.15  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
+
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/instrument-sans-old  (cwd=None, 7s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-old, 5s, exit 1)
+  × Failed to build `pycairo==1.23.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-311/cairo
+      copying cairo/__init__.py -> build/lib.linux-x86_64-cpython-311/cairo
+      copying cairo/__init__.pyi -> build/lib.linux-x86_64-cpython-311/cairo
+      copying cairo/py.typed -> build/lib.linux-x86_64-cpython-311/cairo
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpCE62Vr/lib/python3.11/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/instrument-sans-old/requirements-verify.txt  (cwd=<scratch>/instrument-sans/build-old, 13s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.11.15 environment at: <venvs>/instrument-sans-old
+Checked 116 packages in 5ms
+Found 1 incompatibility
+The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/instrument-sans/build-old, 292s, exit 0)
+<venvs>/instrument-sans-old/bin/gftools:19: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import get_distribution
+Cannot remove tables '['MVAR']' since they are not in the font.
+Cannot remove tables '['MVAR']' since they are not in the font.
+Processing ../fonts/ttf/InstrumentSans-Regular.ttf => ../fonts/ttf/InstrumentSans-Regular.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-Regular.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-Regular.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-Medium.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-Medium.woff2
+Processing ../fonts/ttf/InstrumentSans-SemiBold.ttf => ../fonts/ttf/InstrumentSans-SemiBold.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-Bold.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-Bold.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-Regular.ttf => ../fonts/ttf/InstrumentSansCondensed-Regular.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-SemiBold.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-SemiBold.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-SemiBold.ttf => ../fonts/ttf/InstrumentSansCondensed-SemiBold.woff2
+Processing ../fonts/ttf/InstrumentSans-Medium.ttf => ../fonts/ttf/InstrumentSans-Medium.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-Medium.ttf => ../fonts/ttf/InstrumentSansCondensed-Medium.woff2
+Processing ../fonts/ttf/InstrumentSans-Bold.ttf => ../fonts/ttf/InstrumentSans-Bold.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-Bold.ttf => ../fonts/ttf/InstrumentSansCondensed-Bold.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-SemiBoldItalic.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-SemiBoldItalic.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-SemiBoldItalic.ttf => ../fonts/ttf/InstrumentSansCondensed-SemiBoldItalic.woff2
+Processing ../fonts/ttf/InstrumentSans-MediumItalic.ttf => ../fonts/ttf/InstrumentSans-MediumItalic.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-Italic.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-Italic.woff2
+Processing ../fonts/ttf/InstrumentSans-SemiBoldItalic.ttf => ../fonts/ttf/InstrumentSans-SemiBoldItalic.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-Italic.ttf => ../fonts/ttf/InstrumentSansCondensed-Italic.woff2
+Processing ../fonts/ttf/InstrumentSans-Italic.ttf => ../fonts/ttf/InstrumentSans-Italic.woff2
+Processing ../fonts/ttf/InstrumentSans-BoldItalic.ttf => ../fonts/ttf/InstrumentSans-BoldItalic.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-BoldItalic.ttf => ../fonts/ttf/InstrumentSansCondensed-BoldItalic.woff2
+Processing ../fonts/ttf/InstrumentSansCondensed-MediumItalic.ttf => ../fonts/ttf/InstrumentSansCondensed-MediumItalic.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-BoldItalic.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-BoldItalic.woff2
+Processing ../fonts/ttf/InstrumentSansSemiCondensed-MediumItalic.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-MediumItalic.woff2
+
+$ uv python find 3.11.15  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
+
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/instrument-sans-new  (cwd=None, 7s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-new, 2s, exit 1)
+  × Failed to build `pycairo==1.23.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      running build_ext
+
+      [stderr]
+      <uv-cache>/builds-v0/.tmpJpmJXP/lib/python3.11/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: GNU Lesser General Public License
+      v2 (LGPLv2)
+              License :: OSI Approved :: Mozilla Public License 1.1 (MPL 1.1)
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/instrument-sans-new/requirements-verify.txt  (cwd=<scratch>/instrument-sans/build-new, 0s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.11.15 environment at: <venvs>/instrument-sans-new
+Checked 124 packages in 4ms
+Found 1 incompatibility
+The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/instrument-sans/build-new, 28s, exit 1)
+ using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+Command failed:
+fontmake -i Instrument Sans Condensed Bold -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos
+
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+usage: fontmake [-h] [--version] [-g GLYPHS | -u UFO [UFO ...] | -m
+                DESIGNSPACE] [-o FORMAT [FORMAT ...]]
+                [--output-path OUTPUT_PATH | --output-dir OUTPUT_DIR]
+                [-i [INSTANCE_NAME]]
+                [--variable-fonts [VARIABLE_FONT_FILENAME]]
+                [--use-mutatormath] [-M] [--family-name FAMILY_NAME]
+                [--round-instances] [--designspace-path DESIGNSPACE_PATH]
+                [--master-dir MASTER_DIR] [--instance-dir INSTANCE_DIR]
+                [--no-write-skipexportglyphs] [--validate-ufo]
+                [--check-compatibility | --no-check-compatibility]
+                [--expand-features-to-instances]
+                [--fea-include-dir FEA_INCLUDE_DIR] [--no-generate-GDEF]
+                [--save-ufo-as-zip] [--keep-overlaps]
+                [--overlaps-backend BACKEND] [--keep-direction] [-e ERROR]
+                [-f] [-a [AUTOHINT]] [-A] [--cff-round-tolerance FLOAT]
+                [--optimize-cff OPTIMIZE_CFF]
+                [--subroutinizer {compreffor,cffsubr}] [--no-optimize-gvar]
+                [--filter CLASS] [--interpolate-binary-layout [MASTER_DIR]]
+                [--feature-writer CLASS] [--debug-feature-file FILE]
+                [--mti-source MTI_SOURCE]
+                [--production-names | --no-production-names]
+                [--subset | --no-subset] [-s | -S] [--timing]
+                [--verbose LEVEL]
+                [INPUTS ...]
+fontmake: error: unrecognized arguments: --ufo-structure=json
+
+[5/175] instantiateUfo
+FAILED: instance_ufos/InstrumentSans-Medium.ufo.json 
+<venvs>/instrument-sans-new/bin/python3 -m gftools.builder.jobrunner fontmake -i "Instrument Sans Medium" -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos 
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+Command failed:
+fontmake -i Instrument Sans Medium -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos
+
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+usage: fontmake [-h] [--version] [-g GLYPHS | -u UFO [UFO ...] | -m
+                DESIGNSPACE] [-o FORMAT [FORMAT ...]]
+                [--output-path OUTPUT_PATH | --output-dir OUTPUT_DIR]
+                [-i [INSTANCE_NAME]]
+                [--variable-fonts [VARIABLE_FONT_FILENAME]]
+                [--use-mutatormath] [-M] [--family-name FAMILY_NAME]
+                [--round-instances] [--designspace-path DESIGNSPACE_PATH]
+                [--master-dir MASTER_DIR] [--instance-dir INSTANCE_DIR]
+                [--no-write-skipexportglyphs] [--validate-ufo]
+                [--check-compatibility | --no-check-compatibility]
+                [--expand-features-to-instances]
+                [--fea-include-dir FEA_INCLUDE_DIR] [--no-generate-GDEF]
+                [--save-ufo-as-zip] [--keep-overlaps]
+                [--overlaps-backend BACKEND] [--keep-direction] [-e ERROR]
+                [-f] [-a [AUTOHINT]] [-A] [--cff-round-tolerance FLOAT]
+                [--optimize-cff OPTIMIZE_CFF]
+                [--subroutinizer {compreffor,cffsubr}] [--no-optimize-gvar]
+                [--filter CLASS] [--interpolate-binary-layout [MASTER_DIR]]
+                [--feature-writer CLASS] [--debug-feature-file FILE]
+                [--mti-source MTI_SOURCE]
+                [--production-names | --no-production-names]
+                [--subset | --no-subset] [-s | -S] [--timing]
+                [--verbose LEVEL]
+                [INPUTS ...]
+fontmake: error: unrecognized arguments: --ufo-structure=json
+
+[6/175] instantiateUfo
+FAILED: instance_ufos/InstrumentSansSemiCondensed-Regular.ufo.json 
+<venvs>/instrument-sans-new/bin/python3 -m gftools.builder.jobrunner fontmake -i "Instrument Sans SemiCondensed Regular" -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos 
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+Command failed:
+fontmake -i Instrument Sans SemiCondensed Regular -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos
+
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+usage: fontmake [-h] [--version] [-g GLYPHS | -u UFO [UFO ...] | -m
+                DESIGNSPACE] [-o FORMAT [FORMAT ...]]
+                [--output-path OUTPUT_PATH | --output-dir OUTPUT_DIR]
+                [-i [INSTANCE_NAME]]
+                [--variable-fonts [VARIABLE_FONT_FILENAME]]
+                [--use-mutatormath] [-M] [--family-name FAMILY_NAME]
+                [--round-instances] [--designspace-path DESIGNSPACE_PATH]
+                [--master-dir MASTER_DIR] [--instance-dir INSTANCE_DIR]
+                [--no-write-skipexportglyphs] [--validate-ufo]
+                [--check-compatibility | --no-check-compatibility]
+                [--expand-features-to-instances]
+                [--fea-include-dir FEA_INCLUDE_DIR] [--no-generate-GDEF]
+                [--save-ufo-as-zip] [--keep-overlaps]
+                [--overlaps-backend BACKEND] [--keep-direction] [-e ERROR]
+                [-f] [-a [AUTOHINT]] [-A] [--cff-round-tolerance FLOAT]
+                [--optimize-cff OPTIMIZE_CFF]
+                [--subroutinizer {compreffor,cffsubr}] [--no-optimize-gvar]
+                [--filter CLASS] [--interpolate-binary-layout [MASTER_DIR]]
+                [--feature-writer CLASS] [--debug-feature-file FILE]
+                [--mti-source MTI_SOURCE]
+                [--production-names | --no-production-names]
+                [--subset | --no-subset] [-s | -S] [--timing]
+                [--verbose LEVEL]
+                [INPUTS ...]
+fontmake: error: unrecognized arguments: --ufo-structure=json
+
+[7/175] instantiateUfo
+FAILED: instance_ufos/InstrumentSans-Bold.ufo.json 
+<venvs>/instrument-sans-new/bin/python3 -m gftools.builder.jobrunner fontmake -i "Instrument Sans Bold" -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos 
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+Command failed:
+fontmake -i Instrument Sans Bold -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos
+
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+usage: fontmake [-h] [--version] [-g GLYPHS | -u UFO [UFO ...] | -m
+                DESIGNSPACE] [-o FORMAT [FORMAT ...]]
+                [--output-path OUTPUT_PATH | --output-dir OUTPUT_DIR]
+                [-i [INSTANCE_NAME]]
+                [--variable-fonts [VARIABLE_FONT_FILENAME]]
+                [--use-mutatormath] [-M] [--family-name FAMILY_NAME]
+                [--round-instances] [--designspace-path DESIGNSPACE_PATH]
+                [--master-dir MASTER_DIR] [--instance-dir INSTANCE_DIR]
+                [--no-write-skipexportglyphs] [--validate-ufo]
+                [--check-compatibility | --no-check-compatibility]
+                [--expand-features-to-instances]
+                [--fea-include-dir FEA_INCLUDE_DIR] [--no-generate-GDEF]
+                [--save-ufo-as-zip] [--keep-overlaps]
+                [--overlaps-backend BACKEND] [--keep-direction] [-e ERROR]
+                [-f] [-a [AUTOHINT]] [-A] [--cff-round-tolerance FLOAT]
+                [--optimize-cff OPTIMIZE_CFF]
+                [--subroutinizer {compreffor,cffsubr}] [--no-optimize-gvar]
+                [--filter CLASS] [--interpolate-binary-layout [MASTER_DIR]]
+                [--feature-writer CLASS] [--debug-feature-file FILE]
+                [--mti-source MTI_SOURCE]
+                [--production-names | --no-production-names]
+                [--subset | --no-subset] [-s | -S] [--timing]
+                [--verbose LEVEL]
+                [INPUTS ...]
+fontmake: error: unrecognized arguments: --ufo-structure=json
+
+[8/175] instantiateUfo
+FAILED: instance_ufos/InstrumentSansCondensed-Medium.ufo.json 
+<venvs>/instrument-sans-new/bin/python3 -m gftools.builder.jobrunner fontmake -i "Instrument Sans Condensed Medium" -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos 
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+Command failed:
+fontmake -i Instrument Sans Condensed Medium -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos
+
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+usage: fontmake [-h] [--version] [-g GLYPHS | -u UFO [UFO ...] | -m
+                DESIGNSPACE] [-o FORMAT [FORMAT ...]]
+                [--output-path OUTPUT_PATH | --output-dir OUTPUT_DIR]
+                [-i [INSTANCE_NAME]]
+                [--variable-fonts [VARIABLE_FONT_FILENAME]]
+                [--use-mutatormath] [-M] [--family-name FAMILY_NAME]
+                [--round-instances] [--designspace-path DESIGNSPACE_PATH]
+                [--master-dir MASTER_DIR] [--instance-dir INSTANCE_DIR]
+                [--no-write-skipexportglyphs] [--validate-ufo]
+                [--check-compatibility | --no-check-compatibility]
+                [--expand-features-to-instances]
+                [--fea-include-dir FEA_INCLUDE_DIR] [--no-generate-GDEF]
+                [--save-ufo-as-zip] [--keep-overlaps]
+                [--overlaps-backend BACKEND] [--keep-direction] [-e ERROR]
+                [-f] [-a [AUTOHINT]] [-A] [--cff-round-tolerance FLOAT]
+                [--optimize-cff OPTIMIZE_CFF]
+                [--subroutinizer {compreffor,cffsubr}] [--no-optimize-gvar]
+                [--filter CLASS] [--interpolate-binary-layout [MASTER_DIR]]
+                [--feature-writer CLASS] [--debug-feature-file FILE]
+                [--mti-source MTI_SOURCE]
+                [--production-names | --no-production-names]
+                [--subset | --no-subset] [-s | -S] [--timing]
+                [--verbose LEVEL]
+                [INPUTS ...]
+fontmake: error: unrecognized arguments: --ufo-structure=json
+
+[9/175] instantiateUfo
+FAILED: instance_ufos/InstrumentSansCondensed-Regular.ufo.json 
+<venvs>/instrument-sans-new/bin/python3 -m gftools.builder.jobrunner fontmake -i "Instrument Sans Condensed Regular" -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos 
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+Command failed:
+fontmake -i Instrument Sans Condensed Regular -o ufo -g InstrumentSans.glyphs --ufo-structure=json --instance-dir instance_ufos
+
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+usage: fontmake [-h] [--version] [-g GLYPHS | -u UFO [UFO ...] | -m
+                DESIGNSPACE] [-o FORMAT [FORMAT ...]]
+                [--output-path OUTPUT_PATH | --output-dir OUTPUT_DIR]
+                [-i [INSTANCE_NAME]]
+                [--variable-fonts [VARIABLE_FONT_FILENAME]]
+                [--use-mutatormath] [-M] [--family-name FAMILY_NAME]
+                [--round-instances] [--designspace-path DESIGNSPACE_PATH]
+                [--master-dir MASTER_DIR] [--instance-dir INSTANCE_DIR]
+                [--no-write-skipexportglyphs] [--validate-ufo]
+                [--check-compatibility | --no-check-compatibility]
+                [--expand-features-to-instances]
+                [--fea-include-dir FEA_INCLUDE_DIR] [--no-generate-GDEF]
+                [--save-ufo-as-zip] [--keep-overlaps]
+                [--overlaps-backend BACKEND] [--keep-direction] [-e ERROR]
+                [-f] [-a [AUTOHINT]] [-A] [--cff-round-tolerance FLOAT]
+                [--optimize-cff OPTIMIZE_CFF]
+                [--subroutinizer {compreffor,cffsubr}] [--no-optimize-gvar]
+                [--filter CLASS] [--interpolate-binary-layout [MASTER_DIR]]
+                [--feature-writer CLASS] [--debug-feature-file FILE]
+                [--mti-source MTI_SOURCE]
+                [--production-names | --no-production-names]
+                [--subset | --no-subset] [-s | -S] [--timing]
+                [--verbose LEVEL]
+                [INPUTS ...]
+fontmake: error: unrecognized arguments: --ufo-structure=json
+
+[10/175] buildVariable
+FAILED: <tmp>/tmp9t7tonfe 
+<venvs>/instrument-sans-new/bin/python3 -m gftools.builder.jobrunner fontmake --output-path <tmp>/tmp9t7tonfe -o variable -g InstrumentSans.glyphs --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter 
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+Command failed:
+fontmake --output-path <tmp>/tmp9t7tonfe -o variable -g InstrumentSans.glyphs --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+INFO:fontmake.font_project:Building master UFOs and designspace from Glyphs source
+INFO:glyphsLib.parser:Parsing .glyphs file
+INFO:fontmake.font_project:Building variable fonts <tmp>/tmp9t7tonfe
+INFO:ufo2ft:Pre-processing glyphs
+INFO:ufo2ft.filters:Running EraseOpenCornersFilter on InstrumentSans-CondensedRegular
+INFO:ufo2ft.filters:Running EraseOpenCornersFilter on InstrumentSans-CondensedBold
+INFO:ufo2ft.filters:Running EraseOpenCornersFilter on InstrumentSans-Regular
+INFO:ufo2ft.filters:Running EraseOpenCornersFilter on InstrumentSans-Bold
+INFO:cu2qu.ufo:New spline lengths: 1: 3, 2: 610, 3: 293, 4: 47, 5: 1, 6: 14, 7: 2
+INFO:ufo2ft.filters:Running DecomposeComponentsFilter on InstrumentSans-CondensedRegular
+INFO:ufo2ft.filters:Running DecomposeComponentsFilter on InstrumentSans-CondensedBold
+INFO:ufo2ft.filters:Running DecomposeComponentsFilter on InstrumentSans-Regular
+INFO:ufo2ft.filters:Running DecomposeComponentsFilter on InstrumentSans-Bold
+INFO:ufo2ft.filters:Running FlattenComponentsFilter on InstrumentSans-CondensedRegular
+INFO:ufo2ft.filters.flattenComponents:Flattened composite glyphs: 8
+INFO:ufo2ft.filters:Running DecomposeTransformedComponentsFilter on InstrumentSans-CondensedRegular
+INFO:ufo2ft.filters:Running FlattenComponentsFilter on InstrumentSans-CondensedBold
+INFO:ufo2ft.filters.flattenComponents:Flattened composite glyphs: 8
+INFO:ufo2ft.filters:Running DecomposeTransformedComponentsFilter on InstrumentSans-CondensedBold
+INFO:ufo2ft.filters:Running FlattenComponentsFilter on InstrumentSans-Regular
+INFO:ufo2ft.filters.flattenComponents:Flattened composite glyphs: 8
+INFO:ufo2ft.filters:Running DecomposeTransformedComponentsFilter on InstrumentSans-Regular
+INFO:ufo2ft.filters:Running FlattenComponentsFilter on InstrumentSans-Bold
+INFO:ufo2ft.filters.flattenComponents:Flattened composite glyphs: 8
+INFO:ufo2ft.filters:Running DecomposeTransformedComponentsFilter on InstrumentSans-Bold
+INFO:ufo2ft:Building OpenType tables for InstrumentSans-CondensedRegular
+fontmake: Error: In 'InstrumentSans.glyphs' -> 'master_ufo/InstrumentSans.designspace': Generating fonts from Designspace failed: '<' not supported between instances of 'GlyphName' and 'GlyphName'
+
+ninja: build stopped: subcommand failed.
+<venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+INFO:glyphsLib.parser:Parsing .glyphs file
+INFO:glyphsLib.parser:Parsing .glyphs file
+INFO:glyphsLib.parser:Parsing .glyphs file
+INFO:glyphsLib.parser:Parsing .glyphs file
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans[wdth,wght].ttf <scratch>/instrument-sans/build-old/fonts/variable/InstrumentSans[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans/gate-old-InstrumentSans[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-old  (cwd=None, 83s, exit 0)
+InstrumentSans[wdth,wght].ttf InstrumentSans[wdth,wght].ttf: functional PASS
+  cmap         PASS 343 codepoints, exact
+  shaping      PASS 2066041 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 501 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans-Italic[wdth,wght].ttf <scratch>/instrument-sans/build-old/fonts/variable/InstrumentSans-Italic[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans/gate-old-InstrumentSans-Italic[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-old  (cwd=None, 71s, exit 0)
+InstrumentSans-Italic[wdth,wght].ttf InstrumentSans-Italic[wdth,wght].ttf: functional PASS
+  cmap         PASS 343 codepoints, exact
+  shaping      PASS 2066041 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 501 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+

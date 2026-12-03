@@ -1,0 +1,121 @@
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=5.29.6 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=4.25.8 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=4.22.3 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=4.21.4 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.3.5 depends on protobuf==3.19.4 and you require
+      axisregistry==0.3.5, we can conclude that you require protobuf==3.19.4.
+      And because you require protobuf>=3.20.2, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.3.5 depends on protobuf==3.19.4 and you require
+      axisregistry==0.3.5, we can conclude that you require protobuf==3.19.4.
+      And because you require protobuf>=3.19.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.3.5 depends on protobuf==3.19.4 and you require
+      axisregistry==0.3.5, we can conclude that you require protobuf==3.19.4.
+      And because you require protobuf>=3.19.5, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=5.29.6 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=4.25.8 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=4.22.3 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because you require protobuf>=4.21.4 and protobuf<4, we can conclude
+      that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.3.5 depends on protobuf==3.19.4 and you require
+      axisregistry==0.3.5, we can conclude that you require protobuf==3.19.4.
+      And because you require protobuf>=3.20.2, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.3.5 depends on protobuf==3.19.4 and you require
+      axisregistry==0.3.5, we can conclude that you require protobuf==3.19.4.
+      And because you require protobuf>=3.19.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because axisregistry==0.3.5 depends on protobuf==3.19.4 and you require
+      axisregistry==0.3.5, we can conclude that you require protobuf==3.19.4.
+      And because you require protobuf>=3.19.5, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/DTPhudu-frozen-core/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+
+$ uv python find 3.8  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.8-linux-x86_64-gnu/bin/python3.8
+
+$ <uv-python>/cpython-3.8-linux-x86_64-gnu/bin/python3.8 -m venv <venvs>/DTPhudu-old  (cwd=None, 4s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/DTPhudu/build-old, 9s, exit 1)
+  × Failed to build `pycairo==1.21.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta:__legacy__.build_wheel` failed (exit
+      status: 1)
+
+      [stdout]
+      running bdist_wheel
+      running build
+      running build_py
+      copying cairo/__init__.py -> build/lib.linux-x86_64-cpython-38/cairo
+      copying cairo/__init__.pyi -> build/lib.linux-x86_64-cpython-38/cairo
+      copying cairo/py.typed -> build/lib.linux-x86_64-cpython-38/cairo
+      running build_ext
+
+      [stderr]
+      Package cairo was not found in the pkg-config search path.
+      Perhaps you should add the directory containing `cairo.pc'
+      to the PKG_CONFIG_PATH environment variable
+      Package 'cairo', required by 'virtual:world', not found
+      Command '['pkg-config', '--print-errors', '--exists', 'cairo >=
+      1.15.10']' returned non-zero exit status 1.
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
