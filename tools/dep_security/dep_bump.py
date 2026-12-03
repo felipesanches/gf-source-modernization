@@ -156,6 +156,11 @@ IMPLIES = [
     # 0.5.0-0.7.7 declare <4; 0.7.8+ go through gfmetadata (protobuf >= 6.33). gftools 0.9.10's
     # builder imports it (Calistoga, probes/pb2_import.sh, 2026-12-03)
     ("protobuf", "3.20.3", "gflanguages", "0.7.8"),
+    # fontTools 4.60's feaLib builder sorts the glyphs of class pair positioning; ufo2ft < 2.31.0 hands
+    # it GlyphName objects ("'<' not supported between instances of 'GlyphName'"). Measured on Phudu
+    # with fontTools 4.60.2: ufo2ft 2.28.0, 2.29.0, 2.30.0 fail, 2.31.0 and 3.0.0 build
+    # (probes/ufo2ft_fonttools_build-DTPhudu.txt); the old pins built with ufo2ft 2.28 on fontTools 4.37.1
+    ("fonttools", "4.37.1", "ufo2ft", "2.31.0"),
 ]
 
 

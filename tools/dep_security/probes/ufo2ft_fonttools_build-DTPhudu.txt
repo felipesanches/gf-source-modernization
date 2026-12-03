@@ -1,0 +1,5 @@
+ufo2ft 2.28.0: FAIL fontmake: Error: In 'sources/Phudu.glyphs' -> 'master_ufo/Phudu.designspace': Generating fonts from Designspace failed: '<' not supported between instances of '
+ufo2ft 2.29.0: FAIL fontmake: Error: In 'sources/Phudu.glyphs' -> 'master_ufo/Phudu.designspace': Generating fonts from Designspace failed: '<' not supported between instances of '
+ufo2ft 2.30.0: FAIL fontmake: Error: In 'sources/Phudu.glyphs' -> 'master_ufo/Phudu.designspace': Generating fonts from Designspace failed: '<' not supported between instances of '
+ufo2ft 2.31.0: OK
+ufo2ft 3.0.0: OK

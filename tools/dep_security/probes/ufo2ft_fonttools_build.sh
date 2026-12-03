@@ -17,15 +17,16 @@ for V in "$@"; do
   rm -rf -- "${W:?}/v" "${W:?}/out"
   "$I" -I -m venv "$W/v"
   export VIRTUAL_ENV="$W/v"
-  uv pip install -q --no-deps -r "$W/req.txt"
+  uv pip install -q --no-deps -r "$W/req.txt" 2>/dev/null
   uv pip install -q --no-deps "ufo2ft==$V"
   for _ in 1 2 3; do
-    miss=$(uv pip check 2>&1 | sed -n "s/.*requires \`\([A-Za-z0-9_.-]*[^\`;]*\)[^\`]*\`, but it's not installed.*/\1/p" | tr -d ' ')
+    miss=$(uv pip check 2>&1 | sed -n "s/.*requires \`\([A-Za-z0-9_.-]*[^\`;]*\)[^\`]*\`, but it's not installed.*/\1/p" | tr -d ' ' | grep -v -i '^pycairo')
     [ -z "$miss" ] && break
-    uv pip install -q --no-deps $miss
+    uv pip install -q --no-deps $miss 2>/dev/null
   done
   out=$(cd "$W/src" && "$W/v/bin/fontmake" -g "$G" -o variable --output-dir "$W/out" 2>&1)
-  if [ $? -eq 0 ]; then echo "ufo2ft $V: OK"; else echo "ufo2ft $V: FAIL $(echo "$out" | grep -E 'Error|error' | tail -1 | cut -c1-160)"; fi
+  [ $? -eq 0 ] && out=OK
+  if [ "$out" = OK ]; then echo "ufo2ft $V: OK"; else echo "ufo2ft $V: FAIL $(echo "$out" | grep -E 'Error|error' | tail -1 | cut -c1-160)"; fi
 done
 unset VIRTUAL_ENV
 rm -rf -- "${W:?}"
