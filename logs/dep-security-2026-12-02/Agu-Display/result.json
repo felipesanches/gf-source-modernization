@@ -1,0 +1,235 @@
+{
+ "fork": "https://github.com/googlefonts/Agu-Display",
+ "commit": "d520ebead8de4091a82040fe3d8f94d84c38c66f",
+ "families": [
+  "ofl/agudisplay"
+ ],
+ "python_new": "3.11.15",
+ "started": "2026-12-03 01:50:02",
+ "files": {
+  "requirements.txt": {
+   "vulnerable_pins": 20,
+   "relaxed": [
+    "protobuf"
+   ],
+   "rounds": 2,
+   "extra_floors": {
+    "setuptools": "84.1.0"
+   },
+   "status": "PLANNED",
+   "changes": [
+    [
+     "Brotli",
+     "1.1.0",
+     "1.2.1",
+     true
+    ],
+    [
+     "certifi",
+     "2024.8.30",
+     "2026.10.18",
+     true
+    ],
+    [
+     "cffi",
+     "1.17.1",
+     "2.0.0",
+     false
+    ],
+    [
+     "cryptography",
+     "43.0.3",
+     "50.0.0",
+     true
+    ],
+    [
+     "diffenator2",
+     "0.4.5",
+     "0.5.0",
+     false
+    ],
+    [
+     "filelock",
+     "3.16.1",
+     "4.2.1",
+     true
+    ],
+    [
+     "fonttools",
+     "4.54.1",
+     "4.60.2",
+     true
+    ],
+    [
+     "GitPython",
+     "3.1.43",
+     "3.2.1",
+     true
+    ],
+    [
+     "h11",
+     "0.14.0",
+     "0.16.0",
+     true
+    ],
+    [
+     "idna",
+     "3.10",
+     "3.15",
+     true
+    ],
+    [
+     "Jinja2",
+     "3.1.4",
+     "3.1.6",
+     true
+    ],
+    [
+     "lxml",
+     "5.3.0",
+     "6.1.0",
+     true
+    ],
+    [
+     "orjson",
+     "3.10.10",
+     "3.11.6",
+     true
+    ],
+    [
+     "pillow",
+     "11.0.0",
+     "13.0.0",
+     true
+    ],
+    [
+     "Pygments",
+     "2.18.0",
+     "2.20.0",
+     true
+    ],
+    [
+     "PyJWT",
+     "2.9.0",
+     "2.15.0",
+     true
+    ],
+    [
+     "PyNaCl",
+     "1.5.0",
+     "1.6.2",
+     true
+    ],
+    [
+     "requests",
+     "2.32.3",
+     "2.33.0",
+     true
+    ],
+    [
+     "skia-python",
+     "87.6",
+     "144.0.post1",
+     true
+    ],
+    [
+     "soupsieve",
+     "2.6",
+     "4.0",
+     true
+    ],
+    [
+     "ufoLib2",
+     "0.16.1",
+     "0.17.1",
+     false
+    ],
+    [
+     "uharfbuzz",
+     "0.41.1",
+     "0.45.0",
+     false
+    ],
+    [
+     "unicodedata2",
+     "15.1.0",
+     "17.0.0",
+     false
+    ],
+    [
+     "urllib3",
+     "2.2.3",
+     "2.8.0",
+     true
+    ],
+    [
+     "pip",
+     "",
+     "26.3",
+     false
+    ],
+    [
+     "setuptools",
+     "",
+     "81.0.0",
+     false
+    ]
+   ],
+   "advisories_left": {
+    "protobuf==3.20.3": [
+     "GHSA-7gcm-g887-7qv7",
+     "GHSA-8qvm-5x2c-j2w7",
+     "PYSEC-2026-1805",
+     "PYSEC-2026-1806"
+    ],
+    "setuptools==81.0.0": [
+     "GHSA-h35f-9h28-mq5c",
+     "GHSA-xmj3-9gf7-h52w",
+     "PYSEC-2026-3447"
+    ]
+   }
+  }
+ },
+ "ci_python": [
+  "3.10"
+ ],
+ "build": {
+  "old": {
+   "python": "3.10",
+   "error": null,
+   "not_installed": [
+    "pycairo"
+   ]
+  },
+  "new": {
+   "python": "3.11.15",
+   "error": null,
+   "not_installed": [
+    "pycairo"
+   ]
+  }
+ },
+ "gate_new": [
+  {
+   "file": "AguDisplay[MORF].ttf",
+   "source": "fonts/variable/AguDisplay[MORF].ttf",
+   "verdict": "PASS",
+   "failed": []
+  }
+ ],
+ "gate_old": [
+  {
+   "file": "AguDisplay[MORF].ttf",
+   "source": "fonts/variable/AguDisplay[MORF].ttf",
+   "verdict": "FAIL",
+   "failed": [
+    "rendering"
+   ]
+  }
+ ],
+ "old_vs_new": {
+  "AguDisplay[MORF].ttf": "GSUB HVAR STAT fvar glyf gvar hmtx loca name"
+ },
+ "verdict": "CLEAN",
+ "finished": "2026-12-03 02:30:10"
+}

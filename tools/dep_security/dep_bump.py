@@ -464,6 +464,14 @@ def sanitize(outdir):
     for root, _, files in os.walk(outdir):
         for f in files:
             p = os.path.join(root, f)
+            if f.startswith("gate-") and f.endswith(".json"):
+                # the word lists' local content digest is not a public id; their fontheight
+                # commit (also in the JSON) pins them
+                d = json.load(open(p))
+                wl = d.get("environment", {}).get("wordlists")
+                if isinstance(wl, dict) and wl.pop("digest", None) is not None:
+                    with open(p, "w") as fh:
+                        json.dump(d, fh, indent=1, ensure_ascii=False)
             if f.endswith((".ttf", ".otf", ".woff", ".woff2", ".png")):
                 continue
             try:

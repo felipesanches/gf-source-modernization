@@ -1,0 +1,527 @@
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 2s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=5.29.6, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=5.26.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.23.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.9, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.4, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.2, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=5.29.6, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=5.26.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.23.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.9, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.4, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.2, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because diffenator2>=0.4.5 depends on protobuf>=3.19.2,<=3.20.3 and only
+      the following versions of diffenator2 are available:
+          diffenator2<=0.4.5
+          diffenator2==0.4.9
+          diffenator2==0.5.0
+      we can conclude that diffenator2>=0.4.5 depends on
+      protobuf>=3.19.2,<=3.20.3.
+      And because you require diffenator2>=0.4.5 and protobuf>=4.21.1, we can
+      conclude that your requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/Agu-Display/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv python find 3.10  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.10-linux-x86_64-gnu/bin/python3.10
+
+$ <uv-python>/cpython-3.10-linux-x86_64-gnu/bin/python3.10 -m venv <venvs>/Agu-Display-old  (cwd=None, 19s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/Agu-Display/build-old, 20s, exit 1)
+  × Failed to build `pycairo==1.27.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `mesonpy.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      + meson setup
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-1ah0cdii
+      -Dbuildtype=release -Db_ndebug=if-release
+      -Db_vscrt=md -Dwheel=true -Dtests=false
+      --native-file=<uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-1ah0cdii/meson-python-native-file.ini
+      The Meson build system
+      Version: 1.12.1
+      Source dir:
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src
+      Build dir:
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-1ah0cdii
+      Build type: native build
+      Project name: pycairo
+      Project version: 1.27.0
+      C compiler for the host machine: /usr/bin/ccache cc (gcc 14.2.0 "cc
+      (Debian 14.2.0-19) 14.2.0")
+      C linker for the host machine: cc ld.bfd 2.44
+      Host machine cpu family: x86_64
+      Host machine cpu: x86_64
+      Program python3 found: YES
+      (<uv-cache>/builds-v0/.tmpe12zXQ/bin/python)
+      Compiler for C supports arguments -Wall: YES
+      Compiler for C supports arguments -Warray-bounds: YES
+      Compiler for C supports arguments -Wcast-align: YES
+      Compiler for C supports arguments -Wconversion: YES
+      Compiler for C supports arguments -Wextra: YES
+      Compiler for C supports arguments -Wformat=2: YES
+      Compiler for C supports arguments -Wformat-nonliteral: YES
+      Compiler for C supports arguments -Wformat-security: YES
+      Compiler for C supports arguments -Wimplicit-function-declaration: YES
+      Compiler for C supports arguments -Winit-self: YES
+      Compiler for C supports arguments -Winline: YES
+      Compiler for C supports arguments -Wmissing-format-attribute: YES
+      Compiler for C supports arguments -Wmissing-noreturn: YES
+      Compiler for C supports arguments -Wnested-externs: YES
+      Compiler for C supports arguments -Wold-style-definition: YES
+      Compiler for C supports arguments -Wpacked: YES
+      Compiler for C supports arguments -Wpointer-arith: YES
+      Compiler for C supports arguments -Wreturn-type: YES
+      Compiler for C supports arguments -Wshadow: YES
+      Compiler for C supports arguments -Wsign-compare: YES
+      Compiler for C supports arguments -Wstrict-aliasing: YES
+      Compiler for C supports arguments -Wundef: YES
+      Compiler for C supports arguments -Wunused-but-set-variable: YES
+      Compiler for C supports arguments -Wswitch-default: YES
+      Compiler for C supports arguments -Wno-missing-field-initializers: YES
+      Compiler for C supports arguments -Wno-unused-parameter: YES
+      Compiler for C supports arguments -fno-strict-aliasing: YES
+      Compiler for C supports arguments -fvisibility=hidden: YES
+      Found pkg-config: YES (/usr/bin/pkg-config) 1.8.1
+      Found CMake: <home>/bin/cmake (3.31.6)
+      Run-time dependency cairo found: NO  (tried pkg-config and cmake)
+
+      ../cairo/meson.build:31:12: ERROR: Dependency "cairo" not found (tried
+      pkg-config and cmake)
+
+      A full log can be found at
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-1ah0cdii/meson-logs/meson-log.txt
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/Agu-Display-old/requirements-verify.txt  (cwd=<scratch>/Agu-Display/build-old, 1s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 1)
+Using Python 3.10.20 environment at: <venvs>/Agu-Display-old
+Checked 136 packages in 15ms
+Found 3 incompatibilities
+The package `trio` requires `exceptiongroup ; python_full_version < '3.11'`, but it's not installed
+The package `cattrs` requires `exceptiongroup>=1.1.1 ; python_full_version < '3.11'`, but it's not installed
+The package `trio-websocket` requires `exceptiongroup ; python_full_version < '3.11'`, but it's not installed
+
+$ uv pip install -q --no-deps exceptiongroup  (cwd=None, 0s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 0)
+Using Python 3.10.20 environment at: <venvs>/Agu-Display-old
+Checked 137 packages in 11ms
+All installed packages are compatible
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/Agu-Display/build-old, 648s, exit 0)
+[1/25] instantiateUfo
+fontmake -i Agu Display Uzo -o ufo -g AguDisplay.glyphs --ufo-structure=json --instance-dir instance_ufos
+[2/25] instantiateUfo
+fontmake -i Agu Display Osisi -o ufo -g AguDisplay.glyphs --ufo-structure=json --instance-dir instance_ufos
+[3/25] buildTTF
+fontmake --output-path <tmp>/tmpt4waemlt -o ttf -u instance_ufos/AguDisplay-Uzo.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[4/25] buildVariable
+fontmake --output-path <tmp>/tmp0iupv96e -o variable -g AguDisplay.glyphs --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[5/25] autohint
+gftools-autohint --fail-ok -o <tmp>/tmppd1wsq15 <tmp>/tmpt4waemlt
+[6/25] fix
+gftools-fix-font -o ../fonts/variable/AguDisplay[MORF].ttf <tmp>/tmp0iupv96e
+[7/25] instantiateUfo
+fontmake -i Agu Display Ala -o ufo -g AguDisplay.glyphs --ufo-structure=json --instance-dir instance_ufos
+[8/25] gftools-gen-stat --inplace --src <tmp>/tmpbstszmb2 -- '../fonts/variable/AguDisplay[MORF].ttf' && touch <tmp>/tmp9wjuwv17.buildStatstamp
+Saving font to ../fonts/variable/AguDisplay[MORF].ttf
+[9/25] fix
+gftools-fix-font -o ../fonts/ttf/AguDisplay-Uzo.ttf <tmp>/tmppd1wsq15
+[10/25] compress
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay[MORF].woff2 ../fonts/variable/AguDisplay[MORF].ttf
+[11/25] compress
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay-Uzo.woff2 ../fonts/ttf/AguDisplay-Uzo.ttf
+[12/25] buildTTF
+fontmake --output-path <tmp>/tmp2_t2typi -o ttf -u instance_ufos/AguDisplay-Osisi.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[13/25] autohint
+gftools-autohint --fail-ok -o <tmp>/tmplfh4pong <tmp>/tmp2_t2typi
+[14/25] buildTTF
+fontmake --output-path <tmp>/tmpielh3g3m -o ttf -u instance_ufos/AguDisplay-Ala.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[15/25] fix
+gftools-fix-font -o ../fonts/ttf/AguDisplay-Osisi.ttf <tmp>/tmplfh4pong
+[16/25] autohint
+gftools-autohint --fail-ok -o <tmp>/tmp_ctttaef <tmp>/tmpielh3g3m
+[17/25] compress
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay-Osisi.woff2 ../fonts/ttf/AguDisplay-Osisi.ttf
+[18/25] fix
+gftools-fix-font -o ../fonts/ttf/AguDisplay-Ala.ttf <tmp>/tmp_ctttaef
+[19/25] compress
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay-Ala.woff2 ../fonts/ttf/AguDisplay-Ala.ttf
+[20/25] buildOTF
+fontmake --output-path <tmp>/tmp4gbz6z7t -o otf -u instance_ufos/AguDisplay-Uzo.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[21/25] fix
+gftools-fix-font -o ../fonts/otf/AguDisplay-Uzo.otf <tmp>/tmp4gbz6z7t
+[22/25] buildOTF
+fontmake --output-path <tmp>/tmpm1jt92va -o otf -u instance_ufos/AguDisplay-Osisi.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[23/25] buildOTF
+fontmake --output-path <tmp>/tmpukj4d8cz -o otf -u instance_ufos/AguDisplay-Ala.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[24/25] fix
+gftools-fix-font -o ../fonts/otf/AguDisplay-Osisi.otf <tmp>/tmpm1jt92va
+[25/25] fix
+gftools-fix-font -o ../fonts/otf/AguDisplay-Ala.otf <tmp>/tmpukj4d8cz
+
+$ uv python find 3.11.15  (cwd=None, 0s, exit 0)
+<uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
+
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/Agu-Display-new  (cwd=None, 28s, exit 0)
+
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/Agu-Display/build-new, 22s, exit 1)
+  × Failed to build `pycairo==1.27.0`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `mesonpy.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      + meson setup
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-mpw3o_p8
+      -Dbuildtype=release -Db_ndebug=if-release
+      -Db_vscrt=md -Dwheel=true -Dtests=false
+      --native-file=<uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-mpw3o_p8/meson-python-native-file.ini
+      The Meson build system
+      Version: 1.12.1
+      Source dir:
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src
+      Build dir:
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-mpw3o_p8
+      Build type: native build
+      Project name: pycairo
+      Project version: 1.27.0
+      C compiler for the host machine: /usr/bin/ccache cc (gcc 14.2.0 "cc
+      (Debian 14.2.0-19) 14.2.0")
+      C linker for the host machine: cc ld.bfd 2.44
+      Host machine cpu family: x86_64
+      Host machine cpu: x86_64
+      Program python3 found: YES
+      (<uv-cache>/builds-v0/.tmpDLCfMZ/bin/python)
+      Compiler for C supports arguments -Wall: YES
+      Compiler for C supports arguments -Warray-bounds: YES
+      Compiler for C supports arguments -Wcast-align: YES
+      Compiler for C supports arguments -Wconversion: YES
+      Compiler for C supports arguments -Wextra: YES
+      Compiler for C supports arguments -Wformat=2: YES
+      Compiler for C supports arguments -Wformat-nonliteral: YES
+      Compiler for C supports arguments -Wformat-security: YES
+      Compiler for C supports arguments -Wimplicit-function-declaration: YES
+      Compiler for C supports arguments -Winit-self: YES
+      Compiler for C supports arguments -Winline: YES
+      Compiler for C supports arguments -Wmissing-format-attribute: YES
+      Compiler for C supports arguments -Wmissing-noreturn: YES
+      Compiler for C supports arguments -Wnested-externs: YES
+      Compiler for C supports arguments -Wold-style-definition: YES
+      Compiler for C supports arguments -Wpacked: YES
+      Compiler for C supports arguments -Wpointer-arith: YES
+      Compiler for C supports arguments -Wreturn-type: YES
+      Compiler for C supports arguments -Wshadow: YES
+      Compiler for C supports arguments -Wsign-compare: YES
+      Compiler for C supports arguments -Wstrict-aliasing: YES
+      Compiler for C supports arguments -Wundef: YES
+      Compiler for C supports arguments -Wunused-but-set-variable: YES
+      Compiler for C supports arguments -Wswitch-default: YES
+      Compiler for C supports arguments -Wno-missing-field-initializers: YES
+      Compiler for C supports arguments -Wno-unused-parameter: YES
+      Compiler for C supports arguments -fno-strict-aliasing: YES
+      Compiler for C supports arguments -fvisibility=hidden: YES
+      Found pkg-config: YES (/usr/bin/pkg-config) 1.8.1
+      Found CMake: <home>/bin/cmake (3.31.6)
+      Run-time dependency cairo found: NO  (tried pkg-config and cmake)
+
+      ../cairo/meson.build:31:12: ERROR: Dependency "cairo" not found (tried
+      pkg-config and cmake)
+
+      A full log can be found at
+      <uv-cache>/sdists-v9/pypi/pycairo/1.27.0/A6lt397Y_bSSXJlRAI_r-/src/.mesonpy-mpw3o_p8/meson-logs/meson-log.txt
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+
+$ uv pip install -q --no-deps -r <venvs>/Agu-Display-new/requirements-verify.txt  (cwd=<scratch>/Agu-Display/build-new, 1s, exit 0)
+
+$ uv pip check  (cwd=None, 0s, exit 0)
+Using Python 3.11.15 environment at: <venvs>/Agu-Display-new
+Checked 136 packages in 13ms
+All installed packages are compatible
+
+$ gftools builder sources/config.yaml  (cwd=<scratch>/Agu-Display/build-new, 521s, exit 0)
+[1/25] instantiateUfo
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake -i Agu Display Uzo -o ufo -g AguDisplay.glyphs --ufo-structure=json --instance-dir instance_ufos
+[2/25] instantiateUfo
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake -i Agu Display Ala -o ufo -g AguDisplay.glyphs --ufo-structure=json --instance-dir instance_ufos
+[3/25] buildVariable
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpgbjnft8j -o variable -g AguDisplay.glyphs --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[4/25] buildTTF
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpvn1mm0at -o ttf -u instance_ufos/AguDisplay-Uzo.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[5/25] instantiateUfo
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake -i Agu Display Osisi -o ufo -g AguDisplay.glyphs --ufo-structure=json --instance-dir instance_ufos
+[6/25] fix
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/variable/AguDisplay[MORF].ttf <tmp>/tmpgbjnft8j
+[7/25] gftools-gen-stat --inplace --src <tmp>/tmp_7h4a8ue -- '../fonts/variable/AguDisplay[MORF].ttf' && touch <tmp>/tmplc4v03t6.buildStatstamp
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/axisregistry/__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Saving font to ../fonts/variable/AguDisplay[MORF].ttf
+[8/25] autohint
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-autohint --fail-ok -o <tmp>/tmpusjc32pf <tmp>/tmpvn1mm0at
+[9/25] compress
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay[MORF].woff2 ../fonts/variable/AguDisplay[MORF].ttf
+[10/25] fix
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/ttf/AguDisplay-Uzo.ttf <tmp>/tmpusjc32pf
+[11/25] buildTTF
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpaftca3s8 -o ttf -u instance_ufos/AguDisplay-Ala.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[12/25] autohint
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-autohint --fail-ok -o <tmp>/tmpfke65x4s <tmp>/tmpaftca3s8
+[13/25] compress
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay-Uzo.woff2 ../fonts/ttf/AguDisplay-Uzo.ttf
+[14/25] fix
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/ttf/AguDisplay-Ala.ttf <tmp>/tmpfke65x4s
+[15/25] buildTTF
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmp0l90pe20 -o ttf -u instance_ufos/AguDisplay-Osisi.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[16/25] autohint
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-autohint --fail-ok -o <tmp>/tmp7dyg0ftm <tmp>/tmp0l90pe20
+[17/25] compress
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay-Ala.woff2 ../fonts/ttf/AguDisplay-Ala.ttf
+[18/25] fix
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/ttf/AguDisplay-Osisi.ttf <tmp>/tmp7dyg0ftm
+[19/25] compress
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fonttools ttLib.woff2 compress -o ../fonts/webfonts/AguDisplay-Osisi.woff2 ../fonts/ttf/AguDisplay-Osisi.ttf
+[20/25] buildOTF
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmp7llyfx0y -o otf -u instance_ufos/AguDisplay-Uzo.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[21/25] fix
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/otf/AguDisplay-Uzo.otf <tmp>/tmp7llyfx0y
+[22/25] buildOTF
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpkxzwzbbf -o otf -u instance_ufos/AguDisplay-Ala.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[23/25] fix
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/otf/AguDisplay-Ala.otf <tmp>/tmpkxzwzbbf
+[24/25] buildOTF
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+fontmake --output-path <tmp>/tmpqfv1atbh -o otf -u instance_ufos/AguDisplay-Osisi.ufo.json --filter ... --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+[25/25] fix
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+gftools-fix-font -o ../fonts/otf/AguDisplay-Osisi.otf <tmp>/tmpqfv1atbh
+<venvs>/Agu-Display-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Agu-Display/shipped/AguDisplay[MORF].ttf <scratch>/Agu-Display/build-new/fonts/variable/AguDisplay[MORF].ttf --json logs/dep-security-2026-12-02/Agu-Display/gate-new-AguDisplay[MORF].ttf.json --workdir <scratch>/Agu-Display/gatework-new  (cwd=None, 578s, exit 0)
+AguDisplay[MORF].ttf AguDisplay[MORF].ttf: functional PASS
+  cmap         PASS 952 codepoints, exact
+  shaping      PASS 3560624 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 2588 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/Agu-Display/shipped/AguDisplay[MORF].ttf <scratch>/Agu-Display/build-old/fonts/variable/AguDisplay[MORF].ttf --json logs/dep-security-2026-12-02/Agu-Display/gate-old-AguDisplay[MORF].ttf.json --workdir <scratch>/Agu-Display/gatework-old  (cwd=None, 535s, exit 1)
+AguDisplay[MORF].ttf AguDisplay[MORF].ttf: functional FAIL
+  cmap         PASS 952 codepoints, exact
+  shaping      PASS 3560624 runs shaped, 0 differ
+  rendering    FAIL diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 1216 of 1216 changed outlines draw different ink
+      - 1216 glyph outline(s) draw ink more than rounding apart (FreeType unhinted, 125 ppem = 8 units/px, > 4 px at coverage fuzz 64): trademark.BRACKET.varAlt02 1408px, trademark.BRACKET.varAlt01 1408px, uni1E08.BRACKET.varAlt02 1223px, uni1E08.BRACKET.varAlt01 1223px, uni0187.BRACKET.varAlt02 1223px
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 2588 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+

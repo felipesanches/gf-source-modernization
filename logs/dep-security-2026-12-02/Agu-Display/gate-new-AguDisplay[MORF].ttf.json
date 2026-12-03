@@ -1,0 +1,288 @@
+{
+ "tool": "tools/functional_gate.py",
+ "style": null,
+ "shipped": "<scratch>/Agu-Display/shipped/AguDisplay[MORF].ttf",
+ "built": "<scratch>/Agu-Display/build-new/fonts/variable/AguDisplay[MORF].ttf",
+ "verdict": "PASS",
+ "checks": {
+  "cmap": {
+   "status": "PASS",
+   "summary": "952 codepoints, exact",
+   "failures": [],
+   "notes": []
+  },
+  "shaping": {
+   "status": "PASS",
+   "summary": "3560624 runs shaped, 0 differ",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "corpora": {
+     "singles": [
+      952,
+      0
+     ],
+     "pairs": [
+      676232,
+      0
+     ],
+     "base+mark": [
+      27892,
+      0
+     ],
+     "base+mark+mark": [
+      8664,
+      0
+     ],
+     "rules": [
+      181,
+      0
+     ],
+     "words": [
+      591816,
+      0
+     ],
+     "kern+mark": [
+      1716048,
+      0
+     ]
+    },
+    "features": {
+     "GSUB aalt on": [
+      3264,
+      0
+     ],
+     "GSUB ccmp off": [
+      1366,
+      0
+     ],
+     "GSUB dnom on": [
+      121,
+      0
+     ],
+     "GSUB frac on": [
+      167,
+      0
+     ],
+     "GSUB locl off": [
+      2249,
+      0
+     ],
+     "GSUB numr on": [
+      121,
+      0
+     ],
+     "GSUB ordn on": [
+      1180,
+      0
+     ],
+     "GSUB rvrn off": [
+      0,
+      0
+     ],
+     "GSUB sinf on": [
+      350,
+      0
+     ],
+     "GSUB subs on": [
+      350,
+      0
+     ],
+     "GSUB sups on": [
+      350,
+      0
+     ],
+     "GSUB tnum on": [
+      121,
+      0
+     ],
+     "GSUB zero on": [
+      11,
+      0
+     ],
+     "GPOS kern off": [
+      253580,
+      0
+     ],
+     "GPOS mark off": [
+      253620,
+      0
+     ],
+     "GPOS mkmk off": [
+      1260,
+      0
+     ]
+    },
+    "language_systems": {
+     "latn/AZE": [
+      3002,
+      0
+     ],
+     "latn/CRT": [
+      3002,
+      0
+     ],
+     "latn/KAZ": [
+      3002,
+      0
+     ],
+     "latn/MOL": [
+      1510,
+      0
+     ],
+     "latn/NLD": [
+      2684,
+      0
+     ],
+     "latn/NSM": [
+      15,
+      0
+     ],
+     "latn/ROM": [
+      1510,
+      0
+     ],
+     "latn/TAT": [
+      3002,
+      0
+     ],
+     "latn/TRK": [
+      3002,
+      0
+     ]
+    },
+    "wordlists": {
+     "Common": 11,
+     "Greek": 0,
+     "Latin": 591805
+    },
+    "examples": {}
+   }
+  },
+  "rendering": {
+   "status": "PASS",
+   "summary": "diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "d3_glyph_diffs": 0,
+    "d3_word_diffs": 0,
+    "d3_glyph_confirmed": 0,
+    "d3_word_confirmed": 0,
+    "outline_changed": 0,
+    "geometry_diffs": 0
+   }
+  },
+  "names": {
+   "status": "PASS",
+   "summary": "IDs 1 2 4 6 16 17 21 22 equal",
+   "failures": [],
+   "notes": [
+    "name ID 3 (3,1,0x409): release '1.103;53VN;AguDisplay-Uzo', build '1.104;53VN;AguDisplay-Uzo'",
+    "name ID 5 (3,1,0x409): release 'Version 1.103', build 'Version 1.104'",
+    "name ID 257 (3,1,0x409): release 'Uzo', build 'Ala'",
+    "name ID 258 (3,1,0x409): release 'Ala', build 'Osisi'",
+    "name ID 259 (3,1,0x409): release 'Osisi', build 'Morph'",
+    "name ID 260 (3,1,0x409): release None, build 'Uzo'",
+    "name ID 261 (3,1,0x409): release None, build 'Ala'",
+    "name ID 262 (3,1,0x409): release None, build 'Osisi'",
+    "Macintosh name records: 4 in the release (IDs [256, 257, 258, 259]), 4 in the build; modern systems read the Windows records"
+   ]
+  },
+  "line_spacing": {
+   "status": "PASS",
+   "summary": "per-platform ascender/descender/gap equal",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "platforms": {
+     "release": {
+      "CoreText (hhea)": [
+       1190,
+       -310,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1190,
+       -310,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1190,
+       -310,
+       0
+      ]
+     },
+     "build": {
+      "CoreText (hhea)": [
+       1190,
+       -310,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1190,
+       -310,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1190,
+       -310,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "advances": {
+   "status": "PASS",
+   "summary": "2588 glyph advances compared, 0 differ",
+   "failures": [],
+   "notes": []
+  },
+  "gdef": {
+   "status": "PASS",
+   "summary": "GDEF present/present; 0 class difference(s) shaping reads, 0 it does not",
+   "failures": [],
+   "notes": []
+  },
+  "hinting": {
+   "status": "PASS",
+   "summary": "release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "release": {
+     "fpgm": false,
+     "prep": true,
+     "cvt": false,
+     "glyph_programs": 0,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "build": {
+     "fpgm": false,
+     "prep": true,
+     "cvt": false,
+     "glyph_programs": 0,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "release_instructed": false
+   }
+  }
+ },
+ "environment": {
+  "harfbuzz": "12.3.2",
+  "uharfbuzz": "0.53.3",
+  "freetype": "2.13.2",
+  "diffenator3": "diffenator3 1.1.4",
+  "wordlists": {
+   "repo": "https://github.com/googlefonts/fontheight",
+   "commit": "b23cef0f8712c218173893cd8934ba44ba3cd760",
+   "dir": "<share>/sfd-reland-scratch/functional-gate/fontheight/static-lang-word-lists/data/diffenator"
+  },
+  "fonttools": "4.61.1"
+ }
+}
