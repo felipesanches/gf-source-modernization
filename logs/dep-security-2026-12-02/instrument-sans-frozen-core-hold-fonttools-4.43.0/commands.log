@@ -1,7 +1,18 @@
 $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
           fonttools[lxml]==4.43.1
           fonttools[lxml]==4.44.0
           fonttools[lxml]==4.44.1
@@ -67,10 +78,25 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
           fonttools>=4.44.3,<=4.68.0
           fonttools>=4.69.1
 
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
       all of:
-          fonttools<4.43.1
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
           fonttools>4.44.0,<4.44.3
           fonttools>4.68.0,<4.69.1
       , all of:
@@ -80,10 +106,25 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
       And because you require fonttools==4.43.0 and lxml>=6.1.0, we can
       conclude that your requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
           fonttools[lxml]==4.43.1
           fonttools[lxml]==4.44.0
           fonttools[lxml]==4.44.1
@@ -149,10 +190,25 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
           fonttools>=4.44.3,<=4.68.0
           fonttools>=4.69.1
 
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
       all of:
-          fonttools<4.43.1
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
           fonttools>4.44.0,<4.44.3
           fonttools>4.68.0,<4.69.1
       , all of:
@@ -162,33 +218,48 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
       And because you require fonttools==4.43.0 and lxml>=6.1.0, we can
       conclude that your requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try3.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try3.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try3.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try3.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
       gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
       And because you require protobuf>=5.29.6, we can conclude that your
       requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try4.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try4.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try4.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try4.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
           fonttools[lxml]==4.43.1
           fonttools[lxml]==4.44.0
           fonttools[lxml]==4.44.1
@@ -254,10 +325,25 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
           fonttools>=4.44.3,<=4.68.0
           fonttools>=4.69.1
 
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
       all of:
-          fonttools<4.43.1
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
           fonttools>4.44.0,<4.44.3
           fonttools>4.68.0,<4.69.1
       , all of:
@@ -267,10 +353,25 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
       And because you require fonttools==4.43.0 and lxml>=5.3.1, we can
       conclude that your requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
           fonttools[lxml]==4.43.1
           fonttools[lxml]==4.44.0
           fonttools[lxml]==4.44.1
@@ -336,10 +437,25 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
           fonttools>=4.44.3,<=4.68.0
           fonttools>=4.69.1
 
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
       all of:
-          fonttools<4.43.1
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
           fonttools>4.44.0,<4.44.3
           fonttools>4.68.0,<4.69.1
       , all of:
@@ -349,12 +465,27 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
       And because you require fonttools==4.43.0 and lxml>=5.0.2, we can
       conclude that your requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
           fonttools[lxml]==4.43.1
           fonttools[lxml]==4.44.0
           fonttools[lxml]==4.44.1
@@ -420,10 +551,25 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
           fonttools>=4.44.3,<=4.68.0
           fonttools>=4.69.1
 
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
       all of:
-          fonttools<4.43.1
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
           fonttools>4.44.0,<4.44.3
           fonttools>4.68.0,<4.69.1
       , all of:
@@ -433,28 +579,661 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
       And because you require fonttools==4.43.0 and lxml>=5.0.0, we can
       conclude that your requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
       gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
       And because you require protobuf>=5.26.1, we can conclude that your
       requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
       gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
       And because you require protobuf>=4.23.1, we can conclude that your
       requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
       gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
       And because you require protobuf>=4.21.9, we can conclude that your
       requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
+      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
+      And because you require protobuf>=4.21.4, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
+      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
+      And because you require protobuf>=4.21.2, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
+      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
+      And because you require protobuf>=4.21.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fonttools[lxml] are available:
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
+          fonttools[lxml]==4.43.1
+          fonttools[lxml]==4.44.0
+          fonttools[lxml]==4.44.1
+          fonttools[lxml]==4.44.3
+          fonttools[lxml]==4.45.0
+          fonttools[lxml]==4.45.1
+          fonttools[lxml]==4.46.0
+          fonttools[lxml]==4.47.0
+          fonttools[lxml]==4.47.2
+          fonttools[lxml]==4.48.1
+          fonttools[lxml]==4.49.0
+          fonttools[lxml]==4.50.0
+          fonttools[lxml]==4.51.0
+          fonttools[lxml]==4.52.1
+          fonttools[lxml]==4.52.3
+          fonttools[lxml]==4.52.4
+          fonttools[lxml]==4.53.0
+          fonttools[lxml]==4.53.1
+          fonttools[lxml]==4.54.0
+          fonttools[lxml]==4.54.1
+          fonttools[lxml]==4.55.0
+          fonttools[lxml]==4.55.1
+          fonttools[lxml]==4.55.2
+          fonttools[lxml]==4.55.3
+          fonttools[lxml]==4.55.4
+          fonttools[lxml]==4.55.5
+          fonttools[lxml]==4.55.6
+          fonttools[lxml]==4.55.7
+          fonttools[lxml]==4.55.8
+          fonttools[lxml]==4.56.0
+          fonttools[lxml]==4.57.0
+          fonttools[lxml]==4.58.0
+          fonttools[lxml]==4.58.1
+          fonttools[lxml]==4.58.2
+          fonttools[lxml]==4.58.3
+          fonttools[lxml]==4.58.4
+          fonttools[lxml]==4.58.5
+          fonttools[lxml]==4.59.0
+          fonttools[lxml]==4.59.1
+          fonttools[lxml]==4.59.2
+          fonttools[lxml]==4.60.0
+          fonttools[lxml]==4.60.1
+          fonttools[lxml]==4.60.2
+          fonttools[lxml]==4.61.0
+          fonttools[lxml]==4.61.1
+          fonttools[lxml]==4.62.0
+          fonttools[lxml]==4.62.1
+          fonttools[lxml]==4.63.0
+          fonttools[lxml]==4.64.0
+          fonttools[lxml]==4.65.0
+          fonttools[lxml]==4.66.0
+          fonttools[lxml]==4.66.1
+          fonttools[lxml]==4.67.0
+          fonttools[lxml]==4.68.0
+          fonttools[lxml]==4.69.0
+          fonttools[lxml]==4.69.1
+      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
+      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
+      depends on fonttools==4.69.1.
+      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
+      a regression see fonttools/fonttools#3334), we can conclude that
+      fonttools[lxml]>4.44.0 depends on one of:
+          fonttools>=4.44.3,<=4.68.0
+          fonttools>=4.69.1
+
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
+      all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+       are incompatible.
+      And because you require fonttools==4.43.0 and lxml>=6.1.0, we can
+      conclude that your requirements are unsatisfiable.
+
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fonttools[lxml] are available:
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
+          fonttools[lxml]==4.43.1
+          fonttools[lxml]==4.44.0
+          fonttools[lxml]==4.44.1
+          fonttools[lxml]==4.44.3
+          fonttools[lxml]==4.45.0
+          fonttools[lxml]==4.45.1
+          fonttools[lxml]==4.46.0
+          fonttools[lxml]==4.47.0
+          fonttools[lxml]==4.47.2
+          fonttools[lxml]==4.48.1
+          fonttools[lxml]==4.49.0
+          fonttools[lxml]==4.50.0
+          fonttools[lxml]==4.51.0
+          fonttools[lxml]==4.52.1
+          fonttools[lxml]==4.52.3
+          fonttools[lxml]==4.52.4
+          fonttools[lxml]==4.53.0
+          fonttools[lxml]==4.53.1
+          fonttools[lxml]==4.54.0
+          fonttools[lxml]==4.54.1
+          fonttools[lxml]==4.55.0
+          fonttools[lxml]==4.55.1
+          fonttools[lxml]==4.55.2
+          fonttools[lxml]==4.55.3
+          fonttools[lxml]==4.55.4
+          fonttools[lxml]==4.55.5
+          fonttools[lxml]==4.55.6
+          fonttools[lxml]==4.55.7
+          fonttools[lxml]==4.55.8
+          fonttools[lxml]==4.56.0
+          fonttools[lxml]==4.57.0
+          fonttools[lxml]==4.58.0
+          fonttools[lxml]==4.58.1
+          fonttools[lxml]==4.58.2
+          fonttools[lxml]==4.58.3
+          fonttools[lxml]==4.58.4
+          fonttools[lxml]==4.58.5
+          fonttools[lxml]==4.59.0
+          fonttools[lxml]==4.59.1
+          fonttools[lxml]==4.59.2
+          fonttools[lxml]==4.60.0
+          fonttools[lxml]==4.60.1
+          fonttools[lxml]==4.60.2
+          fonttools[lxml]==4.61.0
+          fonttools[lxml]==4.61.1
+          fonttools[lxml]==4.62.0
+          fonttools[lxml]==4.62.1
+          fonttools[lxml]==4.63.0
+          fonttools[lxml]==4.64.0
+          fonttools[lxml]==4.65.0
+          fonttools[lxml]==4.66.0
+          fonttools[lxml]==4.66.1
+          fonttools[lxml]==4.67.0
+          fonttools[lxml]==4.68.0
+          fonttools[lxml]==4.69.0
+          fonttools[lxml]==4.69.1
+      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
+      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
+      depends on fonttools==4.69.1.
+      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
+      a regression see fonttools/fonttools#3334), we can conclude that
+      fonttools[lxml]>4.44.0 depends on one of:
+          fonttools>=4.44.3,<=4.68.0
+          fonttools>=4.69.1
+
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
+      all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+       are incompatible.
+      And because you require fonttools==4.43.0 and lxml>=6.1.0, we can
+      conclude that your requirements are unsatisfiable.
+
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try3.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try3.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
+      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
+      And because you require protobuf>=5.29.6, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try4.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try4.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fonttools[lxml] are available:
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
+          fonttools[lxml]==4.43.1
+          fonttools[lxml]==4.44.0
+          fonttools[lxml]==4.44.1
+          fonttools[lxml]==4.44.3
+          fonttools[lxml]==4.45.0
+          fonttools[lxml]==4.45.1
+          fonttools[lxml]==4.46.0
+          fonttools[lxml]==4.47.0
+          fonttools[lxml]==4.47.2
+          fonttools[lxml]==4.48.1
+          fonttools[lxml]==4.49.0
+          fonttools[lxml]==4.50.0
+          fonttools[lxml]==4.51.0
+          fonttools[lxml]==4.52.1
+          fonttools[lxml]==4.52.3
+          fonttools[lxml]==4.52.4
+          fonttools[lxml]==4.53.0
+          fonttools[lxml]==4.53.1
+          fonttools[lxml]==4.54.0
+          fonttools[lxml]==4.54.1
+          fonttools[lxml]==4.55.0
+          fonttools[lxml]==4.55.1
+          fonttools[lxml]==4.55.2
+          fonttools[lxml]==4.55.3
+          fonttools[lxml]==4.55.4
+          fonttools[lxml]==4.55.5
+          fonttools[lxml]==4.55.6
+          fonttools[lxml]==4.55.7
+          fonttools[lxml]==4.55.8
+          fonttools[lxml]==4.56.0
+          fonttools[lxml]==4.57.0
+          fonttools[lxml]==4.58.0
+          fonttools[lxml]==4.58.1
+          fonttools[lxml]==4.58.2
+          fonttools[lxml]==4.58.3
+          fonttools[lxml]==4.58.4
+          fonttools[lxml]==4.58.5
+          fonttools[lxml]==4.59.0
+          fonttools[lxml]==4.59.1
+          fonttools[lxml]==4.59.2
+          fonttools[lxml]==4.60.0
+          fonttools[lxml]==4.60.1
+          fonttools[lxml]==4.60.2
+          fonttools[lxml]==4.61.0
+          fonttools[lxml]==4.61.1
+          fonttools[lxml]==4.62.0
+          fonttools[lxml]==4.62.1
+          fonttools[lxml]==4.63.0
+          fonttools[lxml]==4.64.0
+          fonttools[lxml]==4.65.0
+          fonttools[lxml]==4.66.0
+          fonttools[lxml]==4.66.1
+          fonttools[lxml]==4.67.0
+          fonttools[lxml]==4.68.0
+          fonttools[lxml]==4.69.0
+          fonttools[lxml]==4.69.1
+      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
+      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
+      depends on fonttools==4.69.1.
+      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
+      a regression see fonttools/fonttools#3334), we can conclude that
+      fonttools[lxml]>4.44.0 depends on one of:
+          fonttools>=4.44.3,<=4.68.0
+          fonttools>=4.69.1
+
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
+      all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+       are incompatible.
+      And because you require fonttools==4.43.0 and lxml>=5.3.1, we can
+      conclude that your requirements are unsatisfiable.
+
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fonttools[lxml] are available:
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
+          fonttools[lxml]==4.43.1
+          fonttools[lxml]==4.44.0
+          fonttools[lxml]==4.44.1
+          fonttools[lxml]==4.44.3
+          fonttools[lxml]==4.45.0
+          fonttools[lxml]==4.45.1
+          fonttools[lxml]==4.46.0
+          fonttools[lxml]==4.47.0
+          fonttools[lxml]==4.47.2
+          fonttools[lxml]==4.48.1
+          fonttools[lxml]==4.49.0
+          fonttools[lxml]==4.50.0
+          fonttools[lxml]==4.51.0
+          fonttools[lxml]==4.52.1
+          fonttools[lxml]==4.52.3
+          fonttools[lxml]==4.52.4
+          fonttools[lxml]==4.53.0
+          fonttools[lxml]==4.53.1
+          fonttools[lxml]==4.54.0
+          fonttools[lxml]==4.54.1
+          fonttools[lxml]==4.55.0
+          fonttools[lxml]==4.55.1
+          fonttools[lxml]==4.55.2
+          fonttools[lxml]==4.55.3
+          fonttools[lxml]==4.55.4
+          fonttools[lxml]==4.55.5
+          fonttools[lxml]==4.55.6
+          fonttools[lxml]==4.55.7
+          fonttools[lxml]==4.55.8
+          fonttools[lxml]==4.56.0
+          fonttools[lxml]==4.57.0
+          fonttools[lxml]==4.58.0
+          fonttools[lxml]==4.58.1
+          fonttools[lxml]==4.58.2
+          fonttools[lxml]==4.58.3
+          fonttools[lxml]==4.58.4
+          fonttools[lxml]==4.58.5
+          fonttools[lxml]==4.59.0
+          fonttools[lxml]==4.59.1
+          fonttools[lxml]==4.59.2
+          fonttools[lxml]==4.60.0
+          fonttools[lxml]==4.60.1
+          fonttools[lxml]==4.60.2
+          fonttools[lxml]==4.61.0
+          fonttools[lxml]==4.61.1
+          fonttools[lxml]==4.62.0
+          fonttools[lxml]==4.62.1
+          fonttools[lxml]==4.63.0
+          fonttools[lxml]==4.64.0
+          fonttools[lxml]==4.65.0
+          fonttools[lxml]==4.66.0
+          fonttools[lxml]==4.66.1
+          fonttools[lxml]==4.67.0
+          fonttools[lxml]==4.68.0
+          fonttools[lxml]==4.69.0
+          fonttools[lxml]==4.69.1
+      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
+      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
+      depends on fonttools==4.69.1.
+      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
+      a regression see fonttools/fonttools#3334), we can conclude that
+      fonttools[lxml]>4.44.0 depends on one of:
+          fonttools>=4.44.3,<=4.68.0
+          fonttools>=4.69.1
+
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
+      all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+       are incompatible.
+      And because you require fonttools==4.43.0 and lxml>=5.0.2, we can
+      conclude that your requirements are unsatisfiable.
+
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only the following versions of fonttools[lxml] are available:
+          fonttools[lxml]<=4.38.0
+          fonttools[lxml]==4.39.0
+          fonttools[lxml]==4.39.1
+          fonttools[lxml]==4.39.2
+          fonttools[lxml]==4.39.3
+          fonttools[lxml]==4.39.4
+          fonttools[lxml]==4.40.0
+          fonttools[lxml]==4.41.0
+          fonttools[lxml]==4.41.1
+          fonttools[lxml]==4.42.0
+          fonttools[lxml]==4.42.1
+          fonttools[lxml]==4.43.0
+          fonttools[lxml]==4.43.1
+          fonttools[lxml]==4.44.0
+          fonttools[lxml]==4.44.1
+          fonttools[lxml]==4.44.3
+          fonttools[lxml]==4.45.0
+          fonttools[lxml]==4.45.1
+          fonttools[lxml]==4.46.0
+          fonttools[lxml]==4.47.0
+          fonttools[lxml]==4.47.2
+          fonttools[lxml]==4.48.1
+          fonttools[lxml]==4.49.0
+          fonttools[lxml]==4.50.0
+          fonttools[lxml]==4.51.0
+          fonttools[lxml]==4.52.1
+          fonttools[lxml]==4.52.3
+          fonttools[lxml]==4.52.4
+          fonttools[lxml]==4.53.0
+          fonttools[lxml]==4.53.1
+          fonttools[lxml]==4.54.0
+          fonttools[lxml]==4.54.1
+          fonttools[lxml]==4.55.0
+          fonttools[lxml]==4.55.1
+          fonttools[lxml]==4.55.2
+          fonttools[lxml]==4.55.3
+          fonttools[lxml]==4.55.4
+          fonttools[lxml]==4.55.5
+          fonttools[lxml]==4.55.6
+          fonttools[lxml]==4.55.7
+          fonttools[lxml]==4.55.8
+          fonttools[lxml]==4.56.0
+          fonttools[lxml]==4.57.0
+          fonttools[lxml]==4.58.0
+          fonttools[lxml]==4.58.1
+          fonttools[lxml]==4.58.2
+          fonttools[lxml]==4.58.3
+          fonttools[lxml]==4.58.4
+          fonttools[lxml]==4.58.5
+          fonttools[lxml]==4.59.0
+          fonttools[lxml]==4.59.1
+          fonttools[lxml]==4.59.2
+          fonttools[lxml]==4.60.0
+          fonttools[lxml]==4.60.1
+          fonttools[lxml]==4.60.2
+          fonttools[lxml]==4.61.0
+          fonttools[lxml]==4.61.1
+          fonttools[lxml]==4.62.0
+          fonttools[lxml]==4.62.1
+          fonttools[lxml]==4.63.0
+          fonttools[lxml]==4.64.0
+          fonttools[lxml]==4.65.0
+          fonttools[lxml]==4.66.0
+          fonttools[lxml]==4.66.1
+          fonttools[lxml]==4.67.0
+          fonttools[lxml]==4.68.0
+          fonttools[lxml]==4.69.0
+          fonttools[lxml]==4.69.1
+      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
+      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
+      depends on fonttools==4.69.1.
+      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
+      a regression see fonttools/fonttools#3334), we can conclude that
+      fonttools[lxml]>4.44.0 depends on one of:
+          fonttools>=4.44.3,<=4.68.0
+          fonttools>=4.69.1
+
+      And because fonttools[lxml]==4.39.1 was yanked (reason:
+      regression when building VF with STAT from DesignSpace
+      v5:https://github.com/fonttools/fonttools/issues/3045) and
+      fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5, we can conclude that
+      all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+      , fonttools[lxml]>=4.38.0 are incompatible.
+      And because fontmake==3.5.0 depends on fonttools[lxml]>=4.38.0 and you
+      require fontmake==3.5.0, we can conclude that your requirements, all of:
+          fonttools<4.38.0
+          fonttools>4.39.0,<4.39.2
+          fonttools>4.42.1,<4.43.1
+          fonttools>4.44.0,<4.44.3
+          fonttools>4.68.0,<4.69.1
+      , all of:
+          lxml<4.0
+          lxml>=5
+       are incompatible.
+      And because you require fonttools==4.43.0 and lxml>=5.0.0, we can
+      conclude that your requirements are unsatisfiable.
+
+      hint: Pre-releases are available for `fonttools` in the requested
+      range (e.g., 4.38.1.dev0), but pre-releases weren't enabled (try:
+      `--prerelease=allow`)
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
+      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
+      And because you require protobuf>=5.26.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
+      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
+      And because you require protobuf>=4.23.1, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
+  × No solution found when resolving dependencies:
+  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
+      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
+      And because you require protobuf>=4.21.9, we can conclude that your
+      requirements are unsatisfiable.
+
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
       gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
@@ -468,500 +1247,21 @@ $ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-f
       And because you require protobuf>=4.21.2, we can conclude that your
       requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 1)
   × No solution found when resolving dependencies:
   ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
       gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
       And because you require protobuf>=4.21.1, we can conclude that your
       requirements are unsatisfiable.
 
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try1.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try1.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
-          fonttools[lxml]==4.43.1
-          fonttools[lxml]==4.44.0
-          fonttools[lxml]==4.44.1
-          fonttools[lxml]==4.44.3
-          fonttools[lxml]==4.45.0
-          fonttools[lxml]==4.45.1
-          fonttools[lxml]==4.46.0
-          fonttools[lxml]==4.47.0
-          fonttools[lxml]==4.47.2
-          fonttools[lxml]==4.48.1
-          fonttools[lxml]==4.49.0
-          fonttools[lxml]==4.50.0
-          fonttools[lxml]==4.51.0
-          fonttools[lxml]==4.52.1
-          fonttools[lxml]==4.52.3
-          fonttools[lxml]==4.52.4
-          fonttools[lxml]==4.53.0
-          fonttools[lxml]==4.53.1
-          fonttools[lxml]==4.54.0
-          fonttools[lxml]==4.54.1
-          fonttools[lxml]==4.55.0
-          fonttools[lxml]==4.55.1
-          fonttools[lxml]==4.55.2
-          fonttools[lxml]==4.55.3
-          fonttools[lxml]==4.55.4
-          fonttools[lxml]==4.55.5
-          fonttools[lxml]==4.55.6
-          fonttools[lxml]==4.55.7
-          fonttools[lxml]==4.55.8
-          fonttools[lxml]==4.56.0
-          fonttools[lxml]==4.57.0
-          fonttools[lxml]==4.58.0
-          fonttools[lxml]==4.58.1
-          fonttools[lxml]==4.58.2
-          fonttools[lxml]==4.58.3
-          fonttools[lxml]==4.58.4
-          fonttools[lxml]==4.58.5
-          fonttools[lxml]==4.59.0
-          fonttools[lxml]==4.59.1
-          fonttools[lxml]==4.59.2
-          fonttools[lxml]==4.60.0
-          fonttools[lxml]==4.60.1
-          fonttools[lxml]==4.60.2
-          fonttools[lxml]==4.61.0
-          fonttools[lxml]==4.61.1
-          fonttools[lxml]==4.62.0
-          fonttools[lxml]==4.62.1
-          fonttools[lxml]==4.63.0
-          fonttools[lxml]==4.64.0
-          fonttools[lxml]==4.65.0
-          fonttools[lxml]==4.66.0
-          fonttools[lxml]==4.66.1
-          fonttools[lxml]==4.67.0
-          fonttools[lxml]==4.68.0
-          fonttools[lxml]==4.69.0
-          fonttools[lxml]==4.69.1
-      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
-      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
-      depends on fonttools==4.69.1.
-      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
-      a regression see fonttools/fonttools#3334), we can conclude that
-      fonttools[lxml]>4.44.0 depends on one of:
-          fonttools>=4.44.3,<=4.68.0
-          fonttools>=4.69.1
-
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
-      all of:
-          fonttools<4.43.1
-          fonttools>4.44.0,<4.44.3
-          fonttools>4.68.0,<4.69.1
-      , all of:
-          lxml<4.0
-          lxml>=5
-       are incompatible.
-      And because you require fonttools==4.43.0 and lxml>=6.1.0, we can
-      conclude that your requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try2.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try2.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
-          fonttools[lxml]==4.43.1
-          fonttools[lxml]==4.44.0
-          fonttools[lxml]==4.44.1
-          fonttools[lxml]==4.44.3
-          fonttools[lxml]==4.45.0
-          fonttools[lxml]==4.45.1
-          fonttools[lxml]==4.46.0
-          fonttools[lxml]==4.47.0
-          fonttools[lxml]==4.47.2
-          fonttools[lxml]==4.48.1
-          fonttools[lxml]==4.49.0
-          fonttools[lxml]==4.50.0
-          fonttools[lxml]==4.51.0
-          fonttools[lxml]==4.52.1
-          fonttools[lxml]==4.52.3
-          fonttools[lxml]==4.52.4
-          fonttools[lxml]==4.53.0
-          fonttools[lxml]==4.53.1
-          fonttools[lxml]==4.54.0
-          fonttools[lxml]==4.54.1
-          fonttools[lxml]==4.55.0
-          fonttools[lxml]==4.55.1
-          fonttools[lxml]==4.55.2
-          fonttools[lxml]==4.55.3
-          fonttools[lxml]==4.55.4
-          fonttools[lxml]==4.55.5
-          fonttools[lxml]==4.55.6
-          fonttools[lxml]==4.55.7
-          fonttools[lxml]==4.55.8
-          fonttools[lxml]==4.56.0
-          fonttools[lxml]==4.57.0
-          fonttools[lxml]==4.58.0
-          fonttools[lxml]==4.58.1
-          fonttools[lxml]==4.58.2
-          fonttools[lxml]==4.58.3
-          fonttools[lxml]==4.58.4
-          fonttools[lxml]==4.58.5
-          fonttools[lxml]==4.59.0
-          fonttools[lxml]==4.59.1
-          fonttools[lxml]==4.59.2
-          fonttools[lxml]==4.60.0
-          fonttools[lxml]==4.60.1
-          fonttools[lxml]==4.60.2
-          fonttools[lxml]==4.61.0
-          fonttools[lxml]==4.61.1
-          fonttools[lxml]==4.62.0
-          fonttools[lxml]==4.62.1
-          fonttools[lxml]==4.63.0
-          fonttools[lxml]==4.64.0
-          fonttools[lxml]==4.65.0
-          fonttools[lxml]==4.66.0
-          fonttools[lxml]==4.66.1
-          fonttools[lxml]==4.67.0
-          fonttools[lxml]==4.68.0
-          fonttools[lxml]==4.69.0
-          fonttools[lxml]==4.69.1
-      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
-      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
-      depends on fonttools==4.69.1.
-      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
-      a regression see fonttools/fonttools#3334), we can conclude that
-      fonttools[lxml]>4.44.0 depends on one of:
-          fonttools>=4.44.3,<=4.68.0
-          fonttools>=4.69.1
-
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
-      all of:
-          fonttools<4.43.1
-          fonttools>4.44.0,<4.44.3
-          fonttools>4.68.0,<4.69.1
-      , all of:
-          lxml<4.0
-          lxml>=5
-       are incompatible.
-      And because you require fonttools==4.43.0 and lxml>=6.1.0, we can
-      conclude that your requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try3.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try3.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
-      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
-      And because you require protobuf>=5.29.6, we can conclude that your
-      requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-try4.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-try4.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-fonttools.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-fonttools.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
-          fonttools[lxml]==4.43.1
-          fonttools[lxml]==4.44.0
-          fonttools[lxml]==4.44.1
-          fonttools[lxml]==4.44.3
-          fonttools[lxml]==4.45.0
-          fonttools[lxml]==4.45.1
-          fonttools[lxml]==4.46.0
-          fonttools[lxml]==4.47.0
-          fonttools[lxml]==4.47.2
-          fonttools[lxml]==4.48.1
-          fonttools[lxml]==4.49.0
-          fonttools[lxml]==4.50.0
-          fonttools[lxml]==4.51.0
-          fonttools[lxml]==4.52.1
-          fonttools[lxml]==4.52.3
-          fonttools[lxml]==4.52.4
-          fonttools[lxml]==4.53.0
-          fonttools[lxml]==4.53.1
-          fonttools[lxml]==4.54.0
-          fonttools[lxml]==4.54.1
-          fonttools[lxml]==4.55.0
-          fonttools[lxml]==4.55.1
-          fonttools[lxml]==4.55.2
-          fonttools[lxml]==4.55.3
-          fonttools[lxml]==4.55.4
-          fonttools[lxml]==4.55.5
-          fonttools[lxml]==4.55.6
-          fonttools[lxml]==4.55.7
-          fonttools[lxml]==4.55.8
-          fonttools[lxml]==4.56.0
-          fonttools[lxml]==4.57.0
-          fonttools[lxml]==4.58.0
-          fonttools[lxml]==4.58.1
-          fonttools[lxml]==4.58.2
-          fonttools[lxml]==4.58.3
-          fonttools[lxml]==4.58.4
-          fonttools[lxml]==4.58.5
-          fonttools[lxml]==4.59.0
-          fonttools[lxml]==4.59.1
-          fonttools[lxml]==4.59.2
-          fonttools[lxml]==4.60.0
-          fonttools[lxml]==4.60.1
-          fonttools[lxml]==4.60.2
-          fonttools[lxml]==4.61.0
-          fonttools[lxml]==4.61.1
-          fonttools[lxml]==4.62.0
-          fonttools[lxml]==4.62.1
-          fonttools[lxml]==4.63.0
-          fonttools[lxml]==4.64.0
-          fonttools[lxml]==4.65.0
-          fonttools[lxml]==4.66.0
-          fonttools[lxml]==4.66.1
-          fonttools[lxml]==4.67.0
-          fonttools[lxml]==4.68.0
-          fonttools[lxml]==4.69.0
-          fonttools[lxml]==4.69.1
-      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
-      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
-      depends on fonttools==4.69.1.
-      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
-      a regression see fonttools/fonttools#3334), we can conclude that
-      fonttools[lxml]>4.44.0 depends on one of:
-          fonttools>=4.44.3,<=4.68.0
-          fonttools>=4.69.1
-
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
-      all of:
-          fonttools<4.43.1
-          fonttools>4.44.0,<4.44.3
-          fonttools>4.68.0,<4.69.1
-      , all of:
-          lxml<4.0
-          lxml>=5
-       are incompatible.
-      And because you require fonttools==4.43.0 and lxml>=5.3.1, we can
-      conclude that your requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
-          fonttools[lxml]==4.43.1
-          fonttools[lxml]==4.44.0
-          fonttools[lxml]==4.44.1
-          fonttools[lxml]==4.44.3
-          fonttools[lxml]==4.45.0
-          fonttools[lxml]==4.45.1
-          fonttools[lxml]==4.46.0
-          fonttools[lxml]==4.47.0
-          fonttools[lxml]==4.47.2
-          fonttools[lxml]==4.48.1
-          fonttools[lxml]==4.49.0
-          fonttools[lxml]==4.50.0
-          fonttools[lxml]==4.51.0
-          fonttools[lxml]==4.52.1
-          fonttools[lxml]==4.52.3
-          fonttools[lxml]==4.52.4
-          fonttools[lxml]==4.53.0
-          fonttools[lxml]==4.53.1
-          fonttools[lxml]==4.54.0
-          fonttools[lxml]==4.54.1
-          fonttools[lxml]==4.55.0
-          fonttools[lxml]==4.55.1
-          fonttools[lxml]==4.55.2
-          fonttools[lxml]==4.55.3
-          fonttools[lxml]==4.55.4
-          fonttools[lxml]==4.55.5
-          fonttools[lxml]==4.55.6
-          fonttools[lxml]==4.55.7
-          fonttools[lxml]==4.55.8
-          fonttools[lxml]==4.56.0
-          fonttools[lxml]==4.57.0
-          fonttools[lxml]==4.58.0
-          fonttools[lxml]==4.58.1
-          fonttools[lxml]==4.58.2
-          fonttools[lxml]==4.58.3
-          fonttools[lxml]==4.58.4
-          fonttools[lxml]==4.58.5
-          fonttools[lxml]==4.59.0
-          fonttools[lxml]==4.59.1
-          fonttools[lxml]==4.59.2
-          fonttools[lxml]==4.60.0
-          fonttools[lxml]==4.60.1
-          fonttools[lxml]==4.60.2
-          fonttools[lxml]==4.61.0
-          fonttools[lxml]==4.61.1
-          fonttools[lxml]==4.62.0
-          fonttools[lxml]==4.62.1
-          fonttools[lxml]==4.63.0
-          fonttools[lxml]==4.64.0
-          fonttools[lxml]==4.65.0
-          fonttools[lxml]==4.66.0
-          fonttools[lxml]==4.66.1
-          fonttools[lxml]==4.67.0
-          fonttools[lxml]==4.68.0
-          fonttools[lxml]==4.69.0
-          fonttools[lxml]==4.69.1
-      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
-      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
-      depends on fonttools==4.69.1.
-      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
-      a regression see fonttools/fonttools#3334), we can conclude that
-      fonttools[lxml]>4.44.0 depends on one of:
-          fonttools>=4.44.3,<=4.68.0
-          fonttools>=4.69.1
-
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
-      all of:
-          fonttools<4.43.1
-          fonttools>4.44.0,<4.44.3
-          fonttools>4.68.0,<4.69.1
-      , all of:
-          lxml<4.0
-          lxml>=5
-       are incompatible.
-      And because you require fonttools==4.43.0 and lxml>=5.0.2, we can
-      conclude that your requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-lxml.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-lxml.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because only the following versions of fonttools[lxml] are available:
-          fonttools[lxml]<=4.43.0
-          fonttools[lxml]==4.43.1
-          fonttools[lxml]==4.44.0
-          fonttools[lxml]==4.44.1
-          fonttools[lxml]==4.44.3
-          fonttools[lxml]==4.45.0
-          fonttools[lxml]==4.45.1
-          fonttools[lxml]==4.46.0
-          fonttools[lxml]==4.47.0
-          fonttools[lxml]==4.47.2
-          fonttools[lxml]==4.48.1
-          fonttools[lxml]==4.49.0
-          fonttools[lxml]==4.50.0
-          fonttools[lxml]==4.51.0
-          fonttools[lxml]==4.52.1
-          fonttools[lxml]==4.52.3
-          fonttools[lxml]==4.52.4
-          fonttools[lxml]==4.53.0
-          fonttools[lxml]==4.53.1
-          fonttools[lxml]==4.54.0
-          fonttools[lxml]==4.54.1
-          fonttools[lxml]==4.55.0
-          fonttools[lxml]==4.55.1
-          fonttools[lxml]==4.55.2
-          fonttools[lxml]==4.55.3
-          fonttools[lxml]==4.55.4
-          fonttools[lxml]==4.55.5
-          fonttools[lxml]==4.55.6
-          fonttools[lxml]==4.55.7
-          fonttools[lxml]==4.55.8
-          fonttools[lxml]==4.56.0
-          fonttools[lxml]==4.57.0
-          fonttools[lxml]==4.58.0
-          fonttools[lxml]==4.58.1
-          fonttools[lxml]==4.58.2
-          fonttools[lxml]==4.58.3
-          fonttools[lxml]==4.58.4
-          fonttools[lxml]==4.58.5
-          fonttools[lxml]==4.59.0
-          fonttools[lxml]==4.59.1
-          fonttools[lxml]==4.59.2
-          fonttools[lxml]==4.60.0
-          fonttools[lxml]==4.60.1
-          fonttools[lxml]==4.60.2
-          fonttools[lxml]==4.61.0
-          fonttools[lxml]==4.61.1
-          fonttools[lxml]==4.62.0
-          fonttools[lxml]==4.62.1
-          fonttools[lxml]==4.63.0
-          fonttools[lxml]==4.64.0
-          fonttools[lxml]==4.65.0
-          fonttools[lxml]==4.66.0
-          fonttools[lxml]==4.66.1
-          fonttools[lxml]==4.67.0
-          fonttools[lxml]==4.68.0
-          fonttools[lxml]==4.69.0
-          fonttools[lxml]==4.69.1
-      and fonttools[lxml]==4.69.0 was yanked (reason: Incomplete provenance:
-      use 4.69.1, same code), we can conclude that fonttools[lxml]>4.68.0
-      depends on fonttools==4.69.1.
-      And because fonttools[lxml]==4.44.1 was yanked (reason: Introduced
-      a regression see fonttools/fonttools#3334), we can conclude that
-      fonttools[lxml]>4.44.0 depends on one of:
-          fonttools>=4.44.3,<=4.68.0
-          fonttools>=4.69.1
-
-      And because fonttools[lxml]==4.43.0 depends on lxml>=4.0,<5 and you
-      require fonttools[lxml]>=4.43.0, we can conclude that your requirements,
-      all of:
-          fonttools<4.43.1
-          fonttools>4.44.0,<4.44.3
-          fonttools>4.68.0,<4.69.1
-      , all of:
-          lxml<4.0
-          lxml>=5
-       are incompatible.
-      And because you require fonttools==4.43.0 and lxml>=5.0.0, we can
-      conclude that your requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
-      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
-      And because you require protobuf>=5.26.1, we can conclude that your
-      requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
-      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
-      And because you require protobuf>=4.23.1, we can conclude that your
-      requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
-      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
-      And because you require protobuf>=4.21.9, we can conclude that your
-      requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
-      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
-      And because you require protobuf>=4.21.4, we can conclude that your
-      requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
-      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
-      And because you require protobuf>=4.21.2, we can conclude that your
-      requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-bisect-protobuf.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-bisect-protobuf.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 1)
-  × No solution found when resolving dependencies:
-  ╰─▶ Because gftools==0.9.21 depends on protobuf>=3.7.0,<4 and you require
-      gftools==0.9.21, we can conclude that you require protobuf>=3.7.0,<4.
-      And because you require protobuf>=4.21.1, we can conclude that your
-      requirements are unsatisfiable.
-
-$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 0s, exit 0)
+$ uv pip compile logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/floors-final.in -o logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/resolved-final.txt --python-version 3.11.15 --resolution lowest-direct -c logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/plan-requirements.txt/caps.txt --no-header --no-annotate --quiet  (cwd=None, 1s, exit 0)
 
 $ uv python find 3.11.15  (cwd=None, 0s, exit 0)
 <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
 
-$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/instrument-sans-old  (cwd=None, 5s, exit 0)
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/instrument-sans-old  (cwd=None, 19s, exit 0)
 
-$ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-old, 9s, exit 1)
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-old, 12s, exit 1)
   × Failed to build `pycairo==1.23.0`
   ├─▶ The build backend returned an error
   ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
@@ -973,7 +1273,7 @@ $ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-ol
       running build_ext
 
       [stderr]
-      <uv-cache>/builds-v0/.tmpFiXSXn/lib/python3.11/site-packages/setuptools/dist.py:765:
+      <uv-cache>/builds-v0/.tmpK8kxsA/lib/python3.11/site-packages/setuptools/dist.py:765:
       SetuptoolsDeprecationWarning: License classifiers are deprecated.
       !!
 
@@ -1004,15 +1304,15 @@ $ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-ol
       hint: This usually indicates a problem with the package or the build
       environment.
 
-$ uv pip install -q --no-deps -r <venvs>/instrument-sans-old/requirements-verify.txt  (cwd=<scratch>/instrument-sans/build-old, 14s, exit 0)
+$ uv pip install -q --no-deps -r <venvs>/instrument-sans-old/requirements-verify.txt  (cwd=<scratch>/instrument-sans/build-old, 11s, exit 0)
 
 $ uv pip check  (cwd=None, 0s, exit 1)
 Using Python 3.11.15 environment at: <venvs>/instrument-sans-old
-Checked 116 packages in 5ms
+Checked 116 packages in 4ms
 Found 1 incompatibility
 The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
 
-$ gftools builder sources/config.yaml  (cwd=<scratch>/instrument-sans/build-old, 268s, exit 0)
+$ gftools builder sources/config.yaml  (cwd=<scratch>/instrument-sans/build-old, 807s, exit 0)
 <venvs>/instrument-sans-old/bin/gftools:19: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
   from pkg_resources import get_distribution
 Cannot remove tables '['MVAR']' since they are not in the font.
@@ -1045,9 +1345,9 @@ Processing ../fonts/ttf/InstrumentSansSemiCondensed-MediumItalic.ttf => ../fonts
 $ uv python find 3.11.15  (cwd=None, 0s, exit 0)
 <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11
 
-$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/instrument-sans-new  (cwd=None, 15s, exit 0)
+$ <uv-python>/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11 -m venv <venvs>/instrument-sans-new  (cwd=None, 21s, exit 0)
 
-$ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-new, 4s, exit 1)
+$ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-new, 5s, exit 1)
   × Failed to build `pycairo==1.23.0`
   ├─▶ The build backend returned an error
   ╰─▶ Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
@@ -1059,7 +1359,7 @@ $ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-ne
       running build_ext
 
       [stderr]
-      <uv-cache>/builds-v0/.tmpdYlo3n/lib/python3.11/site-packages/setuptools/dist.py:765:
+      <uv-cache>/builds-v0/.tmppi0FsG/lib/python3.11/site-packages/setuptools/dist.py:765:
       SetuptoolsDeprecationWarning: License classifiers are deprecated.
       !!
 
@@ -1090,7 +1390,7 @@ $ uv pip install -q -r requirements.txt  (cwd=<scratch>/instrument-sans/build-ne
       hint: This usually indicates a problem with the package or the build
       environment.
 
-$ uv pip install -q --no-deps -r <venvs>/instrument-sans-new/requirements-verify.txt  (cwd=<scratch>/instrument-sans/build-new, 6s, exit 0)
+$ uv pip install -q --no-deps -r <venvs>/instrument-sans-new/requirements-verify.txt  (cwd=<scratch>/instrument-sans/build-new, 12s, exit 0)
 
 $ uv pip check  (cwd=None, 0s, exit 1)
 Using Python 3.11.15 environment at: <venvs>/instrument-sans-new
@@ -1098,27 +1398,11 @@ Checked 116 packages in 5ms
 Found 1 incompatibility
 The package `fontdiffenator` requires `pycairo>=1.18.0`, but it's not installed
 
-$ gftools builder sources/config.yaml  (cwd=<scratch>/instrument-sans/build-new, 335s, exit 0)
+$ gftools builder sources/config.yaml  (cwd=<scratch>/instrument-sans/build-new, 836s, exit 0)
 <venvs>/instrument-sans-new/bin/gftools:19: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
   from pkg_resources import get_distribution
 <venvs>/instrument-sans-new/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
   __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
-Number of components differ between UFO and TTF in glyph 'ij.ss01' (2 vs. 4, not setting component flags fromUFO. They may still be set heuristically.
 Cannot remove tables '['MVAR']' since they are not in the font.
 Cannot remove tables '['MVAR']' since they are not in the font.
 Processing ../fonts/ttf/InstrumentSans-Regular.ttf => ../fonts/ttf/InstrumentSans-Regular.woff2
@@ -1146,29 +1430,7 @@ Processing ../fonts/ttf/InstrumentSansCondensed-MediumItalic.ttf => ../fonts/ttf
 Processing ../fonts/ttf/InstrumentSansSemiCondensed-BoldItalic.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-BoldItalic.woff2
 Processing ../fonts/ttf/InstrumentSansSemiCondensed-MediumItalic.ttf => ../fonts/ttf/InstrumentSansSemiCondensed-MediumItalic.woff2
 
-$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans[wdth,wght].ttf <scratch>/instrument-sans/build-new/fonts/variable/InstrumentSans[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-new-InstrumentSans[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-new  (cwd=None, 78s, exit 0)
-InstrumentSans[wdth,wght].ttf InstrumentSans[wdth,wght].ttf: functional PASS
-  cmap         PASS 343 codepoints, exact
-  shaping      PASS 2066041 runs shaped, 0 differ
-  rendering    PASS diffenator3 0 glyph / 23 word diffs (0 / 0 confirmed); 0 of 2 changed outlines draw different ink
-  names        PASS IDs 1 2 4 6 16 17 21 22 equal
-  line_spacing PASS per-platform ascender/descender/gap equal
-  advances     PASS 501 glyph advances compared, 0 differ
-  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
-  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
-
-$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans-Italic[wdth,wght].ttf <scratch>/instrument-sans/build-new/fonts/variable/InstrumentSans-Italic[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-new-InstrumentSans-Italic[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-new  (cwd=None, 79s, exit 0)
-InstrumentSans-Italic[wdth,wght].ttf InstrumentSans-Italic[wdth,wght].ttf: functional PASS
-  cmap         PASS 343 codepoints, exact
-  shaping      PASS 2066041 runs shaped, 0 differ
-  rendering    PASS diffenator3 0 glyph / 20 word diffs (0 / 0 confirmed); 0 of 2 changed outlines draw different ink
-  names        PASS IDs 1 2 4 6 16 17 21 22 equal
-  line_spacing PASS per-platform ascender/descender/gap equal
-  advances     PASS 501 glyph advances compared, 0 differ
-  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
-  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
-
-$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans[wdth,wght].ttf <scratch>/instrument-sans/build-old/fonts/variable/InstrumentSans[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-old-InstrumentSans[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-old  (cwd=None, 64s, exit 0)
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans[wdth,wght].ttf <scratch>/instrument-sans/build-new/fonts/variable/InstrumentSans[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-new-InstrumentSans[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-new  (cwd=None, 204s, exit 0)
 InstrumentSans[wdth,wght].ttf InstrumentSans[wdth,wght].ttf: functional PASS
   cmap         PASS 343 codepoints, exact
   shaping      PASS 2066041 runs shaped, 0 differ
@@ -1179,7 +1441,29 @@ InstrumentSans[wdth,wght].ttf InstrumentSans[wdth,wght].ttf: functional PASS
   gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
   hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
 
-$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans-Italic[wdth,wght].ttf <scratch>/instrument-sans/build-old/fonts/variable/InstrumentSans-Italic[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-old-InstrumentSans-Italic[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-old  (cwd=None, 54s, exit 0)
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans-Italic[wdth,wght].ttf <scratch>/instrument-sans/build-new/fonts/variable/InstrumentSans-Italic[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-new-InstrumentSans-Italic[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-new  (cwd=None, 183s, exit 0)
+InstrumentSans-Italic[wdth,wght].ttf InstrumentSans-Italic[wdth,wght].ttf: functional PASS
+  cmap         PASS 343 codepoints, exact
+  shaping      PASS 2066041 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 501 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans[wdth,wght].ttf <scratch>/instrument-sans/build-old/fonts/variable/InstrumentSans[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-old-InstrumentSans[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-old  (cwd=None, 182s, exit 0)
+InstrumentSans[wdth,wght].ttf InstrumentSans[wdth,wght].ttf: functional PASS
+  cmap         PASS 343 codepoints, exact
+  shaping      PASS 2066041 runs shaped, 0 differ
+  rendering    PASS diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink
+  names        PASS IDs 1 2 4 6 16 17 21 22 equal
+  line_spacing PASS per-platform ascender/descender/gap equal
+  advances     PASS 501 glyph advances compared, 0 differ
+  gdef         PASS GDEF present/present; 0 class difference(s) shaping reads, 0 it does not
+  hinting      PASS release no glyph programs, prep the smart_dropout setup (7 bytes); build no glyph programs, prep the smart_dropout setup (7 bytes); gasp {65535: 15} / {65535: 15}
+
+$ <share>/gftools/venv/bin/python3 <gf-source-modernization>/tools/functional_gate.py <scratch>/instrument-sans/shipped/InstrumentSans-Italic[wdth,wght].ttf <scratch>/instrument-sans/build-old/fonts/variable/InstrumentSans-Italic[wdth,wght].ttf --json logs/dep-security-2026-12-02/instrument-sans-frozen-core-hold-fonttools-4.43.0/gate-old-InstrumentSans-Italic[wdth,wght].ttf.json --workdir <scratch>/instrument-sans/gatework-old  (cwd=None, 166s, exit 0)
 InstrumentSans-Italic[wdth,wght].ttf InstrumentSans-Italic[wdth,wght].ttf: functional PASS
   cmap         PASS 343 codepoints, exact
   shaping      PASS 2066041 runs shaped, 0 differ

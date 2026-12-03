@@ -9,7 +9,7 @@
  "hold": {
   "fonttools": "4.43.0"
  },
- "started": "2026-12-03 04:12:38",
+ "started": "2026-12-03 05:52:12",
  "files": {
   "requirements.txt": {
    "vulnerable_pins": 19,
@@ -141,12 +141,6 @@
      true
     ],
     [
-     "ufo2ft",
-     "2.30.0",
-     "2.31.0",
-     false
-    ],
-    [
      "urllib3",
      "1.26.13",
      "2.8.0",
@@ -240,9 +234,9 @@
   }
  ],
  "old_vs_new": {
-  "InstrumentSans[wdth,wght].ttf": "GDEF GPOS GSUB HVAR glyf gvar loca",
-  "InstrumentSans-Italic[wdth,wght].ttf": "GDEF GPOS GSUB HVAR glyf gvar loca"
+  "InstrumentSans[wdth,wght].ttf": "GDEF GPOS GSUB HVAR",
+  "InstrumentSans-Italic[wdth,wght].ttf": "GDEF GPOS GSUB HVAR"
  },
  "verdict": "CLEAN",
- "finished": "2026-12-03 04:28:41"
+ "finished": "2026-12-03 06:34:13"
 }

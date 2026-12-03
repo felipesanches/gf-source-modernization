@@ -484,14 +484,14 @@
   },
   "rendering": {
    "status": "PASS",
-   "summary": "diffenator3 0 glyph / 22 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink",
+   "summary": "diffenator3 0 glyph / 26 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink",
    "failures": [],
    "notes": [
-    "diffenator3 reports 0 glyph(s) and 22 word(s) that neither the geometry test nor HarfBuzz confirms (1-unit rounding or lsb): '1/234,latn,dflt,frac' 612px, '0123456789,,,tnum' 325px, '0123456789,,,sinf' 108px, '0,,,zero' 41px, '1/234,latn,dflt,frac' 707px"
+    "diffenator3 reports 0 glyph(s) and 26 word(s) that neither the geometry test nor HarfBuzz confirms (1-unit rounding or lsb): '1/234,latn,dflt,frac' 612px, '0123456789,,,sinf' 108px, '0,,,zero' 41px, '1/234,latn,dflt,frac' 707px, '0123456789,,,sinf' 103px"
    ],
    "data": {
     "d3_glyph_diffs": 0,
-    "d3_word_diffs": 22,
+    "d3_word_diffs": 26,
     "d3_glyph_confirmed": 0,
     "d3_word_confirmed": 0,
     "outline_changed": 0,

@@ -184,18 +184,15 @@
   },
   "rendering": {
    "status": "PASS",
-   "summary": "diffenator3 0 glyph / 23 word diffs (0 / 0 confirmed); 0 of 2 changed outlines draw different ink",
+   "summary": "diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink",
    "failures": [],
-   "notes": [
-    "diffenator3 reports 0 glyph(s) and 23 word(s) that neither the geometry test nor HarfBuzz confirms (1-unit rounding or lsb): '1/234,latn,dflt,frac' 559px, '0a,,,ordn' 337px, '0123456789,,,dnom' 271px, '0123456789,,,tnum' 262px, '0,,,zero' 185px",
-    "2 glyph(s) store their outline differently (point structure, 1-unit rounding) and draw the same ink"
-   ],
+   "notes": [],
    "data": {
     "d3_glyph_diffs": 0,
-    "d3_word_diffs": 23,
+    "d3_word_diffs": 0,
     "d3_glyph_confirmed": 0,
     "d3_word_confirmed": 0,
-    "outline_changed": 2,
+    "outline_changed": 0,
     "geometry_diffs": 0
    }
   },
