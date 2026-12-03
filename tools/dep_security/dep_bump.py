@@ -52,6 +52,7 @@ import urllib.request
 
 from packaging.requirements import InvalidRequirement, Requirement
 from packaging.utils import canonicalize_name
+from packaging.specifiers import SpecifierSet
 from packaging.version import Version
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -117,15 +118,20 @@ def parse_line(line):
 
 # Compatibility caps, as uv constraints, applied when the trigger package is in the file. Each was
 # measured; the advisories they leave are reported like any other.
-CAPS = {
+CAPS = [  # (constraint, trigger package, trigger version specifier or None = any version)
     # fs (PyFilesystem2; fontTools.ufoLib and ufoLib2 import it) calls
     # pkg_resources.declare_namespace, and setuptools 82.0.0 removed pkg_resources: with it every
     # UFO build fails at import ("No module named 'pkg_resources'"; Agu-Display trial and a probe of
     # 78.1.1 / 80.9.0 / 81.0.0 / 82.0.0 / 84.2.1 on Python 3.11.15, 2026-12-03). 78.1.1+ fixes the
     # high path-traversal advisory; below 82 remain GHSA-h35f-9h28-mq5c (sdist MANIFEST.in) and
     # GHSA-xmj3-9gf7-h52w (Windows paths in legacy wheels), neither reached by a font build.
-    "setuptools<82": "fs",
-}
+    ("setuptools<82", "fs", None),
+    # gftools 0.9.10 declares no protobuf cap but its builder loads fonts_public_pb2 with protobuf<4
+    # only: with 5.29.6 and gflanguages 0.4.0 "generated code is out of date", with gflanguages 0.7.8
+    # (gfmetadata) "duplicate file name fonts_public.proto" (Calistoga, 2026-12-03). gftools 0.9.9's
+    # builder never loads it (Kite-One CLEAN on protobuf 5.29.6); 0.9.21 declares protobuf<4 itself.
+    ("protobuf<4", "gftools", ">=0.9.10,<0.9.21"),
+]
 
 
 # Optional dependencies a frozen file installs without naming the extra that declares their
@@ -165,6 +171,10 @@ def compile_floors(reqs, floors, python, workdir, log, tag):
     """uv's lowest resolution of reqs (parsed lines) with name -> minimum version floors."""
     lines = []
     present = {canonicalize_name(r.name) for r, _, _ in reqs if r is not None}
+    floors = dict(floors)  # couplings follow the floors of THIS attempt (after any relaxation)
+    for a_, above, b_, least in IMPLIES:
+        if a_ in floors and b_ in floors and floors[a_] > Version(above):
+            floors[b_] = max(floors[b_], Version(least))
     for r, pin, raw in reqs:
         if r is None:
             lines.append(raw)
@@ -180,7 +190,9 @@ def compile_floors(reqs, floors, python, workdir, log, tag):
         fh.write("\n".join(lines) + "\n")
     fout = os.path.join(workdir, f"resolved-{tag}.txt")
     names = {canonicalize_name(r.name) for r, _, _ in reqs if r is not None}
-    caps = [c for c, trigger in CAPS.items() if trigger in names]
+    pins_now = {canonicalize_name(r.name): pin for r, pin, _ in reqs if r is not None and pin}
+    caps = [c for c, trigger, spec in CAPS if trigger in names
+            and (spec is None or (pins_now.get(trigger) and Version(pins_now[trigger]) in SpecifierSet(spec)))]
     if FREEZE:  # hold the toolchain at its floor (its pin, or what an advisory/wheel/rule needs)
         caps += [f"{r.name}=={floors[canonicalize_name(r.name)]}" for r, pin, _ in reqs
                  if r is not None and pin and canonicalize_name(r.name) in CORE and canonicalize_name(r.name) in floors]
@@ -221,9 +233,6 @@ def plan_file(text, fx, rel, python, workdir, log, extra=None):
     for n, v in (extra or {}).items():  # floors learnt from a previous round's OSV re-check
         if n in floors:
             floors[n] = max(floors[n], v)
-    for a_, above, b_, least in IMPLIES:
-        if a_ in floors and b_ in floors and floors[a_] > Version(above):
-            floors[b_] = max(floors[b_], Version(least))
     relaxed, n = [], 0
     while True:
         n += 1
