@@ -146,6 +146,10 @@ IMPLIES = [
     # read fontmake's JSON instance UFOs back ("Not enough values ... ForwardRef('float')"):
     # every instance build fails (Agu-Display, probes/ufolib2_json_load.py, 2026-12-03)
     ("fonttools", "4.55.3", "ufolib2", "0.17.1"),
+    # gflanguages before 0.5.0 declares a bare `protobuf` but its generated code needs protobuf < 4;
+    # 0.5.0-0.7.7 declare <4; 0.7.8+ go through gfmetadata (protobuf >= 6.33). gftools 0.9.10's
+    # builder imports it (Calistoga, probes/pb2_import.sh, 2026-12-03)
+    ("protobuf", "3.20.3", "gflanguages", "0.7.8"),
 ]
 
 
@@ -395,7 +399,12 @@ def build(src, reqfile_text, reqname, pythons, label, outdir, log):
             last = f"python {py}: no interpreter or venv failed"
             continue
         r = sh(["uv", "pip", "install", "-q", "-r", reqname], cwd=work, env=env, log=log, timeout=3600)
-        excluded = []
+        excluded, nodeps = [], False
+        if r.returncode and "unsatisfiable" in r.stderr:
+            # an old freeze can be inconsistent (Calistoga: fonttools==4.43.0 with unicodedata2==14.0.0);
+            # the pip of its day installed it anyway, as --no-deps does
+            nodeps = True
+            r = sh(["uv", "pip", "install", "-q", "--no-deps", "-r", reqname], cwd=work, env=env, log=log, timeout=3600)
         while r.returncode:
             # a package whose sdist does not build here (no system library, e.g. pycairo without
             # libcairo2-dev) is left out of THIS venv, and the rest of the file -- a complete
@@ -411,7 +420,8 @@ def build(src, reqfile_text, reqname, pythons, label, outdir, log):
                     if not (p and canonicalize_name(p[0].name) in excluded):
                         fh.write(ln + "\n")
             r = sh(["uv", "pip", "install", "-q", "--no-deps", "-r", filt], cwd=work, env=env, log=log, timeout=3600)
-        for _ in range(3 if excluded and not r.returncode else 0):
+            nodeps = True
+        for _ in range(3 if nodeps and not r.returncode else 0):
             # --no-deps skips requirements the freeze lacks on this Python (a freeze made on 3.11
             # has no exceptiongroup, which cattrs needs below 3.11): add what `uv pip check` says is
             # missing, as pip's own -r install would, except the packages left out above

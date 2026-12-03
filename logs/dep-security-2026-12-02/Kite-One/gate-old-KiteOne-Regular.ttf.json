@@ -1,0 +1,274 @@
+{
+ "tool": "tools/functional_gate.py",
+ "style": null,
+ "shipped": "<scratch>/Kite-One/shipped/KiteOne-Regular.ttf",
+ "built": "<scratch>/Kite-One/build-old/fonts/ttf/KiteOne-Regular.ttf",
+ "verdict": "PASS",
+ "checks": {
+  "cmap": {
+   "status": "PASS",
+   "summary": "414 codepoints, exact",
+   "failures": [],
+   "notes": []
+  },
+  "shaping": {
+   "status": "PASS",
+   "summary": "1766182 runs shaped, 0 differ",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "corpora": {
+     "singles": [
+      414,
+      0
+     ],
+     "pairs": [
+      102326,
+      0
+     ],
+     "base+mark": [
+      4500,
+      0
+     ],
+     "base+mark+mark": [
+      1800,
+      0
+     ],
+     "rules": [
+      924,
+      0
+     ],
+     "words": [
+      579033,
+      0
+     ],
+     "kern+mark": [
+      19024,
+      0
+     ]
+    },
+    "features": {
+     "GSUB aalt on": [
+      4292,
+      0
+     ],
+     "GSUB case on": [
+      506,
+      0
+     ],
+     "GSUB ccmp off": [
+      28470,
+      0
+     ],
+     "GSUB frac on": [
+      83,
+      0
+     ],
+     "GSUB liga off": [
+      1792,
+      0
+     ],
+     "GSUB locl off": [
+      1782,
+      0
+     ],
+     "GSUB ordn on": [
+      1078,
+      0
+     ],
+     "GSUB salt on": [
+      2,
+      0
+     ],
+     "GSUB sinf on": [
+      431,
+      0
+     ],
+     "GSUB subs on": [
+      431,
+      0
+     ],
+     "GSUB sups on": [
+      50,
+      0
+     ],
+     "GPOS kern off": [
+      29838,
+      0
+     ],
+     "GPOS mark off": [
+      76780,
+      0
+     ],
+     "GPOS mkmk off": [
+      210,
+      0
+     ]
+    },
+    "language_systems": {
+     "latn/AZE": [
+      113968,
+      0
+     ],
+     "latn/CAT": [
+      114640,
+      0
+     ],
+     "latn/CRT": [
+      113968,
+      0
+     ],
+     "latn/KAZ": [
+      113968,
+      0
+     ],
+     "latn/MOL": [
+      113968,
+      0
+     ],
+     "latn/ROM": [
+      113968,
+      0
+     ],
+     "latn/TAT": [
+      113968,
+      0
+     ],
+     "latn/TRK": [
+      113968,
+      0
+     ]
+    },
+    "wordlists": {
+     "Common": 11,
+     "Greek": 0,
+     "Latin": 579022
+    },
+    "examples": {}
+   }
+  },
+  "rendering": {
+   "status": "PASS",
+   "summary": "diffenator3 0 glyph / 0 word diffs (0 / 0 confirmed); 0 of 0 changed outlines draw different ink",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "d3_glyph_diffs": 0,
+    "d3_word_diffs": 0,
+    "d3_glyph_confirmed": 0,
+    "d3_word_confirmed": 0,
+    "outline_changed": 0,
+    "geometry_diffs": 0
+   }
+  },
+  "names": {
+   "status": "PASS",
+   "summary": "IDs 1 2 4 6 16 17 21 22 equal",
+   "failures": [],
+   "notes": []
+  },
+  "line_spacing": {
+   "status": "PASS",
+   "summary": "per-platform ascender/descender/gap equal",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "platforms": {
+     "release": {
+      "CoreText (hhea)": [
+       1094,
+       -351,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1094,
+       -351,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1094,
+       -351,
+       0
+      ]
+     },
+     "build": {
+      "CoreText (hhea)": [
+       1094,
+       -351,
+       0
+      ],
+      "DirectWrite/GDI (typo)": [
+       1094,
+       -351,
+       0
+      ],
+      "FreeType engines (typo)": [
+       1094,
+       -351,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "advances": {
+   "status": "PASS",
+   "summary": "445 glyph advances compared, 0 differ",
+   "failures": [],
+   "notes": []
+  },
+  "gdef": {
+   "status": "PASS",
+   "summary": "GDEF present/present; 0 class difference(s) shaping reads, 0 it does not",
+   "failures": [],
+   "notes": []
+  },
+  "hinting": {
+   "status": "PASS",
+   "summary": "release 243 glyph programs; build 243 glyph programs; gasp {65535: 15} / {65535: 15}",
+   "failures": [],
+   "notes": [],
+   "data": {
+    "release": {
+     "fpgm": true,
+     "prep": true,
+     "cvt": true,
+     "glyph_programs": 243,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "build": {
+     "fpgm": true,
+     "prep": true,
+     "cvt": true,
+     "glyph_programs": 243,
+     "gasp": {
+      "65535": 15
+     }
+    },
+    "release_instructed": true,
+    "glyph_programs_differ": 0,
+    "programs_lost": 0,
+    "programs_on_other_points": 0,
+    "hinted_raster_diffs": {
+     "v35 mono": 0,
+     "v35 gray": 0,
+     "v40 gray": 0
+    }
+   }
+  }
+ },
+ "environment": {
+  "harfbuzz": "12.3.2",
+  "uharfbuzz": "0.53.3",
+  "freetype": "2.13.2",
+  "diffenator3": "diffenator3 1.1.4",
+  "wordlists": {
+   "repo": "https://github.com/googlefonts/fontheight",
+   "commit": "b23cef0f8712c218173893cd8934ba44ba3cd760",
+   "dir": "<share>/sfd-reland-scratch/functional-gate/fontheight/static-lang-word-lists/data/diffenator"
+  },
+  "fonttools": "4.61.1"
+ }
+}
