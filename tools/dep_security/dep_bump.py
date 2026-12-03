@@ -361,6 +361,9 @@ def build(src, reqfile_text, reqname, pythons, label, outdir, log):
         # as the template Makefile: `python3 -m venv venv` (on Python <= 3.11 it seeds pip and
         # setuptools, whose pkg_resources fs imports); uv only installs into it
         interp = sh(["uv", "python", "find", py], log=log).stdout.strip()
+        if not interp:  # the CI's Python (3.8, 3.9) may not be installed yet: uv fetches it
+            sh(["uv", "python", "install", py], log=log, timeout=1800)
+            interp = sh(["uv", "python", "find", py], log=log).stdout.strip()
         r = sh([interp, "-m", "venv", venv], log=log) if interp else None
         if not interp or r.returncode:
             last = f"python {py}: no interpreter or venv failed"
