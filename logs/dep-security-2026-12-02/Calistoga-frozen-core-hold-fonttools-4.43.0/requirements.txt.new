@@ -105,4 +105,3 @@ wrapt==1.14.1
 # added by the dependency update (new requirements of updated packages)
 pip==26.3
 setuptools==81.0.0
-zopfli==0.4.3

@@ -1,5 +1,5 @@
 diff --git a<scratch>/Calistoga/src/requirements.txt b/logs/dep-security-2026-12-02/Calistoga-frozen-core-hold-fonttools-4.43.0/requirements.txt.new
-index b7ca1d6..781d6f7 100644
+index b7ca1d6..47ec2b1 100644
 --- a<scratch>/Calistoga/src/requirements.txt
 +++ b/logs/dep-security-2026-12-02/Calistoga-frozen-core-hold-fonttools-4.43.0/requirements.txt.new
 @@ -6,22 +6,22 @@ babelfont==2.0.2
@@ -99,7 +99,7 @@ index b7ca1d6..781d6f7 100644
  sre-yield==1.2
  statmake==0.5.0
  strictyaml==1.6.1
-@@ -95,10 +95,14 @@ typing_extensions==4.2.0
+@@ -95,10 +95,13 @@ typing_extensions==4.2.0
  ufo2ft==2.27.0
  ufoLib2==0.13.1
  ufolint==1.2.0
@@ -116,4 +116,3 @@ index b7ca1d6..781d6f7 100644
 +# added by the dependency update (new requirements of updated packages)
 +pip==26.3
 +setuptools==81.0.0
-+zopfli==0.4.3

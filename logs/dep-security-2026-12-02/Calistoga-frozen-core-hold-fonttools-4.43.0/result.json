@@ -9,7 +9,7 @@
  "hold": {
   "fonttools": "4.43.0"
  },
- "started": "2026-12-03 05:14:12",
+ "started": "2026-12-03 06:35:02",
  "files": {
   "requirements.txt": {
    "vulnerable_pins": 17,
@@ -220,12 +220,6 @@
      "",
      "81.0.0",
      false
-    ],
-    [
-     "zopfli",
-     "",
-     "0.4.3",
-     false
     ]
    ],
    "advisories_left": {
@@ -296,5 +290,5 @@
   "Calistoga-Regular.ttf": "GSUB"
  },
  "verdict": "UNCHANGED",
- "finished": "2026-12-03 05:35:05"
+ "finished": "2026-12-03 06:47:59"
 }

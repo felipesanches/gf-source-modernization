@@ -104,4 +104,3 @@ urllib3==2.8.0
 vharfbuzz==0.1.1
 vttlib==0.11.0
 wrapt==1.14.1
-zopfli==0.4.3
