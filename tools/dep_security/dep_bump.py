@@ -13,6 +13,10 @@ Question answered, per fork and requirements file (googlefonts-project-template 
          relaxed and raised to the highest release that still resolves; it is reported as
          relaxed, with the advisories left. The new pins are written back into the file in place
          (same order, same comments), and the whole new set is checked against api.osv.dev again.
+  --freeze-core  the fallback when the full update does not give CLEAN or SAME-AS-BEFORE: the font
+         toolchain (CORE: gftools, fontmake, glyphsLib, ufo2ft, ...) keeps its pins unless an
+         advisory, a missing wheel or an IMPLIES rule moves it; fewer advisories are fixed (protobuf
+         stays below gftools' cap), the build is closer to the one that made the shipped fonts.
   build  the repository at the commit METADATA.pb pins, built once with the original file
          (on the first Python of --old-pythons that installs it) and once with the new one,
          each in a fresh uv venv, as the template Makefile does. A package whose source
@@ -144,6 +148,14 @@ IMPLIES = [
 ]
 
 
+# The font toolchain: with --freeze-core these keep their pins unless an advisory, a missing wheel
+# or an IMPLIES rule moves them (the fallback when a full update does not build the same fonts).
+CORE = {"gftools", "fontmake", "glyphslib", "ufo2ft", "fontmath", "cu2qu", "booleanoperations",
+        "skia-pathops", "cffsubr", "compreffor", "statmake", "defcon", "fontparts", "mutatormath",
+        "ufoprocessor", "fontfeatures", "babelfont", "glyphsets", "axisregistry", "gflanguages", "ufomerge"}
+FREEZE = False
+
+
 def compile_floors(reqs, floors, python, workdir, log, tag):
     """uv's lowest resolution of reqs (parsed lines) with name -> minimum version floors."""
     lines = []
@@ -164,6 +176,9 @@ def compile_floors(reqs, floors, python, workdir, log, tag):
     fout = os.path.join(workdir, f"resolved-{tag}.txt")
     names = {canonicalize_name(r.name) for r, _, _ in reqs if r is not None}
     caps = [c for c, trigger in CAPS.items() if trigger in names]
+    if FREEZE:  # hold the toolchain at its floor (its pin, or what an advisory/wheel/rule needs)
+        caps += [f"{r.name}=={floors[canonicalize_name(r.name)]}" for r, pin, _ in reqs
+                 if r is not None and pin and canonicalize_name(r.name) in CORE and canonicalize_name(r.name) in floors]
     cfile = os.path.join(workdir, "caps.txt")
     with open(cfile, "w") as fh:
         fh.write("\n".join(caps) + "\n")
@@ -275,9 +290,19 @@ def pypi(name):
     return PYPI[name]
 
 
-def wheel_ok(name, version, python):
-    """Has `name==version` a wheel this Linux x86_64 CPython `python` (e.g. 3.11.15) installs?"""
+def compiled(name):
+    """Does the package ship platform wheels (a C/Cython extension)? A pure-Python package
+    (sdist only, or py3-none-any wheels) installs from its sdist on any Python."""
     pypi(name)
+    return any(not fn[:-4].endswith("-any") for (n, _), fns in FILES.items() if n == name for fn in fns)
+
+
+def wheel_ok(name, version, python):
+    """Can this Linux x86_64 CPython `python` (e.g. 3.11.15) install `name==version` without
+    compiling it? True for pure-Python packages; for compiled ones, a matching wheel must exist."""
+    pypi(name)
+    if not compiled(name):
+        return True
     minor = int(python.split(".")[1])
     for fn in FILES.get((name, str(Version(version))), []):
         parts = fn[:-4].split("-")
@@ -527,7 +552,9 @@ def run(a):
     fx = fixes(db)
     rel = releases(db)
     name = inf["fork"].rstrip("/").split("/")[-1]
-    outdir = os.path.join(a.out, name)
+    global FREEZE
+    FREEZE = a.freeze_core
+    outdir = os.path.join(a.out, name + ("-frozen-core" if FREEZE else ""))
     os.makedirs(outdir, exist_ok=True)
     log = os.path.join(outdir, "commands.log")
     open(log, "w").close()
@@ -535,7 +562,7 @@ def run(a):
     src = os.path.join(scratch, "src")
     os.makedirs(scratch, exist_ok=True)
     checkout(inf, src)
-    rep = dict(fork=inf["fork"], commit=inf["commit"], families=inf["families"], python_new=a.python,
+    rep = dict(fork=inf["fork"], commit=inf["commit"], families=inf["families"], python_new=a.python, freeze_core=FREEZE,
                started=time.strftime("%Y-%m-%d %H:%M:%S"), files={})
     # plan every vulnerable requirements file; the build uses requirements.txt (the Makefile's)
     new_texts = {}
@@ -641,6 +668,9 @@ def main():
     p.add_argument("--old-pythons", default="3.11.15,3.10,3.9,3.8", help="tried after the CI's python-version")
     p.add_argument("--plan-only", action="store_true")
     p.add_argument("--clean", action="store_true")
+    p.add_argument("--freeze-core", action="store_true",
+                   help="keep the font toolchain (CORE) at its pins unless an advisory, a missing wheel or a rule moves it; "
+                        "evidence goes to <fork>-frozen-core")
     a = ap.parse_args()
     run(a)
 
