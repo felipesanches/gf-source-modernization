@@ -94,7 +94,7 @@ tabulate==0.8.9
 toml==0.10.2
 ttfautohint-py==0.5.1
 typing-extensions==4.2.0
-ufo2ft==2.31.0
+ufo2ft==2.27.0
 ufolib2==0.13.1
 ufolint==1.2.0
 uharfbuzz==0.31.0

@@ -9,7 +9,7 @@
  "hold": {
   "fonttools": "4.43.0"
  },
- "started": "2026-12-03 04:38:10",
+ "started": "2026-12-03 05:14:12",
  "files": {
   "requirements.txt": {
    "vulnerable_pins": 17,
@@ -192,12 +192,6 @@
      true
     ],
     [
-     "ufo2ft",
-     "2.27.0",
-     "2.31.0",
-     false
-    ],
-    [
      "uharfbuzz",
      "0.25.0",
      "0.31.0",
@@ -299,8 +293,8 @@
   }
  ],
  "old_vs_new": {
-  "Calistoga-Regular.ttf": "GPOS GSUB"
+  "Calistoga-Regular.ttf": "GSUB"
  },
- "verdict": "REGRESSION",
- "finished": "2026-12-03 04:47:00"
+ "verdict": "UNCHANGED",
+ "finished": "2026-12-03 05:35:05"
 }
