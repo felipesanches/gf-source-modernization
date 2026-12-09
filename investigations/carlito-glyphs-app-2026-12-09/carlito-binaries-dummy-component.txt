@@ -1,0 +1,7 @@
+Carlito-Bold.ttf post format 3.0 composites 1400 first component [('glyph02781', 1400)]
+   glyph02781: points [(0, 0)], advance 1473, in cmap False, offset == lsb in 1086 of 1400
+Carlito-BoldItalic.ttf post format 3.0 composites 0 first component []
+Carlito-Italic.ttf post format 3.0 composites 1364 first component [('glyph02781', 1364)]
+   glyph02781: points [(0, 0)], advance 1347, in cmap False, offset == lsb in 1109 of 1364
+Carlito-Regular.ttf post format 3.0 composites 1387 first component [('glyph02781', 1387)]
+   glyph02781: points [(0, 0)], advance 1386, in cmap False, offset == lsb in 1117 of 1387

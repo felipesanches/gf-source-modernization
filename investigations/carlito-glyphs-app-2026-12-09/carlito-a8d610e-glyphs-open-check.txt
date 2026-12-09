@@ -1,0 +1,50 @@
+== Carlito-Bold.glyphs
+  masters                                              1
+  masters inactive                                     1
+  layers                                               2783
+  layers inactive                                      2783
+  names synthesised                                    2782
+  layers with components                               1400
+  all-component layers auto-aligned                    1400
+    first component x-offset (Glyphs moves it to 0)    1081
+    width differs from base (Glyphs resets it)         1399
+  kerning masters                                      0
+  featurePrefix lines                                  45521
+  e.g. xoff: uni00D0 uni013D uni010F uniFB01 glyph00069 glyph00070 glyph00071 glyph00073 uniFB03 glyph00078 glyph00079 glyph00080
+  e.g. width: uni00D0 uni013D uni010F uniFB01 glyph00069 glyph00070 glyph00071 glyph00073 uniFB03 glyph00078 glyph00079 glyph00080
+== Carlito-BoldItalic.glyphs
+  masters                                              1
+  masters inactive                                     1
+  layers                                               2782
+  layers inactive                                      2782
+  names synthesised                                    2781
+  kerning masters                                      0
+  featurePrefix lines                                  30397
+== Carlito-Italic.glyphs
+  masters                                              1
+  masters inactive                                     1
+  layers                                               2783
+  layers inactive                                      2783
+  names synthesised                                    2782
+  layers with components                               1364
+  all-component layers auto-aligned                    1364
+    first component x-offset (Glyphs moves it to 0)    1107
+    width differs from base (Glyphs resets it)         1363
+  kerning masters                                      0
+  featurePrefix lines                                  30555
+  e.g. xoff: uni00D0 uni010F glyph00069 glyph00073 glyph00078 glyph00079 glyph00080 uni013E uni0165 glyph00189 uni0375 uni042B
+  e.g. width: uni00D0 uni010F glyph00069 glyph00073 glyph00078 glyph00079 glyph00080 uni013E uni0165 glyph00189 uni0375 uni042B
+== Carlito-Regular.glyphs
+  masters                                              1
+  masters inactive                                     1
+  layers                                               2783
+  layers inactive                                      2783
+  names synthesised                                    2782
+  layers with components                               1387
+  all-component layers auto-aligned                    1387
+    first component x-offset (Glyphs moves it to 0)    1099
+    width differs from base (Glyphs resets it)         1386
+  kerning masters                                      0
+  featurePrefix lines                                  36784
+  e.g. xoff: uni00D0 uni013D uni010F uniFB01 glyph00070 glyph00071 glyph00073 glyph00074 uniFB03 glyph00079 glyph00080 glyph00082
+  e.g. width: uni00D0 uni013D uni010F uniFB01 glyph00070 glyph00071 glyph00073 glyph00074 uniFB03 glyph00079 glyph00080 glyph00082
