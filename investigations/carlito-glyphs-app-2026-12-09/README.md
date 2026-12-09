@@ -15,6 +15,15 @@ format specification (GlyphsSDK, GlyphsFileFormatv3.md).
 | no kerning or anchors; GDEF and GPOS as 30,000-45,000 lines of feature code in a prefix     | all 4            | the TTF reader keeps the release's layout tables as FEA               |
 | implied on-curve points written as nodes (x.5 coordinates)                                   | all 4            | the TTF reader draws through skrifa's pen (pr-bodies/babelfont-ttf-stored-points.md) |
 
+**Confirmed by Aaron (Glyphs 3.5):** "The document “Carlito-Regular.glyphs” could not be opened.
+Problem with file at line 36815. Unknown token “active”". Line 36815 is the master's `active = 0;`;
+`active` is the only key in the four files that GlyphsFileFormatv3.md does not define. Glyphs 3
+refuses the file outright, so the auto-alignment finding shows only once it opens.
+
+Fix: delete every `active = 0;` line (masters and layers default to active). Built with
+gftools-builder (gftools-rust, the build land.py uses) before and after, Carlito's four fonts are
+identical but for head's timestamps (`compare_builds.py`; `carlito-a8d610e-without-active-builds.txt`).
+
 Scope of `active = 0` (`scan_inactive.sh`, last pushed commit per repository): 182 of the 225
 pushed googlefonts repositories with a local mirror (`inactive-scan-2026-12-09.tsv`, second column =
 number of `active = 0` lines; 1 repository has no mirror).
@@ -27,5 +36,6 @@ Files:
 - `binary_dummy_component.py`: the dummy first component in the shipped TTFs (google/fonts
   07ace6aba). Output: `carlito-binaries-dummy-component.txt`.
 - `scan_inactive.sh`: the repository scan above.
+- `compare_builds.py`: two builds equal but for head timestamps. `python -I compare_builds.py <A> <B>`.
 
 Model: Claude Opus 5.5.
