@@ -24,6 +24,13 @@ Fix: delete every `active = 0;` line (masters and layers default to active). Bui
 gftools-builder (gftools-rust, the build land.py uses) before and after, Carlito's four fonts are
 identical but for head's timestamps (`compare_builds.py`; `carlito-a8d610e-without-active-builds.txt`).
 
+Second fix, for the composites: `tools/glyphs_disable_component_alignment.py` writes
+`alignment = -1;` ("Disabled: automatic positioning is disabled") on every component, so Glyphs
+shows each where the file puts it: 4,024 / 3,855 / 4,030 components in Bold / Italic / Regular
+(Bold Italic has none). Every component and nothing else changes (openstep_plist; glyphsLib 6.17.2
+reads Aacute as width 1185, components at (8,0), (0,0), (236,-78), alignment -1). Built before and
+after, the fonts are identical but for head's timestamps (`carlito-alignment-edit-builds.txt`).
+
 Scope of `active = 0` (`scan_inactive.sh`, last pushed commit per repository): 182 of the 225
 pushed googlefonts repositories with a local mirror (`inactive-scan-2026-12-09.tsv`, second column =
 number of `active = 0` lines; 1 repository has no mirror).

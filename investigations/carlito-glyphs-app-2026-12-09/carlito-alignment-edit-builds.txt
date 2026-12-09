@@ -1,0 +1,10 @@
+# tools/glyphs_disable_component_alignment.py on googlefonts/carlito main a8d610e with the `active = 0` lines removed (sources/*.glyphs)
+Carlito-Bold.glyphs: components set to alignment = -1: 4024
+Carlito-BoldItalic.glyphs: components set to alignment = -1: 0
+Carlito-Italic.glyphs: components set to alignment = -1: 3855
+Carlito-Regular.glyphs: components set to alignment = -1: 4030
+# builds of that tree and of the edited tree, gftools-builder (gftools-rust, as land.py), compared with compare_builds.py
+Carlito-Bold.ttf identical but for head timestamps
+Carlito-BoldItalic.ttf identical but for head timestamps
+Carlito-Italic.ttf identical but for head timestamps
+Carlito-Regular.ttf identical but for head timestamps
